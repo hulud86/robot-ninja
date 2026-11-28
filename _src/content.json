@@ -1,10 +1,7 @@
 {
-  "edition": "2026-11-27",
-  "lead": "rockstar-staff-vote-against-iwgb-union-recognition-75-percent",
-  "leadCallout": {
-    "big": "75%",
-    "small": "of voting Rockstar UK staff rejected union recognition"
-  },
+  "edition": "2026-11-28",
+  "lead": "silksong-sea-of-sorrow-free-december-11-team-cherry-presents",
+  "leadCallout": null,
   "articles": [
     {
       "slug": "gta-vi-first-day-sales-24-million-2-36-billion-sensor-tower",
@@ -2473,23 +2470,225 @@
           "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-multiplayer-reportedly-running-on-pc-as-unofficial-ports-near-completion-but-its-certainly-no-grand-theft-auto-online/"
         }
       ]
+    },
+    {
+      "slug": "silksong-sea-of-sorrow-free-december-11-team-cherry-presents",
+      "section": "news",
+      "date": "2026-11-28",
+      "title": "Silksong's free Sea of Sorrow expansion arrives December 11, and Team Cherry starts a publishing label",
+      "dek": "Team Cherry's Cherry Time stream dated the nautical expansion for two weeks from now and revealed Team Cherry Presents, a label for three games from friends of the studio.",
+      "facts": [
+        [
+          "Expansion",
+          "Sea of Sorrow"
+        ],
+        [
+          "Release date",
+          "December 11, 2026"
+        ],
+        [
+          "Price",
+          "Free for Silksong owners"
+        ],
+        [
+          "New label",
+          "Team Cherry Presents"
+        ],
+        [
+          "First label games",
+          "Blokkan, Radio Rain, The Botanist and the Translator"
+        ],
+        [
+          "New team member",
+          "Huy Le, technical director"
+        ]
+      ],
+      "body": "Hollow Knight: Silksong's first big expansion has a date. Team Cherry used its Cherry Time presentation on November 27 to confirm that Sea of Sorrow launches on December 11 as a free update for everyone who owns the game. The studio had promised the expansion in 2026, and it is landing with a few weeks to spare.\n## What's in Sea of Sorrow\nThe expansion sends Hornet out across Pharloom's forgotten ocean, hopping between islands, raiding forts and diving into caverns under the waves, according to GGRecon. Team Cherry says it has spent the year filling it with odd characters, adventure and large boss fights, and composer Christopher Larkin is back with new music. A launch trailer went up alongside the stream.\nIGN noted that the new footage showed fresh areas, enemies and bosses, and that the end of the presentation seemed to hint at a fishing mini-game. That last part wasn't confirmed. Nothing was said about further Silksong content or the wider Hollow Knight series.\n## Team Cherry Presents\nThe bigger surprise was a new publishing label. Team Cherry Presents will release three games from developers the studio calls friends:\n- Blokkan: Secret of the Walking City, a fully hand-drawn game\n- Radio Rain, built around 1980s-inspired music\n- The Botanist and the Translator\nAll three can be wishlisted on Steam now, but none has a release date yet. The label will be run with help from Huy Le, who has joined Team Cherry as its fourth member. Le is technical director across the Team Cherry Presents games and also worked on Silksong and Sea of Sorrow, including autosaves, achievements and HD rumble, GGRecon reports.\nFor a studio that spent more than six years making Silksong, turning around a sizeable free expansion in about 15 months and taking on other teams' games is a notable change of pace.",
+      "sources": [
+        {
+          "name": "GGRecon",
+          "url": "https://www.ggrecon.com/articles/silksong-sea-of-sorrow-december-11/"
+        },
+        {
+          "name": "IGN (via Gamebastion)",
+          "url": "https://gamebastion.com/n/everything-announced-at-the-hollow-knight/525684"
+        }
+      ]
+    },
+    {
+      "slug": "marvelous-early-retirement-65-jobs-consumer-games-story-of-seasons",
+      "section": "industry",
+      "date": "2026-11-28",
+      "title": "Story of Seasons publisher Marvelous seeks 65 early retirements in its console and PC division",
+      "dek": "The Rune Factory and Story of Seasons company is offering a lump-sum payment to staff who leave, as it shifts more development work to outside partners.",
+      "facts": [
+        [
+          "Company",
+          "Marvelous"
+        ],
+        [
+          "Jobs targeted",
+          "65"
+        ],
+        [
+          "Division",
+          "Consumer Business (console and PC)"
+        ],
+        [
+          "Applications",
+          "Dec 14, 2026 to Jan 8, 2027"
+        ],
+        [
+          "Departures by",
+          "March 31, 2027"
+        ]
+      ],
+      "body": "Marvelous, the Japanese company behind the Story of Seasons and Rune Factory series, wants to cut 65 jobs from the part of the business that makes its console and PC games. It is doing it through a voluntary early retirement program rather than layoffs, according to GGRecon, which cites VGC's report on the company's own announcement.\n## How the program works\nStaff in the Consumer Business Division can apply between December 14, 2026 and January 8, 2027. Anyone who is accepted is expected to leave by March 31, 2027 at the latest, the end of Marvelous's financial year. Those who go will get a special lump-sum retirement payment and, if they want it, help finding new work through an outside recruitment firm. No figure has been given for the cost of the program.\n## Why Marvelous is doing it\nThe company points to a changing console market in which projects are bigger and take longer to make. Its answer is a mix of in-house developers and external partners, which means leaning more on outside studios for some of the work. Marvelous says consumer games are still one of its core businesses and that it will keep making new titles.\nThe announcement didn't say how Story of Seasons or Rune Factory will be affected. Both series have been steady sellers for the company, and Marvelous hasn't said any projects are cancelled.\nThe cuts add to a long list of studio reductions across the industry this year, from Ubisoft's Quebec teams to Firaxis and Crystal Dynamics.",
+      "sources": [
+        {
+          "name": "GGRecon",
+          "url": "https://www.ggrecon.com/articles/marvelous-early-retirement-65-jobs/"
+        }
+      ]
+    },
+    {
+      "slug": "yooka-laylee-impossible-lair-definitive-edition-skips-xbox-series",
+      "section": "news",
+      "date": "2026-11-28",
+      "title": "Yooka-Laylee and the Impossible Lair Definitive Edition skips Xbox Series X|S",
+      "dek": "Playtonic says the upgrade will come to PS5 and Switch 2 on December 15, but a small team can't take on the cost of more platforms right now.",
+      "facts": [
+        [
+          "Game",
+          "Yooka-Laylee and the Impossible Lair: Definitive Edition"
+        ],
+        [
+          "Platforms",
+          "PS5, Switch 2"
+        ],
+        [
+          "Release date",
+          "December 15"
+        ],
+        [
+          "Developer",
+          "Playtonic Games"
+        ],
+        [
+          "Original release",
+          "October 2019"
+        ]
+      ],
+      "body": "Playtonic Games has explained why the Definitive Edition of Yooka-Laylee and the Impossible Lair isn't coming to Xbox Series X|S, after some Xbox fans complained about being left out. The upgraded version of the 2019 platformer launches on PS5 and Switch 2 on December 15.\n## Playtonic's reasons\nIn a post on X, reported by Pure Xbox, Playtonic said it had to prioritise its work because of technical challenges and costs. It described itself as a small team and said it can't commit to any other platforms for the foreseeable future, because bringing the game to more systems isn't viable at the moment.\nThe studio also pointed out that the existing Xbox version already runs well on Xbox One, Series X and Series S through backward compatibility.\n## Why it matters less on Xbox\nPure Xbox added a note from Digital Foundry's John Linneman, who said the Xbox One X version already ran at native 4K. The PS4 version was 1080p and the original Switch version ran lower still, so the Definitive Edition is a bigger step up on those platforms than it would be on Xbox.\nThe Impossible Lair is a 2.5D spin-off of Playtonic's 3D platformer Yooka-Laylee. The studio released Yooka-Replaylee, a remake of the first game, on PS5, Xbox Series X|S, Switch 2 and PC in 2025. Price details for the Definitive Edition weren't included in the statement.",
+      "sources": [
+        {
+          "name": "Pure Xbox",
+          "url": "https://www.purexbox.com/news/2026/11/yooka-laylee-developer-issues-statement-on-why-definitive-edition-is-skipping-xbox"
+        }
+      ]
+    },
+    {
+      "slug": "uk-console-sales-gta-vi-launch-week-xbox-up-75-percent",
+      "section": "industry",
+      "date": "2026-11-28",
+      "title": "GTA VI launch week lifts UK Xbox sales 75% and PS5 sales 46%",
+      "dek": "UK console sales rose 38% overall in GTA VI's launch week, and the game had the country's biggest physical launch since FIFA 20, according to The Game Business.",
+      "facts": [
+        [
+          "Xbox Series X|S",
+          "+75% week on week"
+        ],
+        [
+          "PS5",
+          "+46%"
+        ],
+        [
+          "All UK consoles",
+          "+38%"
+        ],
+        [
+          "UK physical launch",
+          "Biggest since FIFA 20 (2019)"
+        ],
+        [
+          "France physical",
+          "1 million+ in three days"
+        ]
+      ],
+      "body": "Grand Theft Auto VI didn't just sell software. It sold consoles too. In the UK, sales of Xbox Series X|S rose 75% in the game's launch week, the biggest jump for Xbox hardware since 2024, according to data reported by The Game Business and picked up by Pure Xbox. PS5 sales rose 46%.\nAcross all formats, UK console sales were up 38%, on top of a 29% rise the week before. No unit numbers were given.\n## A big week for boxes\nGTA VI's physical edition sold strongly across Europe, even though the box holds a download code rather than a disc. In the UK it was the biggest physical launch since FIFA 20 in September 2019, and the 17th biggest since records began in 1995, based on NielsenIQ data. NielsenIQ put its UK boxed revenue at about £32 million in its first three days.\nElsewhere, Spanish charts called it the biggest physical launch in the country's history, and the game sold more than a million physical copies in France in three days, according to the report.\n## Context\nGTA VI topped the UK boxed chart in its first week, and Rockstar has put its day-one retail sales at $3.79 billion. Sony has said it was the biggest launch in PlayStation history. The hardware bump for Xbox is notable because Microsoft's console sales have trailed PS5 for most of this generation. Pure Xbox also notes a separate report that US Xbox hardware spending rose 42% year on year in October.",
+      "sources": [
+        {
+          "name": "Pure Xbox",
+          "url": "https://www.purexbox.com/news/2026/11/xbox-console-sales-get-a-huge-boost-in-the-uk-while-gta-6-breaks-records-for-physical-games"
+        }
+      ]
+    },
+    {
+      "slug": "analyst-console-price-cuts-not-until-2028-dram-ai-demand",
+      "section": "industry",
+      "date": "2026-11-28",
+      "title": "Don't expect console price cuts before 2028, an S&P analyst says",
+      "dek": "Memory chips bought up for AI data centres are keeping hardware costs high, according to S&P's Neil Barbour, and new supply could be absorbed fast.",
+      "facts": [
+        [
+          "Analyst",
+          "Neil Barbour, S&P Global Market Intelligence"
+        ],
+        [
+          "Earliest price cuts",
+          "2028"
+        ],
+        [
+          "Main cause",
+          "DRAM demand from AI data centres"
+        ],
+        [
+          "Interview",
+          "GamesIndustry.biz"
+        ]
+      ],
+      "body": "Anyone waiting for consoles to get cheaper may be waiting a while. Neil Barbour, an analyst at S&P Global Market Intelligence, told GamesIndustry.biz that hardware price cuts are unlikely until at least 2028, as reported by Pure Xbox.\n## Memory is the problem\nThe main reason is DRAM. Memory makers are selling huge amounts to AI data centres, which leaves less for consoles, PCs and other devices and pushes prices up. S&P's Kagan unit expects memory production capacity to grow sharply over the next two years, from about 184,000 units by the end of 2026 to 434,000 by the end of 2027 and 819,000 in 2028.\nThat growth is why 2028 is the earliest point at which prices might start to ease. But if data-centre demand keeps climbing, the extra supply could be soaked up quickly, and relief for consoles could come later still.\n## What it means for new hardware\nBarbour suggested that if Microsoft is short of Xbox Series consoles, it will probably wait for component supply to recover before making a big push with new hardware. Microsoft's next console, Project Helix, is rumoured for 2028, with some reports suggesting a price above $1,000. Neither the date nor the price has been confirmed.\nIt fits a wider pattern. Console prices have gone up rather than down this generation, PlayStation's Black Friday sale left the PS5 itself out, and PlayStation creator Ken Kutaragi said this week that current console prices aren't healthy.",
+      "sources": [
+        {
+          "name": "Pure Xbox",
+          "url": "https://www.purexbox.com/news/2026/11/analyst-suggests-console-prices-wont-drop-until-at-least-2028"
+        }
+      ]
+    },
+    {
+      "slug": "xbox-matthew-ball-first-party-branding-fix-2027",
+      "section": "news",
+      "date": "2026-11-28",
+      "title": "Xbox strategy chief says the company will fix how it brands its games in 2027",
+      "dek": "Matthew Ball responded to criticism that Xbox doesn't tie games like Fallout and Diablo to its brand, saying a fix will roll out next year.",
+      "facts": [
+        [
+          "Who",
+          "Matthew Ball, Xbox chief strategy officer"
+        ],
+        [
+          "Promise",
+          "Branding fix in 2027"
+        ],
+        [
+          "Where",
+          "Post on X, November 26"
+        ],
+        [
+          "Exclusivity change",
+          "None announced"
+        ]
+      ],
+      "body": "Xbox says it is going to do a better job of putting its name on its own games. Matthew Ball, the company's chief strategy officer, posted on X on November 26 that Xbox is fixing the problem and will roll the change out in 2027, according to Pure Xbox.\n## The complaint\nBall was replying to a long-running criticism from fans and press. Windows Central editor Jez Corden said Xbox is weak at linking its games to its brand, and fans on social media pointed to recent first-party announcements, including StarCraft, Diablo and Fallout projects, that didn't make it clear they come from Xbox studios.\nThe issue has grown as Microsoft puts more of its games on PlayStation and Switch 2. Many players don't realise that series like Fallout, Diablo, Call of Duty and Doom are now owned by Xbox.\n## What it means\nBall didn't give details. Pure Xbox reads the post as a promise of more visible Xbox branding when first-party games are revealed and marketed. It doesn't signal any change to Microsoft's multiplatform strategy or a return to exclusives.\nXbox marked its 25th anniversary earlier this month with a run of announcements, including Wolfenstein 3.",
+      "sources": [
+        {
+          "name": "Pure Xbox",
+          "url": "https://www.purexbox.com/news/2026/11/xbox-cso-responds-to-criticism-around-game-branding-promises-to-fix-in-2027"
+        }
+      ]
     }
   ],
   "releases": [
-    {
-      "date": "2026-11-27",
-      "title": "Arkheron (Game Preview)",
-      "platforms": "Xbox Series X|S, PC",
-      "note": "Day one on Game Pass",
-      "link": "xbox-game-pass-november-2026-wave-2-outlast-trials-hela"
-    },
-    {
-      "date": "2026-11-27",
-      "title": "Cherry Time (Team Cherry showcase)",
-      "platforms": "Livestream",
-      "note": "Event; Silksong: Sea of Sorrow update",
-      "link": "team-cherry-cherry-time-showcase-silksong-sea-of-sorrow-november-27"
-    },
     {
       "date": "2026-12-01",
       "title": "PS Plus December games: Tony Hawk's Pro Skater 3+4, Dragon Ball Xenoverse 2, Amnesia: The Bunker",
@@ -2536,10 +2735,24 @@
       "note": ""
     },
     {
+      "date": "2026-12-11",
+      "title": "Hollow Knight: Silksong – Sea of Sorrow",
+      "platforms": "All Silksong platforms",
+      "note": "Free expansion",
+      "link": "silksong-sea-of-sorrow-free-december-11-team-cherry-presents"
+    },
+    {
       "date": "2026-12-14",
       "title": "STARDUST: Wish of Witch",
       "platforms": "PS5, Switch 2",
       "note": "Digital; already on PC"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Yooka-Laylee and the Impossible Lair: Definitive Edition",
+      "platforms": "PS5, Switch 2",
+      "note": "Not coming to Xbox Series X|S",
+      "link": "yooka-laylee-impossible-lair-definitive-edition-skips-xbox-series"
     },
     {
       "date": "2026-12-17",
@@ -2556,10 +2769,6 @@
     }
   ],
   "releaseSources": [
-    {
-      "name": "Xbox Wire",
-      "url": "https://news.xbox.com/en-us/2026/11/17/xbox-game-pass-november-2026-wave-2/"
-    },
     {
       "name": "Steam (Dawn of War IV)",
       "url": "https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/"
@@ -2593,16 +2802,20 @@
       "url": "https://www.icy-veins.com/wow-classic/news/warcraft-forever-releases-november-4-beta-starts-september-17/"
     },
     {
-      "name": "GGRecon (Cherry Time)",
-      "url": "https://www.ggrecon.com/articles/silksong-sea-of-sorrow-cherry-time/"
-    },
-    {
       "name": "PlayStation Blog (PS Plus)",
       "url": "https://blog.playstation.com/2026/11/25/playstation-plus-monthly-games-for-december-tony-hawks-pro-skater-34-dragon-ball-xenoverse-2-amnesia-the-bunker/"
     },
     {
       "name": "Gematsu (STARDUST)",
       "url": "https://www.gematsu.com/2026/11/stardust-wish-of-witch-for-ps5-switch-2-launches-december-14"
+    },
+    {
+      "name": "GGRecon (Sea of Sorrow)",
+      "url": "https://www.ggrecon.com/articles/silksong-sea-of-sorrow-december-11/"
+    },
+    {
+      "name": "Pure Xbox (Yooka-Laylee)",
+      "url": "https://www.purexbox.com/news/2026/11/yooka-laylee-developer-issues-statement-on-why-definitive-edition-is-skipping-xbox"
     }
   ]
 }
