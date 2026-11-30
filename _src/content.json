@@ -1,6 +1,6 @@
 {
-  "edition": "2026-11-29",
-  "lead": "elder-scrolls-6-sentinel-todd-howard-hammerfell-good-clip",
+  "edition": "2026-11-30",
+  "lead": "gta-vi-update-1-003-000-patch-notes-progress-blockers-crashes",
   "leadCallout": null,
   "articles": [
     {
@@ -2906,6 +2906,158 @@
           "url": "https://cogconnected.com/2026/11/the-eminence-in-shadow-phantom-echoes-is-coming-to-pc-ps5-and-switch-2-in-may-2027/"
         }
       ]
+    },
+    {
+      "slug": "gta-vi-update-1-003-000-patch-notes-progress-blockers-crashes",
+      "section": "news",
+      "date": "2026-11-30",
+      "title": "GTA VI update 1.003.000 targets story blockers, crashes and stuck weather",
+      "dek": "Rockstar's third update since launch is its biggest yet, with fixes for missions that won't progress, black-screen softlocks and an Xbox frame-rate bug after Quick Resume.",
+      "facts": [
+        [
+          "Version",
+          "1.003.000"
+        ],
+        [
+          "Platforms",
+          "PS5, Xbox Series X|S"
+        ],
+        [
+          "Size",
+          "About 1.2GB on PS5, 2.3GB on Xbox Series X|S (per Game Rant)"
+        ],
+        [
+          "Rollout",
+          "From November 30, 2026"
+        ],
+        [
+          "Previous update",
+          "1.002.002, November 23"
+        ]
+      ],
+      "body": "Grand Theft Auto VI received another update on November 30, and this one comes with a long list of fixes. According to Game Rant, which ran through Rockstar's support notes, version 1.003.000 is rolling out on PS5 and Xbox Series X|S over the course of the day.\nIt is the largest patch since the game launched on November 19. Game Rant puts the download at about 1.2GB on PS5 and about 2.3GB on Xbox Series X|S.\n## The headline fixes\nThe most important changes deal with problems that could stop a playthrough in its tracks:\n- Issues that blocked story progress in every chapter, plus optional missions that got stuck or never became available\n- Weather that stopped changing or cycled too quickly, and time of day not advancing in Chapter 2\n- Black screens that left players stuck, and a range of crashes\n- A wrong frame rate on Xbox after resuming the game with Quick Resume\n- A false warning that the game was unable to autosave\n- Missing or out-of-sync audio and GPS route problems\n- Ultimate Edition content missing from in-game stores\nGame Rant notes that the weather fix may not fully solve the problem for everyone.\n## Dozens more fixes\nBeyond the headline list, the notes run through sections on the player character, partner behavior, pedestrians, police and Wanted Levels, stores, activities, graphics, vehicles and the interface. They cover things like characters warping across the map, partners getting stuck or ignoring combat, empty bars and clubs, stunt jumps that didn't register, and vehicles falling through the ground.\nThe previous update, 1.002.002, arrived on November 23 and focused on broken autosaves and stuck Wanted Levels. Rockstar still has not said anything about a PC version or the game's online mode.\nUpdates are rolling out gradually, so players can check for the patch manually from their console's game menu.",
+      "sources": [
+        {
+          "name": "Game Rant",
+          "url": "https://gamerant.com/new-gta-6-update-patch-notes-november-30-2026/"
+        }
+      ]
+    },
+    {
+      "slug": "red-dead-redemption-2-steam-record-105033-players-gta-vi-pc",
+      "section": "news",
+      "date": "2026-11-30",
+      "title": "Red Dead Redemption 2 hits a record 105,033 players on Steam as PC fans wait for GTA VI",
+      "dek": "Seven years after its PC debut, Rockstar's western set a new all-time Steam peak on November 29, helped by a $14.99 Black Friday price.",
+      "facts": [
+        [
+          "New peak",
+          "105,033 concurrent players, November 29, 2026"
+        ],
+        [
+          "Old record",
+          "99,993, February 2025"
+        ],
+        [
+          "Steam price",
+          "$14.99 (75% off) until December 7"
+        ],
+        [
+          "Lifetime sales",
+          "Over 89 million, per Take-Two"
+        ],
+        [
+          "Data",
+          "SteamDB"
+        ]
+      ],
+      "body": "Red Dead Redemption 2 has never had more people playing it at once on Steam. According to SteamDB figures reported by IGN and others, the game peaked at 105,033 concurrent players on November 29, 2026.\nThat beats the previous record of 99,993, set in February 2025, by about 5,000 players. The game first came to PC in late 2019.\n## Why now\nTwo things look to be driving the surge, though neither Rockstar nor Valve has commented. First, the game is on sale: the standard edition is 75% off on Steam at $14.99 until December 7 as part of the Black Friday sales. RDR2.org points out that the same discount in October didn't set a record.\nSecond, Grand Theft Auto VI launched on November 19 on PS5 and Xbox Series X|S only. PC players who want a big open-world Rockstar game this holiday have nowhere else to turn. SteamDB's charts show daily peaks below 70,000 around November 22, climbing to nearly 100,000 by November 28.\n## Still no GTA VI on PC\nRockstar has not announced a PC version of GTA VI. COGconnected notes that GamesBeat reported in October that a PC version was being targeted for the first quarter of 2027, but that is unconfirmed.\nTake-Two has said Red Dead Redemption 2 has sold more than 89 million copies across all platforms.",
+      "sources": [
+        {
+          "name": "RDR2.org",
+          "url": "https://www.rdr2.org/news/red-dead-redemption-2-just-hit-its-biggest-steam-player-count-ever/"
+        },
+        {
+          "name": "COGconnected",
+          "url": "https://cogconnected.com/2026/11/red-dead-redemption-2-hits-new-steam-player-record-as-gta-6-pc-port-wait-continues/"
+        }
+      ]
+    },
+    {
+      "slug": "fatal-fury-city-of-the-wolves-reina-december-17-season-4-rise-of-the-eclipse",
+      "section": "news",
+      "date": "2026-11-30",
+      "title": "Fatal Fury: City of the Wolves adds Tekken's Reina on December 17, Season 4 starts in January",
+      "dek": "SNK dated the last Season 3 fighter and announced Season 4: Rise of the Eclipse during the SNK World Championship 2026 Finals weekend.",
+      "facts": [
+        [
+          "Reina release",
+          "December 17, 2026"
+        ],
+        [
+          "Season 4",
+          "Rise of the Eclipse, from January 2027"
+        ],
+        [
+          "Announced",
+          "November 29, 2026"
+        ],
+        [
+          "Platforms",
+          "PS5, PS4, Xbox Series X|S, Switch 2, PC"
+        ],
+        [
+          "Price",
+          "Not announced"
+        ]
+      ],
+      "body": "SNK has set a date for the last fighter of Fatal Fury: City of the Wolves' third season. Reina, the Tekken 8 character first announced as a guest in October, arrives on December 17, according to Gematsu.\nSNK also released a second trailer for Reina, which EventHubs describes as showing her facing off against series regular Rock Howard.\n## Season 4: Rise of the Eclipse\nThe bigger news for players planning ahead is that the game's support continues into 2027. SNK announced a fourth season of extra characters, called Season 4: Rise of the Eclipse, which begins in January 2027.\nThe announce trailer shows the season's name but no silhouettes, and SNK hasn't said how many characters it includes, who they are, or what the season pass will cost. EventHubs expects about six fighters based on earlier seasons, but that is a guess.\nThe news came on November 29, the final day of the SNK World Championship 2026 Finals, held on a special stage at DreamHack Stockholm in Sweden from November 27 to 29. The event had a total prize pool of $4.2 million across its qualifiers and finals, with $1.5 million going to the City of the Wolves tournament. SNK had scheduled its 2027 esports plans for the same day.\nFatal Fury: City of the Wolves is available now on PS5, PS4, Xbox Series X|S, Switch 2 and PC through Steam and the Epic Games Store.",
+      "sources": [
+        {
+          "name": "Gematsu",
+          "url": "https://www.gematsu.com/2026/11/fatal-fury-city-of-the-wolves-dlc-character-reina-launches-december-17-season-4-announced"
+        },
+        {
+          "name": "EventHubs",
+          "url": "https://www.eventhubs.com/news/2026/nov/29/season-4-ffcotw-january-reveal/"
+        },
+        {
+          "name": "Inven Global",
+          "url": "https://www.invenglobal.com/articles/28721/snk-world-championship-2026-finals-kicks-off-november-27"
+        }
+      ]
+    },
+    {
+      "slug": "playstation-plus-leaving-december-15-2026-granblue-fantasy-relink-somerville",
+      "section": "news",
+      "date": "2026-11-30",
+      "title": "Granblue Fantasy: Relink and Somerville are leaving PlayStation Plus on December 15",
+      "dek": "Six games are set to leave the PS Plus Game Catalog in mid-December, two of them only in some regions.",
+      "facts": [
+        [
+          "Leaving",
+          "December 15, 2026"
+        ],
+        [
+          "Games",
+          "6 (2 in select regions only)"
+        ],
+        [
+          "Tiers affected",
+          "PS Plus Extra and Premium"
+        ],
+        [
+          "Biggest name",
+          "Granblue Fantasy: Relink"
+        ]
+      ],
+      "body": "Subscribers to PlayStation Plus Extra and Premium have about two weeks left to finish a handful of games in the Game Catalog. According to Notebookcheck, which credits Sony, six games leave the service on December 15, 2026.\n## The games leaving\n- Granblue Fantasy: Relink\n- Somerville\n- Fade to Silence\n- Dark Rose Valkyrie\n- Root Letter (select regions only)\n- Jake Hunter: Prism of Eyes (select regions only)\nThe most notable loss is Granblue Fantasy: Relink, Cygames' action RPG. Somerville, the sci-fi adventure from Jumpship, is a short game that can be finished well before the deadline.\n## What to know\nThe Game Catalog is the library of downloadable games included with the Extra and Premium tiers, separate from the Monthly Games that every tier gets. Once a game leaves the catalog, subscribers can no longer play it unless they buy it. Save files are usually kept, so players who buy a game later can pick up where they left off.\nThe list is smaller than November's, which saw 12 games leave. December's Monthly Games, available from December 1 to all tiers, are Tony Hawk's Pro Skater 3+4, Dragon Ball Xenoverse 2 and Amnesia: The Bunker. Sony hasn't yet announced the Game Catalog additions for December.",
+      "sources": [
+        {
+          "name": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/Sony-reveals-6-games-leaving-PlayStation-Plus-in-December-2026.1462810.0.html"
+        }
+      ]
     }
   ],
   "releases": [
@@ -2917,19 +3069,6 @@
       "link": "playstation-plus-december-2026-tony-hawks-pro-skater-3-4-dragon-ball-xenoverse-2-amnesia"
     },
     {
-      "date": "2026-12-01",
-      "title": "skate. Update 0.33.1",
-      "platforms": "All skate. platforms",
-      "note": "Seasons and skate.Pass end",
-      "link": "skate-ends-seasons-skate-pass-tix-december-1-update-0-33-1"
-    },
-    {
-      "date": "2026-12-03",
-      "title": "Xenoblade Chronicles 3 – Nintendo Switch 2 Edition",
-      "platforms": "Switch 2",
-      "note": "$9.99 upgrade pack"
-    },
-    {
       "date": "2026-12-03",
       "title": "Warhammer 40,000: Dawn of War IV",
       "platforms": "PC",
@@ -2939,6 +3078,12 @@
       "date": "2026-12-03",
       "title": "Rayman Legends Retold",
       "platforms": "PS5, Xbox Series X|S, Switch 2, PC",
+      "note": ""
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Dragon Quest Monsters: The Withered World",
+      "platforms": "PS5, Xbox Series X|S, Switch, Switch 2, PC",
       "note": ""
     },
     {
@@ -2988,16 +3133,19 @@
       "platforms": "PS5, PC",
       "note": "Final DLC, moved up from February",
       "link": "nioh-3-bloody-insurrection-dlc-december-17-xbox-january-28"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Fatal Fury: City of the Wolves – Reina",
+      "platforms": "PS5, PS4, Xbox Series X|S, Switch 2, PC",
+      "note": "Final Season 3 DLC fighter",
+      "link": "fatal-fury-city-of-the-wolves-reina-december-17-season-4-rise-of-the-eclipse"
     }
   ],
   "releaseSources": [
     {
       "name": "Steam (Dawn of War IV)",
       "url": "https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/"
-    },
-    {
-      "name": "Game Informer",
-      "url": "https://gameinformer.com/nintendo-direct/2026/09/09/xenoblade-chronicles-3-switch-2-edition-adds-a-survivors-like-mode-and"
     },
     {
       "name": "Metacritic (Rayman Legends Retold)",
@@ -3036,8 +3184,12 @@
       "url": "https://screenrant.com/warframe-tau-release-date/"
     },
     {
-      "name": "GGRecon (skate.)",
-      "url": "https://www.ggrecon.com/articles/skate-ditching-seasons-december-1/"
+      "name": "Pure Xbox (Dragon Quest Monsters)",
+      "url": "https://www.purexbox.com/news/2026/11/these-40plus-games-are-coming-to-xbox-next-week-november-30-december-4"
+    },
+    {
+      "name": "Gematsu (Fatal Fury)",
+      "url": "https://www.gematsu.com/2026/11/fatal-fury-city-of-the-wolves-dlc-character-reina-launches-december-17-season-4-announced"
     }
   ]
 }
