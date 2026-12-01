@@ -1,7 +1,10 @@
 {
-  "edition": "2026-11-30",
-  "lead": "gta-vi-update-1-003-000-patch-notes-progress-blockers-crashes",
-  "leadCallout": null,
+  "edition": "2026-12-01",
+  "lead": "gta-vi-the-album-number-one-billboard-200-first-game-soundtrack",
+  "leadCallout": {
+    "big": "No. 1",
+    "small": "GTA VI: The Album's Billboard 200 debut, on 165,000 US album units"
+  },
   "articles": [
     {
       "slug": "gta-vi-first-day-sales-24-million-2-36-billion-sensor-tower",
@@ -3058,6 +3061,234 @@
           "url": "https://www.notebookcheck.net/Sony-reveals-6-games-leaving-PlayStation-Plus-in-December-2026.1462810.0.html"
         }
       ]
+    },
+    {
+      "slug": "gta-vi-the-album-number-one-billboard-200-first-game-soundtrack",
+      "section": "news",
+      "date": "2026-12-01",
+      "title": "GTA VI: The Album debuts at No. 1 on the Billboard 200, a first for a game soundtrack",
+      "dek": "Rockstar's 34-track companion album moved the equivalent of 165,000 US album units in its first full week, according to Billboard.",
+      "facts": [
+        [
+          "Chart",
+          "Billboard 200, dated December 5"
+        ],
+        [
+          "Position",
+          "No. 1 debut"
+        ],
+        [
+          "First-week units",
+          "165,000 equivalent album units (US)"
+        ],
+        [
+          "Released",
+          "November 20 (Deluxe: November 23)"
+        ],
+        [
+          "Tracks",
+          "34 standard, 57 on the Deluxe Edition"
+        ],
+        [
+          "Next",
+          "Justice's official score, December 11"
+        ]
+      ],
+      "body": "Grand Theft Auto VI's success has spilled over into the music charts. According to Billboard, as reported by Video Games Chronicle, Grand Theft Auto VI: The Album will debut at No. 1 on the Billboard 200 chart dated December 5.\nThe album earned the equivalent of 165,000 US album units in the tracking week ending November 26, a figure that combines sales and streaming. Billboard says it is the first video game soundtrack ever to top the chart, and the first to even reach the top 20.\n## A big release built around a big game\nThe 34-track album came out on November 20, the day after GTA VI launched on PS5 and Xbox Series X|S, on streaming services, CD and vinyl. A Deluxe Edition followed on November 23 with 23 more tracks, bringing the total to 57. The lineup includes original songs from artists such as Lana Del Rey, Dua Lipa, Future, Travis Scott, SZA and Morgan Wallen.\nIt is also the first soundtrack of any kind to top the Billboard 200 in more than a year, VGC notes.\n## Other game music on the chart\nGTA VI isn't the only game on this week's list. VGC points to Clair Obscur: Expedition 33 at No. 29, BTS World at No. 26 and Halo 4 at No. 50.\n## What's next\nRockstar has more music on the way. A separate official score for the game, composed by French electronic duo Justice, is due on December 11.\nThe chart win is another sign of how far the game's launch has reached beyond players. Take-Two has already called GTA VI the biggest entertainment launch ever, and the in-game radio has long been one of the series' calling cards.",
+      "sources": [
+        {
+          "name": "Video Games Chronicle",
+          "url": "https://www.videogameschronicle.com/news/gta-6-the-album-tops-the-billboard-200-becoming-the-first-video-game-soundtrack-to-even-reach-the-top-20/"
+        }
+      ]
+    },
+    {
+      "slug": "metro-gamecentral-closes-after-16-years-uk-games-journalism",
+      "section": "industry",
+      "date": "2026-12-01",
+      "title": "Metro shuts down GameCentral after 16 years of games coverage",
+      "dek": "The UK newspaper's long-running games section, which began life on Teletext, published its last day of coverage on November 30.",
+      "facts": [
+        [
+          "Outlet",
+          "GameCentral (Metro, UK)"
+        ],
+        [
+          "Owner",
+          "Daily Mail and General Trust"
+        ],
+        [
+          "At Metro since",
+          "2010"
+        ],
+        [
+          "Origins",
+          "Teletext, after Digitiser"
+        ],
+        [
+          "Last day",
+          "November 30, 2026"
+        ]
+      ],
+      "body": "UK newspaper Metro has closed GameCentral, its dedicated video games section, after 16 years, according to Video Games Chronicle.\nA statement on Metro's website said November 30 was the last day of games coverage. GameCentral was run by journalist David Jenkins, and Metro is owned by Daily Mail and General Trust. No reason for the closure was given in the coverage.\n## A long history\nGameCentral's roots go back further than its time at Metro. The brand started on Teletext, the UK's television text service, where it replaced the famous Digitiser games page. It moved to Metro in 2010 and became known for its reviews, news and a busy reader-letters section.\nMetro's statement noted that GameCentral had grown prominent enough to sit on the jury for The Game Awards. Its team finished judging this year's show, which airs on December 10, before the section shut down.\n## Part of a wider downturn\nVGC places the closure in the context of a shrinking games media industry. It cites data from Press Engine, provided to VGC in October 2025, which found that more than 1,200 games journalists had left the media over the previous two years. Cuts and closures have continued since then.\nThe loss of GameCentral removes one of the few games sections still running inside a national UK newspaper. Like many outlets, it relied on advertising tied to search and social traffic, a model that has come under heavy pressure across the industry.",
+      "sources": [
+        {
+          "name": "Video Games Chronicle",
+          "url": "https://www.videogameschronicle.com/news/metro-closes-gamecentral-after-16-years-of-coverage/"
+        }
+      ]
+    },
+    {
+      "slug": "phantom-blade-zero-new-gameplay-content-one-month-four-million",
+      "section": "news",
+      "date": "2026-12-01",
+      "title": "Phantom Blade Zero is getting new gameplay content, S-Game says one month after launch",
+      "dek": "The studio marked the action game's first month by confirming new content is in development and sharing player numbers, including a Steam peak of 830,000.",
+      "facts": [
+        [
+          "Developer",
+          "S-Game"
+        ],
+        [
+          "Launched",
+          "October 29, 2026 (PS5, PC)"
+        ],
+        [
+          "Sales",
+          "4 million in 72 hours"
+        ],
+        [
+          "Steam peak",
+          "830,000 concurrent players"
+        ],
+        [
+          "Steam reviews",
+          "250,000+, 95% positive"
+        ],
+        [
+          "Physical PS5 edition",
+          "2027"
+        ]
+      ],
+      "body": "S-Game says more is coming for Phantom Blade Zero. In a message marking one month since launch, reported by Gematsu, the studio confirmed that new gameplay content is in development. It did not say what form that content will take or when it will arrive.\nThe message was signed by Soulframe Liang, S-Game's creative director and CEO.\n## The numbers so far\nThe Chinese studio used the anniversary to share a set of figures:\n- The game sold four million copies in its first 72 hours.\n- It peaked at 830,000 concurrent players on Steam, and daily peaks are still above 100,000.\n- It has passed 250,000 Steam reviews, and the share of positive reviews has climbed from 79% at launch to 95%.\n- Its user rating on PS5 stands at 4.77.\n- Nearly half of all players have finished the game.\n## Background\nPhantom Blade Zero is a fast, stylish action game set in a dark martial-arts world, and it was one of the most anticipated releases out of China after years of eye-catching trailers. It launched on October 29 on PS5 and on PC through Steam and the Epic Games Store.\nThe rising review score suggests post-launch patches have landed well with players. S-Game also confirmed that a physical PS5 edition is planned for 2027.\nWith completion rates that high, new content is likely to be welcome. Details are expected later.",
+      "sources": [
+        {
+          "name": "Gematsu",
+          "url": "https://www.gematsu.com/2026/11/phantom-blade-zero-new-gameplay-content-in-development"
+        }
+      ]
+    },
+    {
+      "slug": "devolver-direct-volvys-game-factory-december-3-pc-gaming-show-most-wanted",
+      "section": "news",
+      "date": "2026-12-01",
+      "title": "Devolver Direct: Volvy's Game Factory streams December 3 after the PC Gaming Show",
+      "dek": "Devolver Digital's latest showcase airs Thursday at 2pm PT, straight after the PC Gaming Show: Most Wanted and its 70-plus games.",
+      "facts": [
+        [
+          "Date",
+          "December 3, 2026"
+        ],
+        [
+          "Time",
+          "2pm PT / 5pm ET / 10pm GMT"
+        ],
+        [
+          "Where",
+          "YouTube and Twitch"
+        ],
+        [
+          "Lead-in",
+          "PC Gaming Show 2026: Most Wanted (70+ games)"
+        ],
+        [
+          "Publisher",
+          "Devolver Digital"
+        ]
+      ],
+      "body": "Devolver Digital is holding another of its showcases this week. According to Gematsu, Devolver Direct: Volvy's Game Factory streams on Thursday, December 3, at 2pm PT, 5pm ET, which is 10pm in the UK.\nThe show will be streamed on YouTube and Twitch. Devolver released a short teaser to announce it, but hasn't said which games will appear.\n## A double bill\nThe Direct follows straight on from PC Gaming Show 2026: Most Wanted, which is set to feature more than 70 games. The pairing means viewers can watch both shows back to back on Thursday.\n## What to expect\nDevolver's Directs are known for mixing new game reveals and release dates with comedy sketches and an ongoing storyline. The publisher behind games such as Cult of the Lamb, Enter the Gungeon and Hotline Miami usually uses the show to reveal new indie titles and share updates on games already announced.\nThe timing also puts the show a week before The Game Awards on December 10, the biggest night of the season for game announcements. Robot Ninja will cover the major news from both shows.",
+      "sources": [
+        {
+          "name": "Gematsu",
+          "url": "https://www.gematsu.com/2026/11/devolver-direct-volvys-game-factory-set-for-december-3"
+        }
+      ]
+    },
+    {
+      "slug": "jurassic-world-evolution-3-sanctuary-expansion-dlc-december-8",
+      "section": "news",
+      "date": "2026-12-01",
+      "title": "Jurassic World Evolution 3's Sanctuary Expansion launches December 8 with eight new species",
+      "dek": "Frontier's first big expansion adds a standalone rescue campaign across Kenya, Indonesia and Suriname, plus an African savannah biome.",
+      "facts": [
+        [
+          "Game",
+          "Jurassic World Evolution 3"
+        ],
+        [
+          "DLC",
+          "Sanctuary Expansion"
+        ],
+        [
+          "Release",
+          "December 8, 2026"
+        ],
+        [
+          "New species",
+          "8"
+        ],
+        [
+          "Platforms",
+          "PS5, Xbox Series X|S, PC"
+        ],
+        [
+          "Developer",
+          "Frontier Developments"
+        ]
+      ],
+      "body": "Frontier Developments has announced the Sanctuary Expansion for Jurassic World Evolution 3, and it is due out next week. According to Gematsu, the DLC launches on December 8.\n## What it adds\nThe expansion takes a different angle from the main game's theme-park building. Instead of running a park for paying guests, players run sanctuaries that rescue and care for dinosaurs.\n- A standalone campaign set across Kenya, Indonesia and Suriname.\n- A new African savannah biome.\n- Eight new species, among them Rugops, Sarcosuchus, Helicoprion, Spinosaurus mirabilis and the giant sea turtle Archelon.\n- New systems for rescue, rehabilitation and trading animals.\n- Hundreds of new scenery pieces.\n## Platforms and price\nJurassic World Evolution 3 is out now on PS5, Xbox Series X|S and PC through Steam, the Epic Games Store and the Microsoft Store. Frontier hasn't yet listed a price for the expansion in the coverage.\nThe park-management series has been one of Frontier's most dependable earners, and paid expansions like this one are a key part of how the studio supports its games after launch.",
+      "sources": [
+        {
+          "name": "Gematsu",
+          "url": "https://www.gematsu.com/2026/11/jurassic-world-evolution-3-dlc-sanctuary-expansion-announced"
+        }
+      ]
+    },
+    {
+      "slug": "attack-on-titan-3-demo-out-now-full-game-december-10",
+      "section": "news",
+      "date": "2026-12-01",
+      "title": "Attack on Titan 3 demo is out now ahead of the December 10 launch",
+      "dek": "Koei Tecmo's free demo includes a story section, ODM-gear combat and the character creator, and its save unlocks a bonus item in the full game.",
+      "facts": [
+        [
+          "Demo",
+          "Out December 1"
+        ],
+        [
+          "Full release",
+          "December 10, 2026"
+        ],
+        [
+          "Platforms",
+          "PS5, Xbox Series X|S, Switch 2, PC (Steam)"
+        ],
+        [
+          "Developer",
+          "Omega Force / Koei Tecmo"
+        ],
+        [
+          "Demo bonus",
+          "Wings of Freedom Glasses"
+        ]
+      ],
+      "body": "Players can try Attack on Titan 3 before it launches. According to Gematsu, Koei Tecmo and developer Omega Force released a free demo on December 1. It went live first in regions where it was already December 1.\n## What's in the demo\n- A section of the story, adapted for the demo.\n- Combat using the omni-directional mobility (ODM) gear, which lets players swing around Titans and slice at their weak points.\n- A casual control option for players who want an easier time.\n- The character creator.\nSave data from the demo unlocks the Wings of Freedom Glasses, a cosmetic item, in the full game.\n## Release details\nThe full game launches on December 10 on PS5, Xbox Series X|S, Switch 2 and PC through Steam. That is the same day as The Game Awards.\nOmega Force, best known for the Dynasty Warriors series, made the two previous Attack on Titan games, which were based on the hit anime and manga by Hajime Isayama. This third game arrives after the anime's story concluded, giving the studio the full saga to draw on.",
+      "sources": [
+        {
+          "name": "Gematsu",
+          "url": "https://www.gematsu.com/2026/11/attack-on-titan-3-demo-launches-december-1"
+        }
+      ]
     }
   ],
   "releases": [
@@ -3087,11 +3318,18 @@
       "note": ""
     },
     {
-      "date": "2026-12-09",
-      "title": "World of Warcraft: Forever raids unlock",
-      "platforms": "PC, Mac",
-      "note": "Barrow Deeps, Hyjal Summit, Onyxia's Lair",
-      "link": "world-of-warcraft-forever-launch"
+      "date": "2026-12-03",
+      "title": "Devolver Direct: Volvy's Game Factory",
+      "platforms": "Livestream",
+      "note": "Event, 2pm PT after PC Gaming Show: Most Wanted",
+      "link": "devolver-direct-volvys-game-factory-december-3-pc-gaming-show-most-wanted"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Jurassic World Evolution 3: Sanctuary Expansion",
+      "platforms": "PS5, Xbox Series X|S, PC",
+      "note": "DLC, eight new species",
+      "link": "jurassic-world-evolution-3-sanctuary-expansion-dlc-december-8"
     },
     {
       "date": "2026-12-09",
@@ -3114,6 +3352,13 @@
       "note": ""
     },
     {
+      "date": "2026-12-10",
+      "title": "Attack on Titan 3",
+      "platforms": "PS5, Xbox Series X|S, Switch 2, PC",
+      "note": "Demo out now",
+      "link": "attack-on-titan-3-demo-out-now-full-game-december-10"
+    },
+    {
       "date": "2026-12-11",
       "title": "Hollow Knight: Silksong – Sea of Sorrow",
       "platforms": "All Silksong platforms",
@@ -3121,25 +3366,11 @@
       "link": "silksong-sea-of-sorrow-free-december-11-team-cherry-presents"
     },
     {
-      "date": "2026-12-15",
-      "title": "Yooka-Laylee and the Impossible Lair: Definitive Edition",
-      "platforms": "PS5, Switch 2",
-      "note": "Not coming to Xbox Series X|S",
-      "link": "yooka-laylee-impossible-lair-definitive-edition-skips-xbox-series"
-    },
-    {
       "date": "2026-12-17",
       "title": "Nioh 3: Bloody Insurrection",
       "platforms": "PS5, PC",
       "note": "Final DLC, moved up from February",
       "link": "nioh-3-bloody-insurrection-dlc-december-17-xbox-january-28"
-    },
-    {
-      "date": "2026-12-17",
-      "title": "Fatal Fury: City of the Wolves – Reina",
-      "platforms": "PS5, PS4, Xbox Series X|S, Switch 2, PC",
-      "note": "Final Season 3 DLC fighter",
-      "link": "fatal-fury-city-of-the-wolves-reina-december-17-season-4-rise-of-the-eclipse"
     }
   ],
   "releaseSources": [
@@ -3164,20 +3395,12 @@
       "url": "https://www.gamesradar.com/games/action/ahead-of-schedule-nioh-3-is-getting-its-second-dlc-next-month-and-the-action-series-is-finally-coming-to-xbox-in-january-after-almost-a-decade-of-playstation-exclusivity/"
     },
     {
-      "name": "Icy Veins",
-      "url": "https://www.icy-veins.com/wow-classic/news/warcraft-forever-releases-november-4-beta-starts-september-17/"
-    },
-    {
       "name": "PlayStation Blog (PS Plus)",
       "url": "https://blog.playstation.com/2026/11/25/playstation-plus-monthly-games-for-december-tony-hawks-pro-skater-34-dragon-ball-xenoverse-2-amnesia-the-bunker/"
     },
     {
       "name": "GGRecon (Sea of Sorrow)",
       "url": "https://www.ggrecon.com/articles/silksong-sea-of-sorrow-december-11/"
-    },
-    {
-      "name": "Pure Xbox (Yooka-Laylee)",
-      "url": "https://www.purexbox.com/news/2026/11/yooka-laylee-developer-issues-statement-on-why-definitive-edition-is-skipping-xbox"
     },
     {
       "name": "ScreenRant (Warframe: Tau)",
@@ -3188,8 +3411,16 @@
       "url": "https://www.purexbox.com/news/2026/11/these-40plus-games-are-coming-to-xbox-next-week-november-30-december-4"
     },
     {
-      "name": "Gematsu (Fatal Fury)",
-      "url": "https://www.gematsu.com/2026/11/fatal-fury-city-of-the-wolves-dlc-character-reina-launches-december-17-season-4-announced"
+      "name": "Gematsu (Devolver Direct)",
+      "url": "https://www.gematsu.com/2026/11/devolver-direct-volvys-game-factory-set-for-december-3"
+    },
+    {
+      "name": "Gematsu (Jurassic World Evolution 3)",
+      "url": "https://www.gematsu.com/2026/11/jurassic-world-evolution-3-dlc-sanctuary-expansion-announced"
+    },
+    {
+      "name": "Gematsu (Attack on Titan 3)",
+      "url": "https://www.gematsu.com/2026/11/attack-on-titan-3-demo-launches-december-1"
     }
   ]
 }
