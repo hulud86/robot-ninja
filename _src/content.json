@@ -1,7 +1,10 @@
 {
-  "edition": "2026-12-02",
-  "lead": "kirby-and-the-world-beyond-release-date-march-4-2027-kirby-joy-con-2",
-  "leadCallout": null,
+  "edition": "2026-12-03",
+  "lead": "warhammer-40000-dawn-of-war-iv-reviews-metacritic-84-king-art",
+  "leadCallout": {
+    "big": "84",
+    "small": "Metacritic score for Dawn of War IV, from more than 40 critic reviews"
+  },
   "articles": [
     {
       "slug": "gta-vi-first-day-sales-24-million-2-36-billion-sensor-tower",
@@ -3510,6 +3513,250 @@
           "url": "https://gamerant.com/helldivers-2-cheaper-warbond-700-super-credits/"
         }
       ]
+    },
+    {
+      "slug": "warhammer-40000-dawn-of-war-iv-reviews-metacritic-84-king-art",
+      "section": "reviews",
+      "date": "2026-12-03",
+      "title": "Dawn of War IV reviews: critics hail a return to form for the RTS series",
+      "dek": "KING Art's Warhammer 40,000 strategy game launches on PC with a Metacritic score of 84, praised for its four-faction campaign but dinged for bugs and an uneven story.",
+      "facts": [
+        [
+          "Metacritic",
+          "84 (40 positive, 3 mixed)"
+        ],
+        [
+          "OpenCritic",
+          "84 Top Critic Average, 85% recommend"
+        ],
+        [
+          "Developer",
+          "KING Art"
+        ],
+        [
+          "Publisher",
+          "Deep Silver"
+        ],
+        [
+          "Platform",
+          "PC"
+        ],
+        [
+          "Release",
+          "December 3, 2026"
+        ]
+      ],
+      "body": "Warhammer 40,000: Dawn of War IV is out today on PC, and the reviews suggest the long-dormant strategy series is back on solid ground. The game holds a Metacritic score of 84 from more than 40 critic reviews, with 40 positive, three mixed and none negative. OpenCritic shows the same 84 Top Critic Average, with 85 percent of critics recommending it.\nThe sequel comes from German studio KING Art and publisher Deep Silver, taking over from original series developer Relic. Players who bought the Commander Edition have been playing in early access since November 30.\n## What critics liked\nPC Gamer was the most enthusiastic of the big outlets, scoring it 93 and calling it an all-time great RTS. GamesRadar+ gave it 4.5 out of 5, and DualShockers and MMORPG.com both went with 9 out of 10.\nWargamer's 9/10 review gives a sense of the scale. It estimates 16 to 30 hours for a first run through the single-player story, which is split into four connected campaigns, one each for the Orks, Adeptus Mechanicus, Necrons and Space Marines. Each campaign has 10 to 12 missions, often with a choice of which to tackle, and two of them branch between commanders. Reviewers also praised how differently the factions play, from the cheap Ork hordes to the Necrons, who build only on their own power network.\n## Where it falls short\nThe lower scores focus on the story and on rough edges. TheSixthAxis (8/10) called the narrative uneven and said the factions need balancing, while The Games Machine (7.5/10) flagged inconsistent writing and fiddly melee control. Wargamer listed a string of minor bugs, including unreliable targeting and a framerate drop late in the campaign, though none stopped play.\nMultiplayer is harder to judge so far. Wargamer could not find opponents in public lobbies before launch. The Last Stand co-op wave mode returns, and a free Conquest mode is promised for early next year.\nUser reviews on Metacritic open on December 4.",
+      "sources": [
+        {
+          "name": "Metacritic",
+          "url": "https://www.metacritic.com/game/warhammer-40000-dawn-of-war-iv/"
+        },
+        {
+          "name": "OpenCritic",
+          "url": "https://opencritic.com/game/20785/warhammer-40-000-dawn-of-war-iv"
+        },
+        {
+          "name": "Wargamer",
+          "url": "https://www.wargamer.com/warhammer-40k-dawn-of-war-4/review"
+        }
+      ]
+    },
+    {
+      "slug": "xbox-drops-concept-approval-retail-consoles-devkits-id-xbox-playtest",
+      "section": "industry",
+      "date": "2026-12-03",
+      "title": "Xbox scraps concept approval and lets indie developers use retail consoles as devkits",
+      "dek": "A batch of developer changes removes an up-to-14-day review step, opens private playtests to 10,000 players and adds AMD FSR 4.1.2 upscaling on Xbox.",
+      "facts": [
+        [
+          "Concept approval",
+          "Removed, saving up to 14 business days"
+        ],
+        [
+          "Devkits",
+          "ID@Xbox developers can activate a retail console"
+        ],
+        [
+          "Playtests",
+          "Private builds for up to 10,000 players"
+        ],
+        [
+          "Review codes",
+          "Single-use Playtest codes from December 4"
+        ],
+        [
+          "Upscaling",
+          "AMD FSR 4.1.2 and FSR 4.1.2 Lite"
+        ]
+      ],
+      "body": "Microsoft has announced a long list of changes meant to make it easier and faster to get games onto Xbox, aimed especially at smaller studios. The update was detailed on Xbox Wire on December 2.\n## Fewer hoops before shipping\nThe headline change is the end of up-front concept approval. Until now, developers had to get a game's concept signed off before going further, a review that could take up to 14 business days. That step is gone, though identity checks, legal and safety requirements and release certification all still apply.\nDevelopers in the ID@Xbox indie program can now turn a retail Xbox console into a devkit, rather than first applying for dedicated development hardware. New Xbox PC Remote Tools cut common remote device setup from 10 to 20 minutes down to about one minute, and developer documentation has moved to a searchable public site.\n## Performance tools\nAMD's FSR 4.1.2 upscaling, plus a lighter version, is now available to Xbox games. A new shader compiler in the GDK is said to compile four to five times faster and give up to 16 percent better runtime performance. PC developers can also now self-serve Advanced Shader Delivery, which sends precompiled shaders to players through the Xbox app to cut load times.\nPlayFab Foundation Mode, which unlocks backend services such as matchmaking, progression and in-game economies at no extra cost, is now open to every Xbox title.\n## Testing and reaching players\nDevelopers can now share private builds with up to 10,000 players on PC and Xbox consoles without passing certification or building a full store page. From December 4, they can also hand reviewers single-use codes for those Playtest builds. A new command-line tool for Partner Center tasks is in public preview, and Xbox says it will stop allowing duplicate achievement lists for the same game across platforms.\nFor players, the practical effect should be more games, and earlier testing opportunities, on Xbox hardware.",
+      "sources": [
+        {
+          "name": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/xbox-announces-developer-updates-for-performance-shipping-and-testing"
+        },
+        {
+          "name": "Noisy Pixel",
+          "url": "https://noisypixel.net/microsoft-simplifies-bringing-games-to-xbox-development-publishing/"
+        }
+      ]
+    },
+    {
+      "slug": "twitch-ceo-dan-clancy-stepping-down-no-successor-named",
+      "section": "industry",
+      "date": "2026-12-03",
+      "title": "Twitch CEO Dan Clancy is stepping down after nearly four years",
+      "dek": "Clancy will stay on until Amazon names a replacement, then help with the handover. He says he plans to keep streaming on the platform.",
+      "facts": [
+        [
+          "Announced",
+          "December 2, 2026"
+        ],
+        [
+          "CEO since",
+          "March 2023, succeeding Emmett Shear"
+        ],
+        [
+          "At Twitch since",
+          "2019"
+        ],
+        [
+          "Successor",
+          "Not yet named"
+        ],
+        [
+          "Owner",
+          "Amazon"
+        ]
+      ],
+      "body": "Dan Clancy is stepping down as CEO of Twitch, the Amazon-owned livestreaming platform at the heart of much of gaming culture. He announced the decision on December 2 on Twitch's blog and his own social media account.\nNo successor has been named and there is no departure date. Clancy says he will stay in the role until a new CEO takes over, then help with the transition. According to Streams Charts, Amazon executive Steve Boom told employees to expect more news about the next CEO soon.\n## Why he's leaving\nClancy framed the move as a personal decision. He said the job had taken up much of his time and energy and that he wants room to explore how technology shapes society and how people connect. He also said Twitch is now on a healthier, more sustainable footing than when he took over, though the company did not publish figures to back that up.\nHe plans to stay part of the community as a streamer.\n## A turbulent tenure\nClancy joined Twitch in 2019, overseeing the creator and community side, became president in 2021, and replaced co-founder Emmett Shear as CEO in March 2023. His time in charge included a cut of more than 400 jobs in 2023 and repeated changes to how streamers are paid, as Twitch tried to bring its costs under control inside Amazon and faced rising competition from YouTube and Kick.\nWhoever comes next inherits a platform that remains central to how games are marketed and watched. Twitch was one of the main venues for last month's record-breaking GTA VI launch streams.",
+      "sources": [
+        {
+          "name": "Yahoo Finance / Gadget Review",
+          "url": "https://finance.yahoo.com/media-advertising/articles/twitch-ceo-dan-clancy-stepping-193641689.html"
+        },
+        {
+          "name": "Streams Charts",
+          "url": "https://streamscharts.com/news/dan-clancy-stepping-down-twitch-ceo"
+        }
+      ]
+    },
+    {
+      "slug": "xbox-reportedly-close-to-selling-arkane-lyon-not-ubisoft-blade-2028",
+      "section": "industry",
+      "date": "2026-12-03",
+      "title": "Xbox is reportedly close to selling Arkane Lyon, but not to Ubisoft",
+      "dek": "According to The Verge, Microsoft has an unnamed buyer lined up that would let the Dishonored studio finish Marvel's Blade, reportedly now aimed at 2028.",
+      "facts": [
+        [
+          "Studio",
+          "Arkane Lyon (Dishonored, Deathloop)"
+        ],
+        [
+          "Project",
+          "Marvel's Blade"
+        ],
+        [
+          "Buyer",
+          "Unnamed, according to The Verge"
+        ],
+        [
+          "Ubisoft bid",
+          "Reportedly no longer likely to go ahead"
+        ],
+        [
+          "Blade timing",
+          "Reportedly 2028"
+        ]
+      ],
+      "body": "Microsoft is close to a deal to sell Arkane Lyon, the French studio behind Dishonored and Deathloop, according to a report from The Verge's Tom Warren. The sale would reportedly allow the studio to keep working on Marvel's Blade. Neither Microsoft nor Arkane has confirmed the report.\n## Who's buying\nThe buyer has not been named. Bloomberg had earlier reported that Ubisoft made an offer for the studio, but The Verge says Xbox is no longer likely to move forward with Ubisoft. A management buyout led by studio head Dinga Bakaba, which had also been considered, does not appear to be happening either, according to the report.\nThe Verge says the deal is not expected to be signed or announced until a consultation period with the studio's works council ends later in December. Under French law, staff representatives must be consulted on a change of this kind.\n## What it means for Blade\nAccording to the report, Blade would still launch on Game Pass on day one under the arrangement. The game, first revealed in 2023, is now reportedly targeting 2028.\nXbox's plans for Arkane Lyon have been the subject of months of reports, including claims that Blade had gone over budget. French games union STJV has disputed that, arguing in an open letter that cost overruns were caused by Microsoft's own decisions, including a long hiring freeze.\nMicrosoft already closed Arkane's Austin studio, the maker of Redfall, in 2024.",
+      "sources": [
+        {
+          "name": "Wolf's Gaming Blog",
+          "url": "https://wolfsgamingblog.com/2026/12/01/xbox-has-apparently-found-a-buyer-for-arkane-lyon/"
+        }
+      ]
+    },
+    {
+      "slug": "dan-houser-absurd-ventures-comedy-open-world-game-smilegate-2027-reveal",
+      "section": "news",
+      "date": "2026-12-03",
+      "title": "Dan Houser's comedy open-world game is headed for a 2027 reveal",
+      "dek": "The former Rockstar writer's studio, Absurd Ventures, says Smilegate will publish its satirical action-adventure, with a first look planned for next year.",
+      "facts": [
+        [
+          "Studio",
+          "Absurd Ventures"
+        ],
+        [
+          "Publisher",
+          "Smilegate"
+        ],
+        [
+          "Genre",
+          "Satirical open-world action-adventure"
+        ],
+        [
+          "Setting",
+          "The Absurdaverse"
+        ],
+        [
+          "Reveal",
+          "Planned for 2027"
+        ],
+        [
+          "Platforms",
+          "Not announced"
+        ]
+      ],
+      "body": "Dan Houser, the co-founder of Rockstar Games and a lead writer on GTA V and Red Dead Redemption 2, has given the first real timeline for his next game. His studio, Absurd Ventures, says its untitled comedy open-world game will get an initial reveal in 2027, Kotaku reports.\nThe timing lands just weeks after GTA VI, the first mainline Grand Theft Auto made without Houser, launched to record sales.\n## What we know\nThe game is a satirical action-adventure set in the Absurdaverse, the fictional universe Absurd Ventures has been building through podcasts, comics and audiobooks. Houser describes it as a comedy open-world game full of strange and unhinged characters.\nKorean publisher Smilegate, best known for the online shooter Crossfire, will publish it. According to Kotaku, Smilegate is also helping with a second, unannounced open-world project at the studio.\nThe development team is led by Bret Robbins, creative director on the original Dead Space, and includes veterans of Rockstar, Rocksteady and other studios.\nNo platforms, release window or title have been announced.\n## Background\nHouser left Rockstar in 2020 and founded Absurd Ventures with longtime collaborator Lazlow Jones in 2021. The company has not yet released a game. Smilegate first signed on as a publishing partner for the studio's A Better Paradise universe in 2025.",
+      "sources": [
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/gta-5-and-red-dead-redemption-2-writer-dan-houser-says-his-new-comedy-open-world-game-is-headed-for-a-2027-reveal-2001002650"
+        },
+        {
+          "name": "Game Developer (2025 Smilegate deal)",
+          "url": "https://www.gamedeveloper.com/press-release/smilegate-to-publish-absurd-ventures-aaa-open-world-game-set-in-the-a-better-paradise-universe"
+        }
+      ]
+    },
+    {
+      "slug": "fortnite-linux-easy-anti-cheat-v2-steam-deck-steam-machine-excluded",
+      "section": "news",
+      "date": "2026-12-03",
+      "title": "Fortnite now runs on Linux, but Steam Deck and Steam Machine are left out",
+      "dek": "Epic's new Easy Anti-Cheat for Linux requires Secure Boot and TPM 2.0, which SteamOS devices don't support. Epic says the ball is in Valve's court.",
+      "facts": [
+        [
+          "Anti-cheat",
+          "Easy Anti-Cheat for Linux v2"
+        ],
+        [
+          "Requirements",
+          "Secure Boot, TPM 2.0, IOMMU"
+        ],
+        [
+          "Tested distros",
+          "Bazzite, CachyOS, Fedora, Omarchy, Ubuntu"
+        ],
+        [
+          "Not supported",
+          "Steam Deck, Steam Machine"
+        ],
+        [
+          "Tournaments",
+          "Linux still excluded"
+        ]
+      ],
+      "body": "Fortnite can now be played on Linux, years after Epic Games kept the platform off limits over cheating concerns. The change comes through version 2 of Easy Anti-Cheat for Linux, which Epic first announced in October, Tom's Hardware reports.\n## The catch\nThe new anti-cheat demands hardware-level security features: Secure Boot, TPM 2.0 and IOMMU must all be enabled. That may put off some Linux users who prefer full control over their machines.\nEpic has tested Bazzite, CachyOS, Fedora, Omarchy and Ubuntu, and says any distribution that meets its security requirements should work. It has invited maintainers of other distributions to get in touch. Linux players still cannot take part in Fortnite tournaments, which have their own integrity rules.\n## No Steam Deck, no Steam Machine\nThe biggest group of Linux gamers is left out. Valve's Steam Deck and its new Steam Machine run SteamOS, which does not meet the requirements. Epic said it will support the devices if Valve enables Secure Boot in their BIOS settings and signs SteamOS, or if an alternative Linux anti-cheat approach emerges. In Epic's words, the ball is in Valve's court.\nValve had not publicly responded at the time of the report. With the Steam Machine now on sale, how the two companies resolve this will decide whether one of the world's biggest games reaches Valve's living-room hardware.",
+      "sources": [
+        {
+          "name": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/video-games/pc-gaming/epic-games-brings-fortnite-to-linux-with-eac-v2-but-steam-deck-and-steam-machine-miss-out-the-ball-is-in-valves-court"
+        }
+      ]
     }
   ],
   "releases": [
@@ -3517,7 +3764,8 @@
       "date": "2026-12-03",
       "title": "Warhammer 40,000: Dawn of War IV",
       "platforms": "PC",
-      "note": "Early access Nov 30 with Commander Edition"
+      "note": "Full launch; Metacritic 84",
+      "link": "warhammer-40000-dawn-of-war-iv-reviews-metacritic-84-king-art"
     },
     {
       "date": "2026-12-03",
@@ -3596,10 +3844,6 @@
   ],
   "releaseSources": [
     {
-      "name": "Steam (Dawn of War IV)",
-      "url": "https://store.steampowered.com/app/2272360/Warhammer_40000_Dawn_of_War_IV/"
-    },
-    {
       "name": "Metacritic (Rayman Legends Retold)",
       "url": "https://www.metacritic.com/game/rayman-legends-retold/"
     },
@@ -3642,6 +3886,14 @@
     {
       "name": "Siliconera (Petit Planet)",
       "url": "https://www.siliconera.com/petit-planet-december-2026-release-date-set/"
+    },
+    {
+      "name": "Metacritic (Dawn of War IV)",
+      "url": "https://www.metacritic.com/game/warhammer-40000-dawn-of-war-iv/"
+    },
+    {
+      "name": "Pure Xbox (December 3 releases)",
+      "url": "https://www.purexbox.com/news/2026/12/20plus-xbox-games-are-releasing-today-including-the-definitive-edition-of-a-classic-masterpiece-december-3"
     }
   ]
 }
