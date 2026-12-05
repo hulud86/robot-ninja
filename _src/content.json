@@ -1,6 +1,6 @@
 {
- "edition": "2026-12-04",
- "lead": "activision-acquires-methodical-games-next-halo-halo-studios-stays",
+ "edition": "2026-12-05",
+ "lead": "playerunknown-productions-bankruptcy-brendan-greene-studio-closes",
  "leadCallout": null,
  "articles": [
   {
@@ -4086,22 +4086,317 @@
      "url": "https://blog.playstation.com/2026/12/03/playstation-link-wireless-technology-expands-to-more-gaming-accessories/"
     }
    ]
+  },
+  {
+   "slug": "playerunknown-productions-bankruptcy-brendan-greene-studio-closes",
+   "section": "industry",
+   "date": "2026-12-05",
+   "title": "PUBG creator Brendan Greene's PlayerUnknown Productions files for bankruptcy",
+   "dek": "The Amsterdam studio behind Preface and Prologue: Go Wayback has filed for bankruptcy in the Netherlands, leaving its long-planned world-building project Artemis unfinished.",
+   "facts": [
+    [
+     "Studio",
+     "PlayerUnknown Productions"
+    ],
+    [
+     "Founder",
+     "Brendan Greene (PUBG: Battlegrounds)"
+    ],
+    [
+     "Filing",
+     "Dutch insolvency register"
+    ],
+    [
+     "Reported",
+     "December 4, 2026, first by Kotaku"
+    ],
+    [
+     "Unfinished project",
+     "Artemis, reportedly about 30% complete"
+    ],
+    [
+     "Founded",
+     "2019, as Krafton's PUBG Special Projects"
+    ]
+   ],
+   "body": "PlayerUnknown Productions, the studio set up by PUBG: Battlegrounds creator Brendan Greene, has filed for bankruptcy in the Netherlands and appears to have shut down entirely, according to reports from Kotaku and Game Developer.\nThe filing appears in the Dutch government's insolvency register. It follows a difficult 2026 for the studio, which made layoffs earlier in the year and halted further development of its survival game.\n## A three-step plan that ran out of road\nGreene founded the team in 2019 as PUBG Special Projects, a Krafton subsidiary, before spinning it out under the PlayerUnknown Productions name. Krafton stayed on as a financial backer but was not a majority owner.\nThe studio's pitch was a three-part plan to move beyond the battle royale genre Greene helped popularize:\n- Preface: Undiscovered World, a free tech demo of an Earth-scale, machine-generated world, released in 2024.\n- Prologue: Go Wayback, a survival game built on that technology, which entered open beta in August 2025, roughly a year behind schedule.\n- Artemis, a hugely ambitious online world that was meant to be the end goal.\nAccording to Game Developer, Artemis was about 30 percent complete when the studio closed. The report points to weak revenue from the free-to-play Prologue and a failure to find new investors as the main causes.\n## What happens to the games\nPrologue: Go Wayback can still be downloaded, but no further updates are expected. The reports do not say what will happen to Preface.\nGreene had already been candid about the studio's problems. In a 2025 interview on the Epic Games Store, he said the original leadership lacked game-making experience and acknowledged his own inexperience running a studio.\nThe closure adds another name to a long list of studios lost in 2026, a year that has seen heavy cuts across the industry.",
+   "sources": [
+    {
+     "name": "Game Developer",
+     "url": "https://www.gamedeveloper.com/business/playerunknown-productions-from-pubg-creator-brendan-greene-files-for-bankruptcy"
+    }
+   ]
+  },
+  {
+   "slug": "iron-man-trailer-pulled-from-game-awards-after-leak-bloomberg",
+   "section": "news",
+   "date": "2026-12-05",
+   "title": "EA's Iron Man trailer was meant for The Game Awards before a leak changed plans, Bloomberg reports",
+   "dek": "Motive's first official Iron Man trailer was reportedly lined up for next week's show, but August's footage leak led to an earlier, lower-key release instead.",
+   "facts": [
+    [
+     "Game",
+     "Marvel's Iron Man (EA Motive)"
+    ],
+    [
+     "Trailer released",
+     "December 3, 2026"
+    ],
+    [
+     "Original plan",
+     "The Game Awards, December 10 (reported)"
+    ],
+    [
+     "Reason",
+     "Unfinished footage leaked in August"
+    ],
+    [
+     "Reported by",
+     "Bloomberg, via Kotaku"
+    ]
+   ],
+   "body": "The first official trailer for EA Motive's Marvel's Iron Man was originally planned as a reveal at The Game Awards on December 10, according to a Bloomberg report published on December 4.\nInstead, EA released the trailer a week early, on December 3, with far less ceremony than a slot in the year's biggest showcase would have brought. Bloomberg says the change came after unfinished footage of the game leaked online in August.\n## Who made the call\nBloomberg's sources reportedly disagreed on who decided to drop the trailer from the show. Some said it was The Game Awards producer and host Geoff Keighley, while others described it as a joint decision between Keighley and EA.\nKotaku, which covered the report, noted that the show has previously been rumored to drop games after leaks, but said that pattern has not been confirmed.\n## Why it matters\nIron Man was announced four years ago, and fans saw no gameplay until the August leak. A world premiere at The Game Awards would have been a high-profile moment for the game, though it would also have competed with dozens of other reveals on the night.\nThe trailer EA did release confirmed a 2027 launch and pointed to an EA Motive Direct presentation on January 20. The Game Awards 2026 airs live on December 10.",
+   "sources": [
+    {
+     "name": "Kotaku",
+     "url": "https://kotaku.com/eas-iron-man-trailer-was-supposed-to-be-in-the-game-awards-until-it-leaked-2001004231"
+    }
+   ]
+  },
+  {
+   "slug": "godot-foundation-free-console-porting-w4-games-donation",
+   "section": "industry",
+   "date": "2026-12-05",
+   "title": "W4 Games donates its Godot console porting tech to the Godot Foundation",
+   "dek": "The non-profit behind the open-source engine plans to offer console porting tools free to authorized developers, with PS5 and Xbox first and Switch in the works.",
+   "facts": [
+    [
+     "Announced",
+     "December 4, 2026"
+    ],
+    [
+     "Donor",
+     "W4 Games"
+    ],
+    [
+     "Recipient",
+     "Godot Foundation"
+    ],
+    [
+     "Consoles",
+     "PS5 and Xbox Series X|S first; Switch in progress"
+    ],
+    [
+     "Cost to developers",
+     "Free for authorized developers"
+    ],
+    [
+     "Transition",
+     "Begins in 2027"
+    ]
+   ],
+   "body": "Developers making games in the open-source Godot Engine will soon be able to get console porting tools straight from the engine's non-profit foundation, rather than paying a third party.\nW4 Games, a company founded by Godot's lead developers to commercialize the engine, has donated its console porting technology to the Godot Foundation, the announcement on the Godot website says. Game Developer reported the news on December 4.\n## What changes\nUntil now, studios wanting to bring a Godot game to consoles have generally gone through W4, which supplied the porting tech along with help on platform rules and logistics. Under the new arrangement:\n- The Godot Foundation will make the console porting tools available free of charge to authorized developers.\n- PlayStation 5 and Xbox Series X|S support is promised in the near future, and Nintendo Switch support is being worked on.\n- W4 Games becomes the foundation's recommended enterprise partner, selling engineering support, consulting and customization to studios that want extra help.\nThe changeover is not immediate. According to Game Developer, a transition phase begins at an unspecified point in 2027, so the headline promise of porting without W4 will take time to arrive in practice.\n## Why it matters\nConsole SDKs are covered by strict non-disclosure agreements, which is why an open-source engine cannot simply publish console code for anyone to download. Access will still require developers to be approved by the platform holders.\nEven so, removing a paid middle step could make consoles more reachable for small teams. Godot's popularity has grown quickly in recent years, especially among indie developers looking for an alternative to Unity and Unreal.",
+   "sources": [
+    {
+     "name": "Game Developer",
+     "url": "https://www.gamedeveloper.com/programming/godot-foundation-can-now-do-console-porting-without-going-through-w4"
+    },
+    {
+     "name": "Godot Engine",
+     "url": "https://godotengine.org/article/about-official-console-ports/"
+    }
+   ]
+  },
+  {
+   "slug": "physical-switch-2-cartridges-cost-17-20-to-make-game-file-report",
+   "section": "industry",
+   "date": "2026-12-05",
+   "title": "Full Switch 2 cartridges cost about twice as much to make as PS5 discs, report says",
+   "dek": "Game File reports a 64GB Switch 2 card costs $17 to $20 to produce, versus about $9 for a PS5 or Xbox disc, helping explain the spread of Game-Key Cards.",
+   "facts": [
+    [
+     "Report",
+     "Game File (Stephen Totilo)"
+    ],
+    [
+     "64GB Switch 2 cartridge",
+     "$17–$20 to produce (reported)"
+    ],
+    [
+     "PS5/Xbox physical game",
+     "About $9 (reported)"
+    ],
+    [
+     "Game-Key Card",
+     "About $10, varies with download size (reported)"
+    ],
+    [
+     "Nintendo's comment",
+     "Memory costs also affect game cards"
+    ]
+   ],
+   "body": "Making a full physical Switch 2 game is far more expensive than pressing a PS5 or Xbox disc, according to a report from Stephen Totilo's Game File, as relayed by Nintendo Life on December 4.\n## The reported numbers\nGame File's figures, which have not been confirmed by Nintendo, break down like this:\n- A physical PS5 or Xbox game costs roughly $9 to produce.\n- A Switch 2 Game-Key Card, which carries a license but requires the game to be downloaded, costs about $10, depending on the size of the download.\n- A full 64GB Switch 2 cartridge costs between $17 and $20 to make, around double the cost of a disc.\n## Why it matters\nThe costs help explain why so many third-party Switch 2 releases ship as Game-Key Cards rather than complete cartridges, a format that has frustrated collectors and players who want games to work without a download.\nThe issue has also reached Nintendo's own games. Nintendo has confirmed that Kirby and the World Beyond will be a Game-Key Card, while Metroid Ravenous ships on a full cartridge. The company said it picks the most suitable format for each game based on its content, a softer line than its earlier stance that its own games would use full cartridges.\nIn Nintendo's latest financial Q&A, president Shuntaro Furukawa said rising memory prices are hitting packaged software as well as hardware, because game cards also use memory chips. Memory prices have climbed sharply this year as AI data centers absorb supply, a squeeze that has already affected console pricing across the industry.",
+   "sources": [
+    {
+     "name": "Nintendo Life",
+     "url": "https://www.nintendolife.com/news/2026/12/report-indicates-that-physical-switch-2-games-are-very-expensive-to-produce"
+    }
+   ]
+  },
+  {
+   "slug": "nintendo-klarna-switch-2-four-interest-free-payments-us-canada",
+   "section": "news",
+   "date": "2026-12-05",
+   "title": "Nintendo partners with Klarna to let US and Canadian buyers pay for Switch 2 in installments",
+   "dek": "The $499.99 console can now be split into four interest-free payments, with longer financing offered on bigger bundles.",
+   "facts": [
+    [
+     "Partner",
+     "Klarna"
+    ],
+    [
+     "Regions",
+     "US and Canada"
+    ],
+    [
+     "Console price",
+     "$499.99 / CA$679.99"
+    ],
+    [
+     "Standard plan",
+     "Four interest-free payments"
+    ],
+    [
+     "Bigger purchases",
+     "Longer financing; terms shown upfront"
+    ]
+   ],
+   "body": "Nintendo has teamed up with payment company Klarna to offer installment plans on Switch 2 purchases in the US and Canada, Nintendo Life reported on December 4.\n## How it works\nBuyers can split the cost of a Switch 2 console into four interest-free payments. Larger orders, such as the Switch 2 bundled with Mario Kart World, can be spread over a longer period under separate financing terms that are shown before checkout. Those longer plans may carry interest.\nKlarna's David Sykes said the goal is to let fans split the cost or spread it over time with clear terms upfront.\nThe Switch 2 currently sells for $499.99 in the US and CA$679.99 in Canada. Nintendo Life's report did not detail eligibility rules, credit checks or late fees, so buyers should check the terms at checkout.\n## Why now\nThe deal lands in the middle of the holiday shopping season, as rising memory costs keep console prices high across the industry. Nintendo is reportedly still aiming to ship 16.5 million Switch 2 units in its current financial year, which ends in March, and easier payment options could help keep sales moving through December.",
+   "sources": [
+    {
+     "name": "Nintendo Life",
+     "url": "https://www.nintendolife.com/news/2026/12/nintendo-introduces-flexible-payment-options-for-switch-2-purchases-us-and-canada"
+    }
+   ]
+  },
+  {
+   "slug": "marvels-wolverine-december-update-permadeath-nightmare-trials-bone-claw-suit",
+   "section": "news",
+   "date": "2026-12-05",
+   "title": "Marvel's Wolverine December update adds a permadeath mode, four Nightmare Trials and combat changes",
+   "dek": "Insomniac's free update brings The Death of Wolverine challenge, an X-Men '97-inspired suit, new techniques and quality-of-life toggles.",
+   "facts": [
+    [
+     "Released",
+     "December 4, 2026"
+    ],
+    [
+     "Platform",
+     "PS5"
+    ],
+    [
+     "Developer",
+     "Insomniac Games"
+    ],
+    [
+     "New mode",
+     "The Death of Wolverine (permadeath)"
+    ],
+    [
+     "New content",
+     "Four Nightmare Trials, Bone Claw Animated suit"
+    ],
+    [
+     "Price",
+     "Free update"
+    ]
+   ],
+   "body": "Insomniac Games released a free December update for Marvel's Wolverine on PS5 on December 4, adding a permadeath challenge, new combat options and a batch of accessibility and camera settings, according to the PlayStation Blog.\n## New modes\nThe headline addition is The Death of Wolverine, a challenge level in which dying resets your story progress.\nFour new Nightmare Trials also arrive:\n- We Only Got Forever, an endless gauntlet with selectable buffs and debuffs and changing locations every few waves.\n- Rogue's Gallery, three boss fights in a row.\n- With Friends Like These, where Jean Grey, Mystique and Sabretooth join the fight one wave at a time.\n- Rage Room, a timed score challenge about smashing destructible objects.\nCompleting the trials unlocks pieces of a new Bone Claw Animated suit inspired by the second season of X-Men '97.\n## Combat changes\nThe update adds four techniques and two new adaptations tied to Hot Claws. Dodging no longer resets combos, Hot Claw damage is up, Special Technique cooldowns now scale with remaining Rage, and shielded enemies in later acts get more aggressive with a new counter-leap attack. There is also a new Perfect Dodge animation.\n## Settings\nNew options include a Cinematic Combat Camera that cuts back on camera zooms, a toggle to hide traversal markers, automatic story outfits in New Game+, and a switch for dynamic suit damage.\nThe update follows earlier patches that added visibility toggles and moved the game to Sony's new upscaler on PS5. Insomniac did not announce further content in the post.",
+   "sources": [
+    {
+     "name": "PlayStation Blog",
+     "url": "https://blog.playstation.com/2026/12/04/marvels-wolverine-december-update-out-today-brings-expanded-combat-options-permadeath-mode-and-more/"
+    }
+   ]
+  },
+  {
+   "slug": "arc-raiders-shadow-drops-xbox-game-pass-ultimate-pc-premium",
+   "section": "news",
+   "date": "2026-12-05",
+   "title": "ARC Raiders shadow-drops on Xbox Game Pass",
+   "dek": "Embark's hit extraction shooter joined Game Pass Ultimate, PC and Premium without warning on December 3, alongside FreeStyle Football 2 and Dumpster Gang.",
+   "facts": [
+    [
+     "Added",
+     "December 3, 2026"
+    ],
+    [
+     "Tiers",
+     "Game Pass Ultimate, PC Game Pass, Premium"
+    ],
+    [
+     "Platforms",
+     "Xbox Series X|S, PC, Cloud"
+    ],
+    [
+     "Also added",
+     "FreeStyle Football 2, Dumpster Gang (PC)"
+    ],
+    [
+     "Original release",
+     "Late 2025"
+    ]
+   ],
+   "body": "ARC Raiders, Embark Studios' popular extraction shooter, arrived on Xbox Game Pass on December 3 with no advance announcement, Pure Xbox reports.\nThe game is available on Xbox Series X|S, PC and through cloud streaming. Unlike many day-to-day additions, it landed in three tiers at once: Game Pass Ultimate, PC Game Pass and Game Pass Premium.\n## What it is\nARC Raiders launched in late 2025 and has stayed near the top of Xbox's player charts since. Players build and upgrade gear in a personal workshop, then head to the surface to scavenge while dodging hostile ARC machines and other survivors who may or may not be friendly. It can be played solo or in squads of up to three.\n## Also added\nTwo smaller games joined the service the same day:\n- FreeStyle Football 2, on Xbox Series X|S, PC and cloud, in Ultimate and PC Game Pass.\n- Dumpster Gang, on PC only for now, with a console version planned for next year.\nThe surprise drop comes on top of the Game Pass lineup Xbox announced on December 1, which includes The Outer Worlds 2's expansion and Schedule I.",
+   "sources": [
+    {
+     "name": "Pure Xbox",
+     "url": "https://purexbox.com/news/2026/12/three-more-games-added-to-xbox-game-pass-highlighted-by-a-massive-arc-raiders-surprise"
+    }
+   ]
+  },
+  {
+   "slug": "dispatch-season-2-announced-adhoc-studio-one-year-anniversary",
+   "section": "news",
+   "date": "2026-12-05",
+   "title": "Dispatch Season 2 announced at AdHoc Studio's anniversary event",
+   "dek": "The superhero workplace drama will continue Season 1's story with choices carrying over, though AdHoc says the sequel is still in early development.",
+   "facts": [
+    [
+     "Announced",
+     "December 3, 2026, at Dispatch: Night Shift in Los Angeles"
+    ],
+    [
+     "Developer and publisher",
+     "AdHoc Studio"
+    ],
+    [
+     "Story",
+     "Continues Season 1; choices carry over"
+    ],
+    [
+     "Partner",
+     "Critical Role returns"
+    ],
+    [
+     "Release window",
+     "None given; early development"
+    ],
+    [
+     "Platforms",
+     "Not yet announced"
+    ]
+   ],
+   "body": "AdHoc Studio has confirmed a second season of Dispatch, its episodic superhero comedy-drama, Nintendo Life reports.\nThe announcement came at Dispatch: Night Shift, an event in Los Angeles held to mark the game's first anniversary. AdHoc, the studio formed by former Telltale Games developers, will again develop and publish the game itself.\n## What we know\n- Season 2 picks up the story from the first season.\n- Choices players made in Season 1 will affect Season 2.\n- Critical Role, which backed the first season, is returning to support the sequel.\nThere is no release window yet. According to Nintendo Life, AdHoc stressed that the project is still in early development. Platforms have not been announced either, though Season 1 is available on PC, PS5 and Switch 2, and arrives on iOS and Android on December 9.\n## Background\nDispatch casts players as Robert Robertson, a former hero working the dispatch desk at a superhero call center, and mixes Telltale-style choices with light management of a team of misfit heroes. Its first season was released in weekly episodes in late 2025 and became one of the year's surprise hits, which made a follow-up widely expected.",
+   "sources": [
+    {
+     "name": "Nintendo Life",
+     "url": "https://www.nintendolife.com/news/2026/12/dispatch-will-serve-up-more-superhero-drama-in-upcoming-season-2"
+    }
+   ]
   }
  ],
  "releases": [
-  {
-   "date": "2026-12-04",
-   "title": "Monster Hunter Wilds (Switch 2)",
-   "platforms": "Switch 2",
-   "note": "$39.99; reviews 7.5–9/10",
-   "link": "monster-hunter-wilds-switch-2-reviews-roundup-december-4-launch"
-  },
-  {
-   "date": "2026-12-04",
-   "title": "Petit Planet",
-   "platforms": "PC, iOS, Android",
-   "note": "HoYoverse life sim"
-  },
   {
    "date": "2026-12-08",
    "title": "Jurassic World Evolution 3: Sanctuary Expansion",
@@ -4159,6 +4454,18 @@
    "link": "activision-acquires-methodical-games-next-halo-halo-studios-stays"
   },
   {
+   "date": "2026-12-11",
+   "title": "Path of Exile 2 1.0",
+   "platforms": "PS5, Xbox Series X|S, PC",
+   "note": "Leaves early access"
+  },
+  {
+   "date": "2026-12-15",
+   "title": "Palworld v1.1 \"Side by Side\"",
+   "platforms": "PC, consoles",
+   "note": "Free update"
+  },
+  {
    "date": "2026-12-17",
    "title": "Nioh 3: Bloody Insurrection",
    "platforms": "PS5, PC",
@@ -4174,10 +4481,6 @@
   }
  ],
  "releaseSources": [
-  {
-   "name": "Nintendo Life (Monster Hunter Wilds Switch 2)",
-   "url": "https://www.nintendolife.com/news/2026/12/round-up-the-reviews-are-in-for-monster-hunter-wilds-switch-2-port"
-  },
   {
    "name": "Windows Central (Halo Fest)",
    "url": "https://www.windowscentral.com/gaming/halo/halo-studios-will-continue-supporting-under-activision"
@@ -4215,16 +4518,20 @@
    "url": "https://www.gematsu.com/2026/11/attack-on-titan-3-demo-launches-december-1"
   },
   {
-   "name": "Siliconera (Petit Planet)",
-   "url": "https://www.siliconera.com/petit-planet-december-2026-release-date-set/"
-  },
-  {
    "name": "Mixed",
    "url": "https://mixed-news.com/en/helldivers-2-helldrivers-essential-warbond-700-credits-overheating-laser-rifle/"
   },
   {
    "name": "Gematsu",
    "url": "https://www.gematsu.com/2026/11/fatal-fury-city-of-the-wolves-dlc-character-reina-launches-december-17-season-4-announced"
+  },
+  {
+   "name": "Instant Gaming News (Path of Exile 2)",
+   "url": "https://news.instant-gaming.com/en/articles/21512-version-1-0-of-path-of-exile-2-is-set-to-launch-on-consoles-and-pc-this-december-11"
+  },
+  {
+   "name": "Simulation Daily (Palworld v1.1)",
+   "url": "https://simulationdaily.com/news/today-in-gaming-news-december-4-2026/"
   }
  ]
 }
