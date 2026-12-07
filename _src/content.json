@@ -1,7 +1,10 @@
 {
- "edition": "2026-12-06",
- "lead": "fortnite-infinite-season-1-launches-barrier-bay-infinite-win-streaks-first-person-ltm",
- "leadCallout": null,
+ "edition": "2026-12-07",
+ "lead": "steam-november-2026-revenue-first-ever-decline-gta-vi-alinea-analytics",
+ "leadCallout": {
+  "big": "−2.7%",
+  "small": "Steam's estimated November revenue vs. last year, its first November decline (Alinea Analytics)"
+ },
  "articles": [
   {
    "slug": "gta-vi-first-day-sales-24-million-2-36-billion-sensor-tower",
@@ -4654,6 +4657,282 @@
      "url": "https://www.nintendolife.com/news/2026/12/psa-power-rangers-battle-for-the-grid-is-getting-delisted-from-the-eshop-today"
     }
    ]
+  },
+  {
+   "slug": "steam-november-2026-revenue-first-ever-decline-gta-vi-alinea-analytics",
+   "section": "industry",
+   "date": "2026-12-07",
+   "title": "Steam posts its first November revenue drop as GTA VI pulls players to consoles",
+   "dek": "Alinea Analytics estimates Steam made about $1.59 billion in November, down 2.7% on last year. The firm blames GTA VI's console-only launch and expects a rebound when it reaches PC.",
+   "facts": [
+    [
+     "November revenue",
+     "About $1.59 billion (estimate)"
+    ],
+    [
+     "Change",
+     "Down 2.7% from about $1.63 billion in November 2025"
+    ],
+    [
+     "Data source",
+     "Alinea Analytics"
+    ],
+    [
+     "November releases",
+     "11,127 games, demos and DLC"
+    ],
+    [
+     "Under 10 players",
+     "About 83% of new releases never topped 10 concurrent players"
+    ],
+    [
+     "2026 so far",
+     "About $19.86 billion through late November"
+    ]
+   ],
+   "body": "Steam had a slightly smaller November than a year ago, the first time that has happened since analytics firm Alinea Analytics began tracking the store in 2021. The firm estimates Valve's store took about $1.59 billion in November 2026, down 2.7% from roughly $1.63 billion a year earlier. Valve does not publish these figures, so they are Alinea's estimates rather than official numbers.\nFor context, November revenue had grown by 14% in 2024 and 7% in 2025.\n## The GTA VI effect\nAlinea's head of market analysis, Rhys Elliott, pinned the dip on Grand Theft Auto VI. The game launched on November 19 for PS5 and Xbox Series X|S only, and Elliott argues it drew away PC players who also own a console, particularly the big spenders. The firm also linked the launch to softer sales for other recent premium games and fewer daily Call of Duty players.\nSome PC players appear to have filled the wait with Red Dead Redemption 2, which set a new all-time concurrent player record on Steam last month. Alinea expects Steam to recover once GTA VI comes to PC, although Rockstar has not announced a PC version.\n## Still a record year\nThe dip does not threaten Steam's year. Alinea puts 2026 revenue at about $19.86 billion through late November, almost level with the whole of 2025 ($19.93 billion), so the store is on course for a new annual high.\n## A crowded store\nThe same report shows how hard it is to get noticed on Steam:\n- 11,127 games, demos and DLC launched in November, just under October's record of 11,950.\n- Only about 17% of them peaked above 10 concurrent players.\n- Releases disclosing generative AI use rose to around 230 a month, up from about 40 in early 2025.\n- October's Steam Next Fest featured about 7,300 games, but fewer demos reached big audiences than in June.\nAlinea also says Valve's review queue for new releases has stretched to about 12 business days.",
+   "sources": [
+    {
+     "name": "Inven Global",
+     "url": "https://www.invenglobal.com/articles/29499/83-of-new-steam-releases-failed-to-exceed-10-ccu-highlighting-discoverability-crisis"
+    },
+    {
+     "name": "TechSpot",
+     "url": "https://www.techspot.com/news/114797-steam-revenue-fell-first-time-gta-vi-may.html"
+    }
+   ]
+  },
+  {
+   "slug": "thief-the-dark-project-remastered-reviews-roundup-opencritic-81",
+   "section": "reviews",
+   "date": "2026-12-07",
+   "title": "Thief: The Dark Project Remastered reviews: a faithful revival with a standout new campaign",
+   "dek": "Nightdive's remaster of the 1998 stealth classic sits at 81 on OpenCritic. Critics love the new Tarnished Mirror expansion, but some say the game's age still shows.",
+   "facts": [
+    [
+     "Released",
+     "December 3, 2026"
+    ],
+    [
+     "Platforms",
+     "PC, PS5, Xbox Series X|S, Switch 2"
+    ],
+    [
+     "Developer",
+     "Nightdive Studios, with Atari"
+    ],
+    [
+     "OpenCritic",
+     "81 Top Critic Average, 71% recommend (24 critics)"
+    ],
+    [
+     "Notable scores",
+     "Eurogamer 5/5, PC Gamer 92, Shacknews 8, Nintendo Life 6"
+    ]
+   ],
+   "body": "Thief: The Dark Project Remastered launched on December 3, and critics broadly agree that Nightdive Studios has done right by Looking Glass Studios' 1998 stealth game. It holds an 81 Top Critic Average on OpenCritic from 24 critics, with 71% recommending it.\nThe remaster rebuilds the game in Nightdive's KEX engine, with support for up to 4K and 120 frames per second. It includes the original 12 missions, the three extra missions from Thief: Gold, quality-of-life additions such as weapon and item wheels, and a large archive of behind-the-scenes material. It also adds a brand new campaign, The Tarnished Mirror, made by the team behind the well-known fan mission The Black Parade.\n## What critics liked\n- The Tarnished Mirror is the big surprise. PC Gamer, which scored the game 92, calls it the best official addition to the series in decades.\n- The visual upgrade adds detail while keeping the original's look and feel.\n- Light and sound still drive tense, open-ended stealth, with many routes through each level.\n- The archive of development material is unusually generous.\n- PC Gamer reports strong performance on desktop and Steam Deck, with near-instant loading.\n## What held it back\n- Jumping, climbing and sword fighting feel stiff to several reviewers.\n- Guard AI is basic by modern standards.\n- COGconnected, which gave it 65, found manual saving with no autosave and occasional bugs frustrating.\n- PC Gamer hit a crash in one late mission and could not load fan missions during the review period.\nEurogamer awarded a full five stars, and Shacknews gave it 8/10. Nintendo Life was cooler at 6/10.\n## The verdict\nFor stealth fans, and especially anyone who never played the original, this looks like the definitive way to experience Thief, and the new campaign gives veterans a reason to return. Players expecting modern movement and AI should know they are getting a carefully restored 1998 game.",
+   "sources": [
+    {
+     "name": "OpenCritic",
+     "url": "https://opencritic.com/game/21831/thief-the-dark-project-remastered"
+    },
+    {
+     "name": "PC Gamer",
+     "url": "https://www.pcgamer.com/games/third-person-shooter/thief-the-dark-project-remastered-review/"
+    },
+    {
+     "name": "Shacknews",
+     "url": "https://www.shacknews.com/article/151521/thief-the-dark-project-remastered-review-score"
+    }
+   ]
+  },
+  {
+   "slug": "gran-turismo-8-not-coming-soon-yamauchi-gt7-three-million-monthly-players",
+   "section": "news",
+   "date": "2026-12-07",
+   "title": "No Gran Turismo 8 any time soon, says Kazunori Yamauchi, as GT7 keeps growing",
+   "dek": "The series producer told Famitsu that Gran Turismo 7's ongoing success means there is no rush for a new numbered game, and that he considers GT7 only about 85% complete.",
+   "facts": [
+    [
+     "Who",
+     "Kazunori Yamauchi, Gran Turismo series producer"
+    ],
+    [
+     "Where",
+     "Interview with Famitsu at the GT World Series finals in Tokyo"
+    ],
+    [
+     "GT7 launch",
+     "2022"
+    ],
+    [
+     "Monthly players",
+     "About 3 million, according to Kotaku"
+    ],
+    [
+     "Sales",
+     "Estimated at more than 13 million copies"
+    ]
+   ],
+   "body": "Gran Turismo fans waiting for a new numbered entry should settle in. Series producer Kazunori Yamauchi told Japanese magazine Famitsu that Gran Turismo 7's continued success means Polyphony Digital is in no hurry to make a sequel, according to Kotaku. He spoke during the Gran Turismo World Series finals in Tokyo.\nYamauchi said making a new mainline game in the series is very difficult, and that he would like to bring a new concept to the franchise when the time comes.\n## GT7 is still growing\nGran Turismo 7 launched in 2022 and, according to Kotaku, has sold an estimated 13 million or more copies. It reportedly has around three million monthly players and still sells between roughly 1.7 and 2.9 million copies a year. Analysts reportedly count it among Sony's highest-earning first-party games.\nYamauchi said support will continue as long as the player base keeps growing. The most recent update added new cars and brought back the Autumn Ring track from the original PlayStation game.\n## \"85% complete\"\nYamauchi said he sees GT7 as about 85% finished. Getting to 100% would mean more content and a better version of Gran Turismo Sophy, the game's AI driver, which he says still needs work before racing against it feels like racing people.\nThat suggests GT7 will keep getting updates on PS5 for some time, rather than being replaced. Polyphony has also released My First Gran Turismo, an introduction aimed at newcomers.",
+   "sources": [
+    {
+     "name": "Kotaku",
+     "url": "https://kotaku.com/gran-turismo-series-producer-playstation-ps5-sony-first-party-racing-2001005467"
+    }
+   ]
+  },
+  {
+   "slug": "resident-evil-veronica-reportedly-pushed-later-2027-requiem-feedback-dusk-golem",
+   "section": "news",
+   "date": "2026-12-07",
+   "title": "Resident Evil Veronica reportedly slips to late 2027 after Requiem feedback",
+   "dek": "A leaker known for Resident Evil scoops claims Capcom moved Veronica's internal target from spring to between August and November 2027. Capcom has only said 2027.",
+   "facts": [
+    [
+     "Game",
+     "Resident Evil Veronica"
+    ],
+    [
+     "Official window",
+     "2027"
+    ],
+    [
+     "Reported window",
+     "August to November 2027"
+    ],
+    [
+     "Source",
+     "Leaker Dusk Golem, via Nintendo Life"
+    ],
+    [
+     "Status",
+     "Unconfirmed; Capcom has not commented"
+    ],
+    [
+     "Next appearance",
+     "The Game Awards, December 10"
+    ]
+   ],
+   "body": "Resident Evil Veronica may arrive later in 2027 than Capcom first planned, according to a well-known Resident Evil leaker. The claim has not been confirmed by Capcom, which has only ever given a 2027 window.\nThe leaker, who goes by Dusk Golem and has a strong track record with Resident Evil news, says Capcom originally aimed for the first half of 2027, in line with the series' usual timing. Veronica is now said to be targeting a release between August and November 2027, as reported by Nintendo Life.\n## Why the reported change\nAccording to the leaker, Capcom took on board player feedback about Resident Evil Requiem, which launched in February 2026, that also applies to Veronica. The areas mentioned are open levels, story and character switching. That work reportedly pushed the project from the second quarter of 2027 to the third.\nThe leaker stresses that this is not an official delay, because Capcom never announced a date beyond 2027. It would only mean the game lands later than Capcom intended internally.\n## Watch The Game Awards\nCapcom announced Veronica in June. Geoff Keighley has confirmed it will appear at The Game Awards on December 10, which is the most likely place for Capcom to give a firmer release date. Until then, treat the August to November window as a rumor.\nSeparately, a story expansion for Requiem is reportedly progressing well, though Capcom has not given it a release window.",
+   "sources": [
+    {
+     "name": "Nintendo Life",
+     "url": "https://www.nintendolife.com/news/2026/12/resident-evil-requiem-feedback-reportedly-pushed-veronicas-release-date"
+    }
+   ]
+  },
+  {
+   "slug": "persona-4-revival-switch-2-port-nearly-cancelled-may-20-2027-atlus",
+   "section": "news",
+   "date": "2026-12-07",
+   "title": "Atlus nearly abandoned Persona 4 Revival on Switch 2, producers say",
+   "dek": "The Switch 2 version, due May 20, 2027, three months after other platforms, almost didn't happen because the team struggled to optimize it for Nintendo's hardware.",
+   "facts": [
+    [
+     "Game",
+     "Persona 4 Revival"
+    ],
+    [
+     "Launch",
+     "February 18, 2027 (other platforms)"
+    ],
+    [
+     "Switch 2",
+     "May 20, 2027"
+    ],
+    [
+     "Reason for gap",
+     "Hardware optimization"
+    ],
+    [
+     "Speakers",
+     "Executive producer Kazuhisa Wada, director Daisuke Yajima"
+    ],
+    [
+     "Interview",
+     "This Is Game, via Nintendo Everything"
+    ]
+   ],
+   "body": "Persona 4 Revival will come to Switch 2 three months after its other versions, and Atlus says the port came close to being dropped entirely. The remake launches on February 18, 2027, with the Switch 2 version following on May 20, 2027.\nIn an interview with Korean outlet This Is Game, reported by Nintendo Life via Nintendo Everything, executive producer Kazuhisa Wada said the team had no Switch 2 specifications when development began. Getting the game running well turned out to be hard enough that Atlus considered abandoning that version.\n## What made it hard\nWada said the game's fog effects and several Unreal Engine features first looked difficult to achieve on Switch 2. He pushed the team to keep going and chose May 2027 as the earliest realistic date.\nDirector Daisuke Yajima said he initially thought the port was impossible. His team drew on experience from Persona 5 Royal on Switch and Persona 3 Reload on Switch 2. They first considered a later release before settling on May, and he said the goal was to bring the game over without cutting back its visuals.\n## Persona 6 too\nAtlus has also said Persona 6 is coming to Switch 2, though it has no release date yet. More details could follow once Persona 4 Revival is out.",
+   "sources": [
+    {
+     "name": "Nintendo Life",
+     "url": "https://www.nintendolife.com/news/2026/12/atlus-nearly-gave-up-on-porting-persona-4-revival-to-the-switch-2"
+    }
+   ]
+  },
+  {
+   "slug": "hoyoverse-petit-planet-ai-chatbot-npcs-animal-crossing-comparisons",
+   "section": "news",
+   "date": "2026-12-07",
+   "title": "HoYoverse's Petit Planet draws criticism for AI chatbots and Animal Crossing similarities",
+   "dek": "The Genshin Impact maker's new life sim uses AI-powered characters whose chats train its models by default, and players say it borrows heavily from Nintendo's series.",
+   "facts": [
+    [
+     "Game",
+     "Petit Planet"
+    ],
+    [
+     "Publisher",
+     "HoYoverse"
+    ],
+    [
+     "Platforms",
+     "PC and mobile now; Switch 2 in 2027"
+    ],
+    [
+     "Genre",
+     "Life sim on a small planet with animal residents"
+    ],
+    [
+     "Controversy",
+     "AI NPC chats used for training unless switched off"
+    ]
+   ],
+   "body": "Petit Planet, HoYoverse's first big move beyond its anime action games, is out on PC and mobile, and it has quickly run into two complaints from players: AI characters and an uncanny resemblance to Animal Crossing.\nIn the game, players build up a village of animal residents on a tiny planet, catch bugs and pay off home upgrades through a housing service run by a small mammal. HoYoverse plans to bring it to Switch 2 in 2027.\n## AI characters\nAccording to Kotaku, conversations with several characters, including the fox who runs the village cafe, are powered by HoYoverse's own AI chatbot. By default, those chats are used to train the company's AI systems unless players turn the setting off. The default-on setting has drawn the most criticism from fans, though the chatbot does have some limits on what it will talk about.\n## Familiar looks\nPlayers on social media have lined up the game against Animal Crossing. Comparisons include:\n- a bug-catching animation that some say looks nearly identical\n- tree designs, home interiors and camera angles\n- a housing character and logo that recall Tom Nook and Nook Inc.\n- a fox-run cafe that resembles Animal Crossing's The Roost\nKotaku's report includes no response from HoYoverse, and Nintendo has not commented. Similarity in style alone is not proof of copying, but the reaction shows how closely players are watching AI use and originality in new games.",
+   "sources": [
+    {
+     "name": "Kotaku",
+     "url": "https://kotaku.com/petit-planet-hoyoverses-ai-riddled-game-animal-crossing-nintendo-2001005453"
+    }
+   ]
+  },
+  {
+   "slug": "games-without-ai-steam-festival-organizer-accused-ai-marketing-canva",
+   "section": "industry",
+   "date": "2026-12-07",
+   "title": "Steam's 'Games Without AI' festival hit by claims its organizer used AI art",
+   "dek": "The lead organizer admits newsletter covers were made with Canva, which has AI image tools. Developers also questioned paid visibility tiers, and co-organizers have stepped away.",
+   "facts": [
+    [
+     "Event",
+     "Games Without AI, a third-party Steam festival"
+    ],
+    [
+     "Dates",
+     "November 25 to December 6, 2026"
+    ],
+    [
+     "Games",
+     "About 100"
+    ],
+    [
+     "Lead organizer",
+     "Dev Land Marketing"
+    ],
+    [
+     "Paid tiers",
+     "Reportedly about $100 to more than $500"
+    ]
+   ],
+   "body": "A Steam festival built around games made without generative AI has ended in an argument about AI. Games Without AI ran from November 25 to December 6 and featured about 100 games. Its lead organizer has now been accused of using AI-generated images in the event's own marketing, Kotaku reports.\nThe festival was run mainly by Dev Land Marketing, a marketing and PR company, with indie studio Dark Cocooning Games and creator group All Ages of Geek as co-organizers.\n## The accusations\nOn December 3, indie marketing firm Pirate PR posted on X that the organizer's materials contained AI imagery. Users on the ResetEra forum also flagged AI-looking art in the event's newsletters.\nSome developers also criticized optional paid visibility packages, which reportedly ranged from about $100 to more than $500.\n## The response\nThe event's account denied that developers had to pay to take part. The lead organizer said the newsletter covers were made in Canva, a design tool that includes AI image generation. She said those covers have been replaced and that she will stop using Canva for covers, though she will keep using it for video editing.\nBoth co-organizers have since distanced themselves from the event.\nThe episode comes as AI disclosures on Steam keep rising. Analytics firm Alinea counted around 230 November releases that disclosed generative AI use, and showcases promising human-made work are becoming a selling point in their own right.",
+   "sources": [
+    {
+     "name": "Kotaku",
+     "url": "https://kotaku.com/games-without-ai-co-organizers-steam-event-pirate-pr-canva-2001005493"
+    }
+   ]
   }
  ],
  "releases": [
@@ -4720,10 +4999,10 @@
    "note": "Leaves early access"
   },
   {
-   "date": "2026-12-15",
-   "title": "Palworld v1.1 \"Side by Side\"",
-   "platforms": "PC, consoles",
-   "note": "Free update"
+   "date": "2026-12-16",
+   "title": "Fire Emblem: Fortune's Weave – Expansion Pass Wave 2",
+   "platforms": "Switch 2",
+   "note": "DLC plus free 1.2.0 update"
   },
   {
    "date": "2026-12-17",
@@ -4790,8 +5069,8 @@
    "url": "https://news.instant-gaming.com/en/articles/21512-version-1-0-of-path-of-exile-2-is-set-to-launch-on-consoles-and-pc-this-december-11"
   },
   {
-   "name": "Simulation Daily (Palworld v1.1)",
-   "url": "https://simulationdaily.com/news/today-in-gaming-news-december-4-2026/"
+   "name": "Nintendo Life (Fire Emblem: Fortune's Weave)",
+   "url": "https://www.nintendolife.com/news/2026/12/fire-emblem-fortunes-weave-free-update-version-1-2-0-and-expansion-pass-wave-2-dlc-out-next-week"
   }
  ]
 }
