@@ -1,10 +1,7 @@
 {
- "edition": "2026-12-07",
- "lead": "steam-november-2026-revenue-first-ever-decline-gta-vi-alinea-analytics",
- "leadCallout": {
-  "big": "−2.7%",
-  "small": "Steam's estimated November revenue vs. last year, its first November decline (Alinea Analytics)"
- },
+ "edition": "2026-12-08",
+ "lead": "game-awards-2026-players-voice-final-five-gta-vi-ocarina-of-time-pragmata",
+ "leadCallout": null,
  "articles": [
   {
    "slug": "gta-vi-first-day-sales-24-million-2-36-billion-sensor-tower",
@@ -4933,23 +4930,293 @@
      "url": "https://kotaku.com/games-without-ai-co-organizers-steam-event-pirate-pr-canva-2001005493"
     }
    ]
+  },
+  {
+   "slug": "game-awards-2026-players-voice-final-five-gta-vi-ocarina-of-time-pragmata",
+   "section": "news",
+   "date": "2026-12-08",
+   "title": "GTA VI and Ocarina of Time head The Game Awards' final Players' Voice vote",
+   "dek": "Five games remain in the fan-voted award: GTA VI, Pragmata, Resident Evil Requiem, Zelda: Ocarina of Time and Wuthering Waves. Fans get a single vote before polls close on December 9.",
+   "facts": [
+    [
+     "Finalists",
+     "GTA VI, Pragmata, Resident Evil Requiem, Ocarina of Time, Wuthering Waves"
+    ],
+    [
+     "Votes",
+     "One per signed-in fan in the final round"
+    ],
+    [
+     "Voting closes",
+     "December 9, 6 p.m. PT"
+    ],
+    [
+     "Winner revealed",
+     "December 10, live at the Peacock Theater"
+    ],
+    [
+     "Cut in round 2",
+     "007 First Light, Control Resonant, Crimson Desert, Genshin Impact, Phantom Blade Zero"
+    ]
+   ],
+   "body": "The Game Awards has narrowed its fan-voted Players' Voice award to five games, and the final round sets up a head-to-head between the year's two biggest launches.\nThe finalists are Grand Theft Auto VI, Capcom's Pragmata, Resident Evil Requiem, The Legend of Zelda: Ocarina of Time on Switch 2, and Wuthering Waves. The winner will be announced during the live show on December 10 at the Peacock Theater in Los Angeles.\n## How the vote works\nThe Players' Voice vote opened on November 30 with 30 games. The first round cut the field to 10, and a second round that ran from December 3 to 5 trimmed it to five. The games eliminated in that round were 007 First Light, Control Resonant, Crimson Desert, Genshin Impact and Phantom Blade Zero.\nIn the final round, each fan gets one vote and must be signed in to an account on The Game Awards website. Voting closes on December 9 at 6 p.m. Pacific, which is 9 p.m. Eastern and early December 10 across most of Europe and Asia.\n## What to watch\nGTA VI and Ocarina of Time are also the headline names in the jury-voted categories, so the fan vote will be read as an early signal for Game of the Year. Wuthering Waves is the wildcard. As a long-running live-service game with a large, organized community, it could pull votes away from the bigger names. That's one reason the fan award doesn't always match the critics' picks.\nCapcom has two of the five finalists with Requiem and Pragmata, a sign of how strong its year has been.",
+   "sources": [
+    {
+     "name": "KeenGamer",
+     "url": "https://www.keengamer.com/articles/news/the-game-awards-2026-cuts-players-voice-to-five-finalists/"
+    },
+    {
+     "name": "Insider Gaming",
+     "url": "https://insider-gaming.com/final-5-players-voice-nominees-for-the-game-awards-announced/"
+    }
+   ]
+  },
+  {
+   "slug": "marvels-iron-man-steam-generative-ai-disclosure-removed-restored-ea",
+   "section": "news",
+   "date": "2026-12-08",
+   "title": "Marvel's Iron Man's Steam AI disclosure vanishes, then quietly returns",
+   "dek": "The listing for EA Motive's Iron Man says generative AI \"may have been used\". The note disappeared for a few hours after screenshots spread, then came back unchanged. EA hasn't explained.",
+   "facts": [
+    [
+     "Game",
+     "Marvel's Iron Man (EA Motive)"
+    ],
+    [
+     "Disclosure",
+     "Generative AI \"may have been used\" in pre-rendered or live-generated content"
+    ],
+    [
+     "What happened",
+     "Removed for a few hours on December 7, then restored unchanged"
+    ],
+    [
+     "EA comment",
+     "None so far"
+    ],
+    [
+     "Same wording on",
+     "EA Sports FC 27"
+    ]
+   ],
+   "body": "A week after its first trailer, Marvel's Iron Man has picked up a small controversy on Steam. The game's store page carries a generative AI disclosure, and over the weekend that disclosure disappeared and then came back.\n## What the page says\nThe note says generative AI may have been used to create pre-rendered or live-generated content for the game. It adds that any such content came out of a human-led creative process. PC Gamer points out that EA Sports FC 27 uses the same wording, so it appears to be standard EA boilerplate.\n## The disappearing act\nOn December 7, Kotaku reported that the disclosure had been removed from the page shortly after screenshots of it spread on social media. According to PC Gamer, the note returned a few hours later without explanation and without any change to the text.\nNeither outlet received a comment from EA. That leaves open whether the removal was a mistake, whether the note was added in error, or whether AI tools were used in a way that falls outside Steam's rules. Valve's disclosure policy focuses on AI-generated content that players see or hear, not on tools used behind the scenes, and it relies on developers to report honestly.\n## Why it matters\nThe word \"may\" is doing a lot of work, and critics say a vague disclosure tells buyers very little. Kotaku also notes that EA has been cutting costs since its buyout, which left the company with roughly $20 billion of debt.\nMarvel's Iron Man was revealed with a 2027 release window, and EA Motive has promised a closer look at the game on January 20.",
+   "sources": [
+    {
+     "name": "PC Gamer",
+     "url": "https://www.pcgamer.com/software/ai/ea-says-its-iron-man-game-may-have-used-generative-ai-and-im-pretty-sure-that-means-it-did/"
+    },
+    {
+     "name": "Kotaku",
+     "url": "https://kotaku.com/iron-mans-steam-page-has-nuked-its-gen-ai-disclosure-2001005584"
+    }
+   ]
+  },
+  {
+   "slug": "guns-of-eschaton-reviews-roundup-metacritic-77-viktor-antonov",
+   "section": "reviews",
+   "date": "2026-12-08",
+   "title": "Guns of Eschaton reviews: Viktor Antonov's final world dazzles, but its bosses grind",
+   "dek": "The soulslike Western shooter, the last original world from Half-Life 2's art director, launches with a 77 on Metacritic. Critics love the art and gunplay but split on its grind and boss fights.",
+   "facts": [
+    [
+     "Metacritic",
+     "77 (PC, 12 reviews)"
+    ],
+    [
+     "OpenCritic",
+     "73 top critic average, 44% recommend"
+    ],
+    [
+     "Release",
+     "December 8, 2026"
+    ],
+    [
+     "Platforms",
+     "PS5, Xbox Series X|S, PC"
+    ],
+    [
+     "Developer / publisher",
+     "Eschatology Entertainment / 4Divinity"
+    ],
+    [
+     "Price",
+     "From $39.99"
+    ]
+   ],
+   "body": "Guns of Eschaton is out today on PS5, Xbox Series X|S and PC. It's a first-person soulslike shooter set in an apocalyptic Wild West. The game carries extra weight because it's the final original world designed by the late Viktor Antonov, the art director behind Half-Life 2's City 17 and Dishonored's Dunwall.\n## The scores\nOn Metacritic, the PC version holds a 77 from 12 reviews, with eight positive and four mixed. The smaller PS5 sample sits at 73. OpenCritic has a top critic average of 73, with 44 percent of critics recommending it.\nThe range is fairly narrow. PC Gamer gave it 82, and TheSixthAxis and Jump Dash Roll both gave it 8 out of 10. Scores from PlayStation Universe and CGMagazine sit at the lower end, both at 6.5.\n## What critics liked\nThe art direction is the near-universal highlight. Reviewers describe a painterly, unsettling frontier that rewards exploration. The combat also wins praise for being slow and deliberate. You aim for weak spots and can use parries, bullet time and ricochet shots, and the character builds are flexible.\n## What held it back\nThe complaints focus on pacing. Creative Bloq, which gave the game 4 out of 5, found the boss fights overloaded and frustrating. It also says progress often stalls into grinding for Memories, the game's upgrade currency, and replaying maps. Several critics found the opening slow and fiddly, and reloading in the middle of a fight can feel punishing.\n## The verdict\nThis is a striking, flawed game that fans of slow, methodical soulslikes will get the most from. The standard edition costs $39.99, and a $49.99 deluxe edition is also available.",
+   "sources": [
+    {
+     "name": "Metacritic",
+     "url": "https://www.metacritic.com/game/guns-of-eschaton/"
+    },
+    {
+     "name": "OpenCritic",
+     "url": "https://opencritic.com/game/21803/guns-of-eschaton"
+    },
+    {
+     "name": "Creative Bloq",
+     "url": "https://www.creativebloq.com/reviews/guns-of-eschaton-review-viktor-antonovs-high-noon-hell-is-worth-the-pain"
+    }
+   ]
+  },
+  {
+   "slug": "back-4-blood-2-closed-beta-steamdb-listing-game-awards-turtle-rock",
+   "section": "news",
+   "date": "2026-12-08",
+   "title": "Back 4 Blood 2 closed beta listing surfaces on SteamDB ahead of The Game Awards",
+   "dek": "A Steam app called \"Back 4 Blood 2 Closed Beta Test\" picked up official store art on December 7. Turtle Rock hasn't confirmed a sequel, but the timing points to a reveal this week.",
+   "facts": [
+    [
+     "Listing",
+     "\"Back 4 Blood 2 Closed Beta Test\", Steam app 5649780"
+    ],
+    [
+     "First tracked",
+     "November 17, 2026"
+    ],
+    [
+     "Store art added",
+     "December 7, 2026"
+    ],
+    [
+     "Developer",
+     "Turtle Rock Studios (presumed)"
+    ],
+    [
+     "Status",
+     "Unconfirmed"
+    ]
+   ],
+   "body": "A sequel to Turtle Rock Studios' 2021 co-op zombie shooter Back 4 Blood appears to be on the way. A Steam listing for a closed beta has surfaced, two days before The Game Awards.\n## What was found\nThe Steam database tracker SteamDB shows an app titled \"Back 4 Blood 2 Closed Beta Test\". According to Unboxholics and Beebom, it was first logged on November 17 but saw a burst of updates on the evening of December 7, when official store images were added.\nThe main banner reportedly shows four survivors rappelling from a helicopter into a horde of the Ridden, the series' zombie-like enemies. Among them is a creature that resembles the Tallboy from the first game.\n## What isn't confirmed\nTurtle Rock hasn't announced Back 4 Blood 2, a beta, or a release window. No publisher is named on the listing. The original game was published by Warner Bros. Games.\nThere have been earlier hints. In November 2024, a motion capture actor's resume reportedly listed a project codenamed \"Gobi 2\". Gobi was the codename for the first game. Turtle Rock ended post-launch content for Back 4 Blood in early 2023 to focus on its next project.\n## Why the timing matters\nStore listings and beta apps often go live in the days before a big reveal. With The Game Awards on December 10, speculation is building that the game will be shown there, possibly with sign-ups for the beta. Until Turtle Rock says something, treat the sequel as likely but unconfirmed.",
+   "sources": [
+    {
+     "name": "Unboxholics",
+     "url": "https://unboxholics.com/en/news/gaming/140266-back-4-blood-2-leaks-ahead-of-the-game-awards"
+    },
+    {
+     "name": "Beebom",
+     "url": "https://beebom.com/back-4-blood-2-steamdb-listing-reveal-closed-beta/"
+    }
+   ]
+  },
+  {
+   "slug": "rayman-legends-retold-hidden-anti-ai-message-devs-are-people",
+   "section": "industry",
+   "date": "2026-12-08",
+   "title": "Rayman Legends Retold developers hid an anti-AI message in Ubisoft's remake",
+   "dek": "A secret button code unlocks a narrated note telling players that games need developers and that AI can't replace their passion. It lands as Ubisoft pushes further into AI.",
+   "facts": [
+    [
+     "Game",
+     "Rayman Legends Retold (Ubisoft)"
+    ],
+    [
+     "Released",
+     "December 3, 2026"
+    ],
+    [
+     "How to find it",
+     "Pause, turn on menu narration, enter a button sequence"
+    ],
+    [
+     "Message",
+     "Developers matter, and AI can't match their care"
+    ],
+    [
+     "Ubisoft comment",
+     "None on the message so far"
+    ]
+   ],
+   "body": "Players have found a hidden message in Rayman Legends Retold, Ubisoft's remake of the 2013 platformer. The message pushes back against generative AI, and it could hardly come at a more pointed time for the publisher.\n## How it works\nAccording to VGC, the message is unlocked by pausing the game, turning on menu narration in the audio settings and entering a button sequence. A thumbs-up sprite and the name \"Shintaro\" then appear, and the narrator reads the note.\nThe message says that developers are people and that without them there would be no games. It argues that AI can't replace the care and passion developers put into their work. It also touches on remote working and ends with a farewell. VGC confirmed that the code works on Switch 2. On the original Switch, the narration reportedly cuts off partway through.\n## The Ubisoft backdrop\nThe message arrives as Ubisoft leans harder into AI. Last month it set up Motherbrain, a subsidiary focused on using AI for gameplay. It has also denied reports that it requires its teams to use generative AI, saying teams decide whether the technology makes sense for them. Members of the Retold team had previously told TechRadar that everything in the remake was made by hand.\nUbisoft hasn't commented on the message, and VGC notes that it could be removed in a future patch. The publisher released the game's first title update on December 7. It fixed more than 250 bugs and improved performance on Switch 2.\nRayman Legends Retold launched on December 3 for PS5, Xbox Series X|S, Switch 2 and PC.",
+   "sources": [
+    {
+     "name": "VGC",
+     "url": "https://www.videogameschronicle.com/news/without-devs-there-are-no-games-rayman-legends-retold-developers-hid-an-anti-ai-message-in-the-game/"
+    },
+    {
+     "name": "Ubisoft News",
+     "url": "https://news.ubisoft.com/en-au/article/3RmsDetFGZvW8JeVgsZ5aM/rayman-legends-retold-out-now-a-mysterious-new-villain-thrilling-dragon-rides-and-blending-the-new-with-the-familiar"
+    }
+   ]
+  },
+  {
+   "slug": "blizzcon-2028-anaheim-november-no-blizzcon-2027-blizzard-showcase",
+   "section": "industry",
+   "date": "2026-12-08",
+   "title": "BlizzCon skips 2027 and returns to Anaheim in November 2028",
+   "dek": "Blizzard will hold a smaller developer-led Blizzard Showcase in 2027 instead. The full convention comes back on November 18 and 19, 2028.",
+   "facts": [
+    [
+     "Next BlizzCon",
+     "November 18–19, 2028"
+    ],
+    [
+     "Venue",
+     "Anaheim Convention Center, California"
+    ],
+    [
+     "2027",
+     "Smaller \"Blizzard Showcase\" instead"
+    ],
+    [
+     "Last BlizzCon",
+     "September 2026"
+    ],
+    [
+     "Announced in",
+     "Blizzard's year-end blog post"
+    ]
+   ],
+   "body": "There will be no BlizzCon in 2027. Blizzard said in its year-end blog post, published on December 7, that its fan convention will return on November 18 and 19, 2028, at the Anaheim Convention Center in California.\n## What happens in 2027\nIn place of a full convention, Blizzard plans a smaller Blizzard Showcase made up of developer-led spotlights on its games. The company hasn't given dates or a format yet.\nThe gap continues a pattern. BlizzCon skipped 2025 before returning in September 2026, and Blizzard had already hinted that the show might not be held every year.\n## Looking back at 2026\nThe 2026 show was notable for revealing games that are years away. Blizzard announced a new open-world StarCraft shooter and Diablo 5, which is planned for 2029. Blizzard president Johanna Faries told Bloomberg the early reveals were meant to show confidence in the company's biggest bets.\nThe year-end post also shared a few player stats, according to VGC:\n- More than 3 billion housing decor actions in World of Warcraft this year.\n- 63.8 million Jetpack Cat eliminations in Overwatch.\n- More than 5.2 billion Sharp Arrows bought in World of Warcraft: Forever, which launched on PC on November 4.\nVGC adds that Blizzard is considering bringing World of Warcraft: Forever to consoles, though nothing has been announced.",
+   "sources": [
+    {
+     "name": "VGC",
+     "url": "https://www.videogameschronicle.com/news/blizzard-confirms-blizzcon-will-return-to-california-in-2028/"
+    }
+   ]
+  },
+  {
+   "slug": "nintendo-holiday-deals-switch-2-sports-resort-bundle-499-december-13",
+   "section": "news",
+   "date": "2026-12-08",
+   "title": "Nintendo's US holiday deals cut the Switch 2 Sports Resort bundle to $499.99",
+   "dek": "From December 13 to 19, the bundle drops $30 and nine Switch and Switch 2 games are $20 off. An eShop \"Play the Hits\" sale follows on December 21.",
+   "facts": [
+    [
+     "Bundle",
+     "Switch 2 + Nintendo Switch Sports Resort, $499.99 (was $529.99)"
+    ],
+    [
+     "Extra",
+     "Three months of Nintendo Switch Online included"
+    ],
+    [
+     "Sale dates",
+     "December 13–19, 2026 (US)"
+    ],
+    [
+     "Game discounts",
+     "$20 off nine Switch and Switch 2 titles"
+    ],
+    [
+     "eShop sale",
+     "Play the Hits, December 21 to January 3"
+    ]
+   ],
+   "body": "Nintendo has announced its US holiday promotion, and the Switch 2 is getting another discount ahead of Christmas.\n## The bundle\nFrom December 13 to 19, the Switch 2 and Nintendo Switch Sports Resort bundle will cost $499.99, down from its usual $529.99. It includes a three-month individual Nintendo Switch Online membership. The deal is available at the Nintendo Store, at Nintendo New York and Nintendo San Francisco, and at select retailers.\nThe discount comes a week after Nintendo began offering Klarna installment payments on the Switch 2 in the US and Canada.\n## $20 off games\nDuring the same week, several first-party games are $20 off.\nSwitch 2:\n- Animal Crossing: New Horizons Nintendo Switch 2 Edition\n- Hyrule Warriors: Age of Imprisonment\n- Kirby and the Forgotten Land Nintendo Switch 2 Edition + Star-Crossed World\n- Super Mario Bros. Wonder Nintendo Switch 2 Edition + Meetup in Bellabel Park\n- Hades II (physical only)\nSwitch:\n- Animal Crossing: New Horizons\n- Kirby and the Forgotten Land\n- Super Mario Bros. Wonder\n- Super Mario Odyssey\n## eShop sale\nA separate Play the Hits sale runs on the Nintendo eShop from December 21 at 9 a.m. Pacific until January 3 at 11:59 p.m. Pacific. Nintendo hasn't listed the full set of games yet.\nNotably missing from the discounts is The Legend of Zelda: Ocarina of Time, still at full price on Switch 2.",
+   "sources": [
+    {
+     "name": "Nintendo Life",
+     "url": "https://www.nintendolife.com/news/2026/12/nintendo-discounts-another-switch-2-bundle-just-in-time-for-christmas-us"
+    },
+    {
+     "name": "Final Weapon",
+     "url": "https://finalweapon.net/2026/12/07/nintendo-holiday-2026-deals/"
+    }
+   ]
   }
  ],
  "releases": [
-  {
-   "date": "2026-12-08",
-   "title": "Jurassic World Evolution 3: Sanctuary Expansion",
-   "platforms": "PS5, Xbox Series X|S, PC",
-   "note": "DLC, eight new species",
-   "link": "jurassic-world-evolution-3-sanctuary-expansion-dlc-december-8"
-  },
-  {
-   "date": "2026-12-08",
-   "title": "Helldivers 2: Helldrivers Warbond",
-   "platforms": "PS5, PC",
-   "note": "Essential Warbond, 700 Super Credits",
-   "link": "helldivers-2-helldrivers-essential-warbond-700-super-credits-december-8"
-  },
   {
    "date": "2026-12-09",
    "title": "Warframe: Tau",
@@ -4999,6 +5266,13 @@
    "note": "Leaves early access"
   },
   {
+   "date": "2026-12-13",
+   "title": "Nintendo US holiday deals",
+   "platforms": "Switch 2, Switch",
+   "note": "Event; Sports Resort bundle $499.99 through Dec 19",
+   "link": "nintendo-holiday-deals-switch-2-sports-resort-bundle-499-december-13"
+  },
+  {
    "date": "2026-12-16",
    "title": "Fire Emblem: Fortune's Weave – Expansion Pass Wave 2",
    "platforms": "Switch 2",
@@ -5017,6 +5291,12 @@
    "platforms": "PS5, PS4, Xbox Series X|S, Switch 2, PC",
    "note": "DLC fighter",
    "link": "fatal-fury-city-of-the-wolves-reina-december-17-season-4-rise-of-the-eclipse"
+  },
+  {
+   "date": "2027-01-15",
+   "title": "Stranger Than Heaven",
+   "platforms": "PS5, Xbox Series X|S, PC",
+   "note": "RGG Studio's 1940s–60s crime drama"
   }
  ],
  "releaseSources": [
@@ -5049,16 +5329,8 @@
    "url": "https://screenrant.com/warframe-tau-release-date/"
   },
   {
-   "name": "Gematsu (Jurassic World Evolution 3)",
-   "url": "https://www.gematsu.com/2026/11/jurassic-world-evolution-3-dlc-sanctuary-expansion-announced"
-  },
-  {
    "name": "Gematsu (Attack on Titan 3)",
    "url": "https://www.gematsu.com/2026/11/attack-on-titan-3-demo-launches-december-1"
-  },
-  {
-   "name": "Mixed",
-   "url": "https://mixed-news.com/en/helldivers-2-helldrivers-essential-warbond-700-credits-overheating-laser-rifle/"
   },
   {
    "name": "Gematsu",
@@ -5071,6 +5343,14 @@
   {
    "name": "Nintendo Life (Fire Emblem: Fortune's Weave)",
    "url": "https://www.nintendolife.com/news/2026/12/fire-emblem-fortunes-weave-free-update-version-1-2-0-and-expansion-pass-wave-2-dlc-out-next-week"
+  },
+  {
+   "name": "Final Weapon (Nintendo holiday deals)",
+   "url": "https://finalweapon.net/2026/12/07/nintendo-holiday-2026-deals/"
+  },
+  {
+   "name": "Gematsu (Stranger Than Heaven)",
+   "url": "https://www.gematsu.com/2026/06/stranger-than-heaven-launches-january-15-2027"
   }
  ]
 }
