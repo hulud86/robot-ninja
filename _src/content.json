@@ -1,7 +1,10 @@
 {
- "edition": "2026-12-10",
- "lead": "game-awards-2026-tonight-injustice-3-kotor-remake-kingdom-hearts-4-leaks",
- "leadCallout": null,
+ "edition": "2026-12-11",
+ "lead": "game-awards-2026-winners-gta-vi-game-of-the-year-eight-awards",
+ "leadCallout": {
+  "big": "8",
+  "small": "Awards won by Grand Theft Auto VI, including Game of the Year"
+ },
  "articles": [
   {
    "slug": "gta-vi-first-day-sales-24-million-2-36-billion-sensor-tower",
@@ -5782,36 +5785,309 @@
      "url": "https://maketecheasier.com/path-of-exile-2-free-december-11/"
     }
    ]
+  },
+  {
+   "slug": "game-awards-2026-winners-gta-vi-game-of-the-year-eight-awards",
+   "section": "news",
+   "date": "2026-12-11",
+   "title": "GTA VI wins Game of the Year at The Game Awards 2026",
+   "dek": "Rockstar's open-world crime epic took the night's top prize and seven more awards, while Ocarina of Time, Pokémon Pokopia, Big Walk and The Blood of Dawnwalker also won.",
+   "facts": [
+    [
+     "Game of the Year",
+     "Grand Theft Auto VI"
+    ],
+    [
+     "GTA VI wins",
+     "8, including Players' Voice and Best Performance"
+    ],
+    [
+     "Only GTA VI loss",
+     "Best Art Direction, to Zelda: Ocarina of Time"
+    ],
+    [
+     "Most Anticipated",
+     "The Witcher 4"
+    ],
+    [
+     "Show",
+     "December 10, Peacock Theater, Los Angeles"
+    ]
+   ],
+   "body": "Grand Theft Auto VI was named Game of the Year at The Game Awards 2026 on December 10, capping a launch season that has already broken sales and streaming records. Rockstar's game came into the Los Angeles show with eight nominations, more than any other title, and converted all but one of them.\n## A near clean sweep\nAlongside the top prize, GTA VI won Best Game Direction, Best Narrative, Best Score and Music, Best Audio Design and Best Action/Adventure Game. Manni L. Perez won Best Performance for her role in the game, and GTA VI also took the fan-voted Players' Voice award, bringing its total to eight according to Gematsu's and VGC's winners lists. Its only loss came in Best Art Direction, which went to Nintendo's Switch 2 remake of The Legend of Zelda: Ocarina of Time.\n## The other big winners\n- Pokémon Pokopia won both Best Family Game and Best Sim/Strategy Game.\n- House House's Big Walk won Games for Impact and Best Multiplayer Game.\n- Mina the Hollower from Yacht Club Games won Best Independent Game, and Orbitals won Best Debut Indie Game.\n- The Blood of Dawnwalker won Best RPG, Phantom Blade Zero won Best Action Game and Marvel Tōkon: Fighting Souls won Best Fighting Game.\n- Star Wars: Galactic Racer won Best Sports/Racing Game.\n- The Witcher 3 won Best Ongoing Game, a decade after launch, and Crimson Desert won Best Community Support.\n- The Witcher 4 was voted Most Anticipated Game, and Marvel's Wolverine won Innovation in Accessibility.\nIn esports, League of Legends, Team Vitality and Team Spirit's Yatoro took the main prizes, and IShowSpeed was named Content Creator of the Year.\n## Why it matters\nGTA VI's win was widely expected. Prediction markets gave it better than nine-in-ten odds before the show, according to Kotaku. We have the night's biggest reveals in separate stories.",
+   "sources": [
+    {
+     "name": "Gematsu",
+     "url": "https://www.gematsu.com/2026/12/the-game-awards-2026-winners-announced"
+    },
+    {
+     "name": "VGC",
+     "url": "https://www.videogameschronicle.com/news/the-game-awards-2026-complete-list-of-winners-as-gta-6-wins-game-of-the-year-and-7-more-awards/"
+    },
+    {
+     "name": "GameSpot",
+     "url": "https://www.gamespot.com/articles/the-game-awards-2026-winners-nominees/"
+    }
+   ]
+  },
+  {
+   "slug": "bioshock-memento-mori-revealed-bioshock-remake-2028-game-awards",
+   "section": "news",
+   "date": "2026-12-11",
+   "title": "BioShock Memento Mori revealed, alongside a ground-up remake of the original BioShock",
+   "dek": "2K ended years of silence on the next BioShock with a snowbound teaser, and confirmed a full remake of the 2007 original aimed at 2028.",
+   "facts": [
+    [
+     "New game",
+     "BioShock Memento Mori"
+    ],
+    [
+     "Studio head",
+     "Rod Fergusson"
+    ],
+    [
+     "Release",
+     "No date or platforms yet"
+    ],
+    [
+     "Remake",
+     "BioShock, rebuilt from the ground up"
+    ],
+    [
+     "Remake platforms",
+     "PS5, Xbox Series X|S, PC (Steam)"
+    ],
+    [
+     "Remake target",
+     "2028"
+    ]
+   ],
+   "body": "2K used The Game Awards to finally show the next mainline BioShock. Titled BioShock Memento Mori, the game got a short teaser trailer, and it was joined by a second announcement: a complete remake of the original BioShock, which Geoff Keighley described on stage as built from the ground up.\n## Memento Mori\nThe teaser shows an explorer approaching a lighthouse in a frozen, storm-lashed landscape, an echo of the lighthouse that opened the first game. It ends with a jarring cut to a sunny, palm-lined setting. 2K says the game takes place in a brand-new city and explores the cost of human ambition. No release window or platforms were given.\nThe project has had a rough road. It was first confirmed in 2019 at 2K's Cloud Chamber studio, and has since been through leadership changes and an internal review. Rod Fergusson, the former Gears of War and Diablo lead, returned to 2K in 2025 to run the franchise and is overseeing development. Reports on the night differed on which studio name the game now sits under, with some coverage citing an official description that names a studio called Lightkeeper.\n## The BioShock remake\nThe remake returns to Rapture, the underwater city of the 2007 original, and its trailer showed familiar locations and enemies. It is planned for PS5, Xbox Series X|S and PC via Steam in 2028, according to Vice, which would line up with the game's 20th anniversary. GamingBible reports the remake will arrive before Memento Mori.\n## Legacy updates out now\nOn the same day, 2K released free Legacy updates for BioShock, BioShock 2 and BioShock Infinite, adding lore collectibles, achievements and quality-of-life improvements for existing owners.\nBioShock creator Ken Levine, who left the series years ago, also appeared at the show with his own game, Judas, which his studio Ghost Story Games now lists for 2027.",
+   "sources": [
+    {
+     "name": "Vice",
+     "url": "https://www.vice.com/en/article/bioshock-memento-mori-bioshock-remake-game-awards/"
+    },
+    {
+     "name": "GamingBible",
+     "url": "https://www.gamingbible.com/news/bioshockk-memento-mori-the-game-awards-559610-20261211"
+    },
+    {
+     "name": "KeenGamer (TGA roundup)",
+     "url": "https://www.keengamer.com/articles/news/the-game-awards-2026-all-announcements-trailers-and-world-premieres/"
+    }
+   ]
+  },
+  {
+   "slug": "the-duskbloods-release-date-march-18-2027-switch-2-price-limited-edition-console",
+   "section": "news",
+   "date": "2026-12-11",
+   "title": "FromSoftware's The Duskbloods launches March 18, 2027 on Switch 2",
+   "dek": "The eight-player online action game is $69.99, with a $189.99 collector's edition and a blood-red limited edition Switch 2 bundle at $519.99.",
+   "facts": [
+    [
+     "Release",
+     "March 18, 2027"
+    ],
+    [
+     "Platform",
+     "Switch 2 exclusive"
+    ],
+    [
+     "Price",
+     "$69.99 standard; $79.99 Digital Deluxe; $189.99 Collector's"
+    ],
+    [
+     "Players",
+     "Up to 8 online"
+    ],
+    [
+     "Publisher",
+     "Nintendo (outside Japan)"
+    ],
+    [
+     "Limited Switch 2",
+     "$519.99"
+    ]
+   ],
+   "body": "FromSoftware's Switch 2 exclusive The Duskbloods finally has a release date. A new trailer at The Game Awards confirmed it launches on March 18, 2027, after the game slipped out of its original 2026 window earlier this year.\n## What it is\nThe Duskbloods is an online multiplayer action game from the makers of Elden Ring and Dark Souls. Players take the role of Bloodsworn, supernatural beings who fight with blood-based powers, in matches of up to eight players. According to Nintendo's announcement, alliances and rivalries form during each match as players compete for what the game calls the First Blood. Online play requires a Nintendo Switch Online membership, and copies come with a 14-day trial code while supplies last. FromSoftware publishes the game in Japan and Nintendo handles every other region.\n## Editions and pricing\n- Standard edition: $69.99.\n- Digital Deluxe Edition: $79.99, adding a digital art book and an 11-track sound selection.\n- Collector's Edition: $189.99, with a physical copy, vinyl, a figurine, a hardcover art book, a steel case, art cards and pins.\n- A Pteromus amiibo is $24.99, and pre-orders include a Formal Bow emote that can also be earned in-game.\n## A themed Switch 2\nNintendo is also selling a limited edition Switch 2 system for $519.99, with bloodline symbols on the back of the console, a dock decorated with a red moon design, and blood-red Joy-Con 2 controllers. It is available to pre-order from the Nintendo Store and Best Buy.\nPre-orders for the game are open now on the Nintendo Store and eShop.",
+   "sources": [
+    {
+     "name": "Nintendo via Business Wire",
+     "url": "https://www.businesswire.com/news/home/20261211774400/en/FromSoftwares-The-Duskbloods-Launch-Date-Announced-at-The-Game-Awards-2026-Coming-Exclusively-for-Nintendo-Switch-2-on-March-18-2027"
+    },
+    {
+     "name": "Game Informer",
+     "url": "https://gameinformer.com/2026/12/10/the-duskbloods-from-softwares-next-game-comes-out-in-march"
+    }
+   ]
+  },
+  {
+   "slug": "injustice-3-revealed-april-27-2027-ps5-xbox-switch-2-pc-netherrealm",
+   "section": "news",
+   "date": "2026-12-11",
+   "title": "Injustice 3 is official and launches April 27, 2027, including on Switch 2",
+   "dek": "NetherRealm calls it the conclusion of the series. Static Shock, Batwoman and Constantine join, and pre-orders get a March beta.",
+   "facts": [
+    [
+     "Release",
+     "April 27, 2027"
+    ],
+    [
+     "Platforms",
+     "PS5, Xbox Series X|S, Switch 2, PC"
+    ],
+    [
+     "Developer",
+     "NetherRealm Studios"
+    ],
+    [
+     "Pre-order bonus",
+     "March 2027 beta and Harley Quinn"
+    ],
+    [
+     "Premium edition",
+     "5 days early access, 7-character Fighter Pack"
+    ]
+   ],
+   "body": "After days of leaks, NetherRealm Studios formally revealed Injustice 3 at The Game Awards. The DC fighting game launches on April 27, 2027 on PS5, Xbox Series X|S, Nintendo Switch 2 and PC, nearly ten years after Injustice 2.\n## The end of the story\nStudio chief creative officer Ed Boon described the game as the epic conclusion of the Injustice series. The setup follows the alternate universe of the earlier games, in which Superman turns tyrant after the death of Lois Lane, with Batman now trying to pull together a broken resistance.\n## Who is in it\nAccording to CGMagazine, the reveal confirmed returning fighters including Superman, Batman, Supergirl and Green Lantern, plus newcomers Static Shock, Batwoman, Beast Boy, Killer Croc and John Constantine. Plastic Man was teased, and more guest characters are promised as paid DLC. The gear system for customizing fighters' looks and stats returns.\n## Editions and beta\n- Pre-orders unlock a Pre-Order Beta in March 2027 and Harley Quinn as a playable fighter.\n- The Premium Edition adds five days of early access, a Fighter Pack of seven DLC characters with a week of early access to them, a Hal Jordan skin and 1,000 Source Crystals.\n- A Collector's Edition adds Batman and Superman sculptures, an Arkham Knight Batman skin, art prints and a steel case.\nScreenshots and artwork for the game leaked online in the days before the show, as we reported on December 10.",
+   "sources": [
+    {
+     "name": "CGMagazine",
+     "url": "https://www.cgmagonline.com/news/tga-2026-injustice-3-announced-launching-april-2027/"
+    },
+    {
+     "name": "Nintendo Wire",
+     "url": "https://nintendowire.com/news/2026/12/10/injustice-3-confirmed-at-the-game-awards-releases-in-april-2027/"
+    }
+   ]
+  },
+  {
+   "slug": "dead-rising-wreckoning-2028-frank-west-resident-evil-veronica-fall-2027",
+   "section": "news",
+   "date": "2026-12-11",
+   "title": "Capcom announces Dead Rising Wreckoning for 2028 and dates Resident Evil Veronica for fall 2027",
+   "dek": "Frank West returns in the first new Dead Rising in a decade, set in a film studio, while the Code Veronica remake got a new trailer and a fall window.",
+   "facts": [
+    [
+     "Dead Rising Wreckoning",
+     "2028"
+    ],
+    [
+     "Platforms",
+     "PS5, Xbox Series X|S, Switch 2, PC"
+    ],
+    [
+     "Hero",
+     "Frank West"
+    ],
+    [
+     "Setting",
+     "A film studio"
+    ],
+    [
+     "Resident Evil Veronica",
+     "Fall 2027"
+    ]
+   ],
+   "body": "Capcom had two horror-adjacent announcements at The Game Awards: a brand-new Dead Rising and a release window for its Resident Evil Code Veronica remake.\n## Dead Rising Wreckoning\nDead Rising Wreckoning is the first new mainline entry in the zombie series since Dead Rising 4 in 2016. Photojournalist Frank West, the hero of the original game, returns as the lead, and this time the outbreak takes place in what Capcom calls a nightmarish film studio. The publisher describes it as a zombie paradise action spectacle. It is coming to PS5, Xbox Series X|S, Switch 2 and PC via Steam in 2028, according to Gematsu. Capcom did not name the development team in the announcement.\nThe series' most recent release was Dead Rising Deluxe Remaster in 2024, a remake of the first game.\n## Resident Evil Veronica\nCapcom also showed a new trailer for Resident Evil Veronica, its remake of the 2000 Dreamcast game Resident Evil Code: Veronica. The footage follows Claire Redfield on Rockfort Island fighting through corridors of zombies and meeting Alfred Ashford. The trailer set a fall 2027 release window, according to VGC.\nThat fits recent reports. Earlier this month, an often-reliable leaker claimed the remake had moved to later in 2027, a report we covered at the time.",
+   "sources": [
+    {
+     "name": "Gematsu",
+     "url": "https://www.gematsu.com/2026/12/dead-rising-wreckoning-announced-for-ps5-xbox-series-switch-2-and-pc"
+    },
+    {
+     "name": "VGC",
+     "url": "https://www.videogameschronicle.com/news/capcom-shares-new-resident-evil-veronica-trailer-showing-more-of-the-code-veronica-remake/"
+    }
+   ]
+  },
+  {
+   "slug": "it-takes-another-two-hazelight-sequel-2028-game-awards",
+   "section": "news",
+   "date": "2026-12-11",
+   "title": "Hazelight reveals It Takes Another Two, a sequel to its 2021 Game of the Year",
+   "dek": "Josef Fares introduced a teaser for the co-op follow-up, which is coming to PS5, Xbox Series X|S, PC and Switch 2 in 2028.",
+   "facts": [
+    [
+     "Game",
+     "It Takes Another Two"
+    ],
+    [
+     "Developer",
+     "Hazelight Studios"
+    ],
+    [
+     "Release",
+     "2028"
+    ],
+    [
+     "Platforms",
+     "PS5, Xbox Series X|S, PC (Steam), Switch 2"
+    ],
+    [
+     "Previous game",
+     "Split Fiction (2025)"
+    ]
+   ],
+   "body": "Hazelight Studios is making a sequel to It Takes Two. Studio founder Josef Fares introduced a teaser for It Takes Another Two at The Game Awards, and the game is slated for 2028.\n## What we know\nThe teaser was brief, but 80 Level reports that it points back to the original's mix of miniature worlds and a relationship in trouble. Logos for PS5, Xbox Series X|S, Steam and Switch 2 appeared at the end. Hazelight did not name a publisher; the studio's previous games were released through EA Originals.\nLike the studio's earlier work, the sequel is expected to be built entirely around two-player co-op, either online or on one couch.\n## Hazelight's track record\nIt Takes Two won Game of the Year at The Game Awards in 2021 and went on to sell tens of millions of copies. Hazelight followed it with Split Fiction in 2025, another co-op adventure known for constantly switching up its mechanics. A direct sequel is a first for the studio, whose games until now have each told a standalone story.",
+   "sources": [
+    {
+     "name": "80 Level",
+     "url": "https://80.lv/articles/it-takes-another-two-revealed-at-the-game-awards-coming-in-2028"
+    },
+    {
+     "name": "KeenGamer (TGA roundup)",
+     "url": "https://www.keengamer.com/articles/news/the-game-awards-2026-all-announcements-trailers-and-world-premieres/"
+    }
+   ]
+  },
+  {
+   "slug": "game-awards-2026-reveals-roundup-armored-core-back-4-blood-2-exodus-witcher-4",
+   "section": "news",
+   "date": "2026-12-11",
+   "title": "The Game Awards 2026: the other reveals and release dates you may have missed",
+   "dek": "A new Armored Core, dates for Exodus, Clutch and Back 4 Blood 2, a fresh Witcher 4 trailer and more from a packed show.",
+   "facts": [
+    [
+     "Exodus",
+     "April 7, 2027"
+    ],
+    [
+     "Clutch",
+     "March 8, 2027"
+    ],
+    [
+     "Back 4 Blood 2",
+     "May 27, 2027"
+    ],
+    [
+     "TankRat",
+     "January 15, 2027"
+    ],
+    [
+     "Armored Core: Prisoner's Vigil",
+     "2027"
+    ],
+    [
+     "The Witcher 4",
+     "2028"
+    ]
+   ],
+   "body": "Beyond the headline reveals, The Game Awards 2026 crammed in dozens of trailers and dates. Here is what else was shown, based on the live coverage from PC Gamer and KeenGamer's full list.\n## New announcements\n- Armored Core: Prisoner's Vigil, a new mech action game from FromSoftware and Bandai Namco, is listed for 2027 on PS5, Xbox Series X|S and PC.\n- The Lord of the Rings: Legolas from Crystal Dynamics got its first trailer.\n- Sabotage Studio, maker of Sea of Stars, revealed Ovates of the Wheel.\n- Tales of the Abyss: Reprise is coming in 2027, and a remastered The Simpsons: Hit & Run is due in summer 2027.\n- Atlus said Persona 6 is still in development, without showing it.\n## New and confirmed dates\n- TankRat: January 15, 2027.\n- Witchfire leaves early access on February 16, 2027.\n- Clutch, an open-world driving game from former Forza developers at Maverick Games: March 8, 2027.\n- Exodus from Archetype Entertainment: April 7, 2027, with a demo out now on Steam.\n- Back 4 Blood 2 from Turtle Rock: May 27, 2027, confirming the game that surfaced on SteamDB last month.\n- Resident Evil Requiem's Echoes of Spencer DLC, starring Chris Redfield: March 19, 2027.\n## Familiar faces\nCD Projekt Red showed a new cinematic trailer for The Witcher 4, which remains targeted for 2028 and won Most Anticipated Game on the night. Square Enix showed Kingdom Hearts IV, still due in late 2027, and Saber Interactive's Star Wars: Knights of the Old Republic remake reappeared after years out of sight, without a release date. Ken Levine's Judas is now listed for 2027.",
+   "sources": [
+    {
+     "name": "PC Gamer",
+     "url": "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+    },
+    {
+     "name": "KeenGamer",
+     "url": "https://www.keengamer.com/articles/news/the-game-awards-2026-all-announcements-trailers-and-world-premieres/"
+    }
+   ]
   }
  ],
  "releases": [
-  {
-   "date": "2026-12-10",
-   "title": "The Game Awards 2026",
-   "platforms": "Livestream",
-   "note": "4:30pm PT; Resident Evil Veronica confirmed",
-   "link": "game-awards-2026-tonight-injustice-3-kotor-remake-kingdom-hearts-4-leaks"
-  },
-  {
-   "date": "2026-12-10",
-   "title": "Professor Layton and the New World of Steam",
-   "platforms": "PS5, Switch, Switch 2, PC",
-   "note": "Famitsu scored it 32/40",
-   "link": "professor-layton-tsukiyomi-no-kaguyahime-announced-level-5-japan"
-  },
-  {
-   "date": "2026-12-10",
-   "title": "Attack on Titan 3",
-   "platforms": "PS5, Xbox Series X|S, Switch 2, PC",
-   "note": "Demo out now",
-   "link": "attack-on-titan-3-demo-out-now-full-game-december-10"
-  },
-  {
-   "date": "2026-12-10",
-   "title": "Stage Tour",
-   "platforms": "PS5, Xbox Series X|S, Switch 2, PC",
-   "note": "RedOctane rhythm game"
-  },
   {
    "date": "2026-12-11",
    "title": "Hollow Knight: Silksong – Sea of Sorrow",
@@ -5860,10 +6136,29 @@
    "note": "RGG Studio's 1940s–60s crime drama"
   },
   {
+   "date": "2027-01-15",
+   "title": "TankRat",
+   "platforms": "PS5, PC",
+   "note": "Dated at The Game Awards",
+   "link": "game-awards-2026-reveals-roundup-armored-core-back-4-blood-2-exodus-witcher-4"
+  },
+  {
+   "date": "2027-01-21",
+   "title": "Forza Horizon 6 – first Premium Expansion",
+   "platforms": "Xbox Series X|S, PC, PS5",
+   "note": "Same day as PS5 Premium early access"
+  },
+  {
+   "date": "2027-01-26",
+   "title": "Forza Horizon 6",
+   "platforms": "PS5",
+   "note": "PS5 launch"
+  },
+  {
    "date": "2027-01-28",
    "title": "Until Dawn 2",
    "platforms": "PS5",
-   "note": "Gameplay showcase December 11"
+   "note": "Supermassive horror sequel"
   }
  ],
  "releaseSources": [
@@ -5872,28 +6167,8 @@
    "url": "https://www.windowscentral.com/gaming/halo/halo-studios-will-continue-supporting-under-activision"
   },
   {
-   "name": "Level-5 (Professor Layton)",
-   "url": "https://www.layton.jp/jouki/en-us/"
-  },
-  {
-   "name": "Peacock Theater (The Game Awards)",
-   "url": "https://www.peacocktheater.com/events/detail/the-game-awards-121026"
-  },
-  {
-   "name": "GamesRadar (Nioh 3)",
-   "url": "https://www.gamesradar.com/games/action/ahead-of-schedule-nioh-3-is-getting-its-second-dlc-next-month-and-the-action-series-is-finally-coming-to-xbox-in-january-after-almost-a-decade-of-playstation-exclusivity/"
-  },
-  {
    "name": "GGRecon (Sea of Sorrow)",
    "url": "https://www.ggrecon.com/articles/silksong-sea-of-sorrow-december-11/"
-  },
-  {
-   "name": "Gematsu (Attack on Titan 3)",
-   "url": "https://www.gematsu.com/2026/11/attack-on-titan-3-demo-launches-december-1"
-  },
-  {
-   "name": "Gematsu",
-   "url": "https://www.gematsu.com/2026/11/fatal-fury-city-of-the-wolves-dlc-character-reina-launches-december-17-season-4-announced"
   },
   {
    "name": "RPG Site (Path of Exile 2)",
@@ -5904,28 +6179,28 @@
    "url": "https://www.nintendolife.com/news/2026/12/fire-emblem-fortunes-weave-free-update-version-1-2-0-and-expansion-pass-wave-2-dlc-out-next-week"
   },
   {
+   "name": "GamesRadar (Nioh 3)",
+   "url": "https://www.gamesradar.com/games/action/ahead-of-schedule-nioh-3-is-getting-its-second-dlc-next-month-and-the-action-series-is-finally-coming-to-xbox-in-january-after-almost-a-decade-of-playstation-exclusivity/"
+  },
+  {
+   "name": "Gematsu (Fatal Fury)",
+   "url": "https://www.gematsu.com/2026/11/fatal-fury-city-of-the-wolves-dlc-character-reina-launches-december-17-season-4-announced"
+  },
+  {
    "name": "Gematsu (Stranger Than Heaven)",
    "url": "https://www.gematsu.com/2026/06/stranger-than-heaven-launches-january-15-2027"
   },
   {
+   "name": "PC Gamer (TankRat)",
+   "url": "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
+  },
+  {
+   "name": "God is a Geek (Forza Horizon 6)",
+   "url": "https://godisageek.com/2026/10/forza-horizon-6-ps5-release-date/"
+  },
+  {
    "name": "PlayStation Blog (Until Dawn 2)",
    "url": "https://blog.playstation.com/2026/09/03/until-dawn-2-launches-january-28/"
-  },
-  {
-   "name": "Push Square (Until Dawn 2 showcase)",
-   "url": "https://www.pushsquare.com/news/2026/11/until-dawn-2-to-showcase-new-ps5-gameplay-and-more-in-alamo-drafthouse-livestream"
-  },
-  {
-   "name": "Push Square (Professor Layton)",
-   "url": "https://www.pushsquare.com/news/2026/12/first-professor-layton-and-the-new-world-of-steam-review-is-now-live"
-  },
-  {
-   "name": "Pure Xbox (Stage Tour)",
-   "url": "https://www.purexbox.com/news/2026/12/12-xbox-games-are-releasing-today-including-an-all-new-guitar-hero-like-banger-december-10"
-  },
-  {
-   "name": "TheGamer (The Game Awards start time)",
-   "url": "https://www.thegamer.com/the-game-awards-start-time-how-to-watch-and-the-big-rumors/"
   }
  ]
 }
