@@ -1,10 +1,7 @@
 {
- "edition": "2026-12-11",
- "lead": "game-awards-2026-winners-gta-vi-game-of-the-year-eight-awards",
- "leadCallout": {
-  "big": "8",
-  "small": "Awards won by Grand Theft Auto VI, including Game of the Year"
- },
+ "edition": "2026-12-12",
+ "lead": "house-house-big-walk-game-awards-boycott-xbox-untitled-goose-game-delisted",
+ "leadCallout": null,
  "articles": [
   {
    "slug": "gta-vi-first-day-sales-24-million-2-36-billion-sensor-tower",
@@ -6085,30 +6082,329 @@
      "url": "https://www.keengamer.com/articles/news/the-game-awards-2026-all-announcements-trailers-and-world-premieres/"
     }
    ]
+  },
+  {
+   "slug": "house-house-big-walk-game-awards-boycott-xbox-untitled-goose-game-delisted",
+   "section": "industry",
+   "date": "2026-12-12",
+   "title": "Big Walk developer tells Game Awards viewers to boycott Xbox, a day after pulling Untitled Goose Game",
+   "dek": "House House used its Games for Impact win to back the BDS boycott of Microsoft. Its 2019 hit has already left the Xbox store, and Microsoft says it respects creators' right to speak.",
+   "facts": [
+    [
+     "Award",
+     "Games for Impact (Big Walk)"
+    ],
+    [
+     "Speaker",
+     "Jake Strasser, House House co-founder"
+    ],
+    [
+     "Untitled Goose Game",
+     "Delisted from Xbox store on December 10"
+    ],
+    [
+     "Big Walk on Xbox",
+     "Not released, per BDS boycott"
+    ],
+    [
+     "Also pulled from Xbox",
+     "Celeste and TowerFall"
+    ]
+   ],
+   "body": "The Game Awards' most talked-about moment this year wasn't a trailer. Accepting the Games for Impact award for Big Walk, House House co-founder Jake Strasser called on viewers to cancel Game Pass, boycott Xbox games and free Palestine, according to VGC and This Week in Videogames.\nThe Melbourne studio had already acted on that message. In October it said Big Walk would skip Xbox because the Palestinian-led BDS movement lists Microsoft as a priority boycott target, while acknowledging that the choice shuts out players who want to play with friends on that platform. On December 10, the day before the show, it removed Untitled Goose Game from the Xbox store. Kotaku reports that House House confirmed the delisting to The Verge, and This Week in Videogames says the studio plans to donate revenue from the game's Xbox sales to BDS.\n## Not the only one\nHouse House joins Maddy Makes Games, which pulled Celeste and TowerFall from Microsoft platforms in October in support of the same boycott. Later in the show, Yacht Club Games' Alec Faulkner closed the Best Independent Game speech for Mina the Hollower with his own call to free Palestine.\n## Microsoft's response\nA Microsoft spokesperson told Variety that the company respects the right of creators and players to express their views, and pointed to its decision to cut off certain cloud and AI services to Israel's Ministry of Defense after an internal investigation. In a statement to IGN, Microsoft said that investigation has concluded and noted it runs an anonymous reporting channel.\n## A stream cut short\nSome viewers also noticed that Amazon Prime Video's broadcast ended early, at around the time of the Mina the Hollower speech, and the replay stops before that award is presented. Social media users linked the cutoff to the speeches, but no cause has been confirmed and Amazon has not commented publicly.",
+   "sources": [
+    {
+     "name": "VGC",
+     "url": "https://www.videogameschronicle.com/news/big-walk-developer-says-cancel-your-game-pass-subscription-boycott-xbox-games-at-the-game-awards/"
+    },
+    {
+     "name": "Kotaku",
+     "url": "https://kotaku.com/untitled-goose-game-big-walk-xbox-store-removal-delisted-bds-boycott-2001007036"
+    },
+    {
+     "name": "This Week in Videogames",
+     "url": "https://thisweekinvideogames.com/news/amazon-prime-video-coverage-of-the-game-awards-ends-early-seemingly-after-free-palestine-acceptance-speech/"
+    }
+   ]
+  },
+  {
+   "slug": "saudi-pif-reportedly-nears-deal-merge-ea-savvy-games-group-andrew-wilson",
+   "section": "industry",
+   "date": "2026-12-12",
+   "title": "Saudi Arabia reportedly nears a deal to merge EA with Savvy Games Group",
+   "dek": "The Financial Times says the PIF could fold Electronic Arts into its gaming arm within weeks, with Andrew Wilson running the combined company. Nothing is final yet.",
+   "facts": [
+    [
+     "Reported by",
+     "Financial Times, anonymous sources"
+    ],
+    [
+     "Owner",
+     "Saudi Public Investment Fund (PIF)"
+    ],
+    [
+     "Combined CEO",
+     "Andrew Wilson (reportedly)"
+    ],
+    [
+     "Timing",
+     "Announcement possible within weeks"
+    ],
+    [
+     "EA buyout",
+     "$55 billion, completed 2026"
+    ],
+    [
+     "Status",
+     "No final decision; needs regulatory approval"
+    ]
+   ],
+   "body": "Electronic Arts could soon become part of Savvy Games Group, the gaming company owned by Saudi Arabia's Public Investment Fund. The Financial Times reported this week, citing people familiar with the matter, that the PIF is close to a deal to merge the two and could announce it within weeks.\nAccording to the report, EA chief executive Andrew Wilson would lead the combined business while keeping his EA role. The FT's sources stressed that no final decision has been made and that any merger would still need regulatory clearance. Reuters said the PIF and Savvy did not respond to requests for comment.\n## How we got here\nA consortium of the PIF, Silver Lake and Jared Kushner's Affinity Partners took EA private this year in a $55 billion buyout, one of the largest leveraged buyouts on record. Bloomberg first reported in September that the fund was weighing a merger with Savvy, and suggested it was unlikely before Savvy closed its $6 billion purchase of Mobile Legends developer Moonton from ByteDance. Savvy's founding CEO Brian Ward announced his departure the same month.\nSavvy was set up in 2021 to build Saudi Arabia's games industry and manage its overseas bets. It owns Scopely, the company behind Monopoly Go! and Pokémon Go, and holds stakes in Nintendo and Embracer Group.\n## What it would mean\nA merger would put Battlefield, Apex Legends, The Sims, EA Sports FC and Scopely's mobile hits under one Saudi-owned roof, creating one of the largest gaming companies in the world. It comes in a difficult year for EA's reputation with players: the publisher closed BioWare in October and cancelled the next Mass Effect before it was revealed.",
+   "sources": [
+    {
+     "name": "Reuters via WKZO",
+     "url": "https://wkzo.com/2026/12/08/saudi-arabia-nears-deal-to-merge-ea-into-savvy-games-ft-reports/"
+    },
+    {
+     "name": "This Week in Videogames",
+     "url": "https://thisweekinvideogames.com/news/saudi-arabia-reportedly-nearing-electronic-arts-and-savvy-games-group-merger/"
+    },
+    {
+     "name": "Yahoo Finance",
+     "url": "https://finance.yahoo.com/media-advertising/articles/saudi-arabian-pif-reportedly-looking-111126194.html"
+    }
+   ]
+  },
+  {
+   "slug": "new-phoenix-wright-ace-attorney-game-shu-takumi-capcom-game-awards",
+   "section": "news",
+   "date": "2026-12-12",
+   "title": "Capcom confirms a new Phoenix Wright: Ace Attorney game, led by creator Shu Takumi",
+   "dek": "The first brand-new Ace Attorney since 2017 was teased at The Game Awards with Phoenix Wright in a bar. There is no date or platform list yet.",
+   "facts": [
+    [
+     "Game",
+     "New Phoenix Wright: Ace Attorney"
+    ],
+    [
+     "Director",
+     "Shu Takumi, series creator"
+    ],
+    [
+     "Phoenix Wright voice",
+     "Stephen Fu"
+    ],
+    [
+     "Release",
+     "Not announced"
+    ],
+    [
+     "Last new entry",
+     "The Great Ace Attorney 2: Resolve (2017)"
+    ]
+   ],
+   "body": "Phoenix Wright is heading back to court. Capcom used The Game Awards to confirm that a new Phoenix Wright: Ace Attorney game is in development, with series creator Shu Takumi leading the project, VGC reports.\nThe teaser was brief. It showed what appeared to be in-engine footage of Phoenix sitting in a bar, without any courtroom action or gameplay. Capcom's announcement called the project a long-awaited return, and named its English voice cast: Stephen Fu, known for Godzilla Minus One, plays Phoenix, Kaiji Tang voices a character billed as the Mysterious Barman, and Cory Yee plays the Judge.\nCapcom hasn't said which platforms the game is coming to or when it will launch.\n## A long wait\nThe last all-new game in the wider series was The Great Ace Attorney 2: Resolve, a Takumi-directed adventure set in Victorian-era Britain that came out in Japan in 2017. Since then Capcom has focused on bundling and re-releasing older entries, including collections that brought previously Japan-only games to English-speaking players for the first time. The last mainline Phoenix Wright adventure, Spirit of Justice, dates back to 2016.\nThat leaves Professor Layton vs. Phoenix Wright, the 2012 crossover with Level-5, as the only entry not currently playable on modern systems. VGC notes that leaked Steam achievements have pointed to that game too, which could mean a re-release is also on the way, though Capcom hasn't announced one.\nFor now, fans hunting for a way to catch up can find the existing collections discounted in several winter sales, including Fanatical's, which started this week.",
+   "sources": [
+    {
+     "name": "VGC",
+     "url": "https://www.videogameschronicle.com/news/a-new-phoenix-wright-game-is-in-development-capcom-has-confirmed/"
+    }
+   ]
+  },
+  {
+   "slug": "project-sanguis-shinji-mikami-unbound-horror-game-codename-rain-lufona",
+   "section": "news",
+   "date": "2026-12-12",
+   "title": "Shinji Mikami's Unbound reveals Project Sanguis, a blood-soaked horror game, and two more projects",
+   "dek": "The Resident Evil creator's new studio showed three games at The Game Awards, led by an occult horror title published by Stellar Blade developer Shift Up.",
+   "facts": [
+    [
+     "Main game",
+     "Project Sanguis (working title)"
+    ],
+    [
+     "Studio",
+     "Unbound, led by Shinji Mikami"
+    ],
+    [
+     "Publisher",
+     "Shift Up"
+    ],
+    [
+     "Also shown",
+     "Codename: Rain; Lufona: Lior's Nocturne"
+    ],
+    [
+     "Platforms and date",
+     "Not announced"
+    ]
+   ],
+   "body": "Shinji Mikami is making horror again. Unbound, the studio the Resident Evil and The Evil Within director set up after leaving Tango Gameworks, revealed Project Sanguis at The Game Awards, along with two smaller games.\nProject Sanguis is a working title. Its cinematic teaser leaned heavily on religious imagery and blood, including a character who appears to control blood as a weapon to bring down a gargoyle-like creature, according to Automaton and GamesRadar. GamesRadar compared the mood to The Evil Within. Gematsu reports the game is still in early development, and no platforms or release window have been given.\nKorean developer Shift Up, best known for Stellar Blade, is publishing. Shift Up acquired Unbound in March, and said at the time that it would fund a fairly large game at the studio.\n## Two more games\nUnbound also showed:\n- Codename: Rain, a horror puzzle-adventure with a distinctive art style.\n- Lufona: Lior's Nocturne, a puzzle game about a light-wielder rescuing eight Children of Light from a castle that resets every time a clock cycle ends.\nTaking on three projects at once is a bold move for a young studio. Asked by GamesRadar whether it was wise, Mikami suggested people ask him again in a few years.\nMikami made headlines last month when he spoke about generative AI at G-Star in Korea. Unbound hasn't said whether AI tools are used on any of the three games.",
+   "sources": [
+    {
+     "name": "GamesRadar",
+     "url": "https://www.gamesradar.com/games/horror/resident-evil-creator-shinji-mikami-reveals-his-new-horror-game-project-sanguis-is-one-of-3-games-in-development-at-unbound/"
+    },
+    {
+     "name": "Automaton",
+     "url": "https://automaton-media.com/en/news/resident-evil-creator-shinji-mikami-teases-new-game-codenamed-project-sanguis/"
+    },
+    {
+     "name": "Gematsu",
+     "url": "https://www.gematsu.com/2026/12/shift-up-and-unbound-announce-shinji-mikami-led-project-sanguis"
+    }
+   ]
+  },
+  {
+   "slug": "playstation-cto-luis-villegas-200-million-budgets-too-big-to-fail-scope-down",
+   "section": "industry",
+   "date": "2026-12-12",
+   "title": "PlayStation's CTO warns that $200 million budgets are dangerous for the industry",
+   "dek": "Luis Villegas says big games have hit diminishing returns and many studios are scoping down, while pitching AI as a way to boost, not replace, developers.",
+   "facts": [
+    [
+     "Who",
+     "Luis Villegas, PlayStation Studios CTO"
+    ],
+    [
+     "Where",
+     "Interview for Globant's Converge showcase"
+    ],
+    [
+     "Budgets cited",
+     "Around $200 million and up"
+    ],
+    [
+     "Game length questioned",
+     "200 to 300 hours"
+    ],
+    [
+     "AI example",
+     "Machine learning anti-cheat on Destiny"
+    ]
+   ],
+   "body": "One of PlayStation's most senior technical leaders has questioned the blockbuster model Sony helped build. In an interview for Globant's Converge showcase, PlayStation Studios chief technology officer Luis Villegas said budgets of around $200 million, and more in some cases, have become dangerous for the industry as a whole, This Week in Videogames reports.\nVillegas argued that games this expensive leave companies too big to fail, and that enough high-profile flops could cause wider collapse. He said the industry has reached a point of diminishing returns on long, costly projects and questioned whether players actually want games that last 200 to 300 hours.\n## Finding the sweet spot\nAccording to Villegas, PlayStation is looking for the right scope for its games, and many studios are already scaling back their ambitions. He didn't name specific projects or say how that will change Sony's release slate.\n## AI as an amplifier\nVillegas also described AI as a way to increase creative output rather than cut staff, saying PlayStation doesn't use it to replace people. His example came from Bungie, where a machine learning model took over tedious evidence-gathering for Destiny's anti-cheat team.\nThe comments fit a pattern of Sony executives backing AI tools while stressing human creativity. SIE president Hideaki Nishino has previously pointed to AI speeding up QA, 3D modeling and animation work.\nThey also land at a sensitive time. Studios across the industry, including some of Sony's own, have gone through layoffs and closures this year, and developers at events like The Game Awards have been increasingly vocal about job security and generative AI.",
+   "sources": [
+    {
+     "name": "This Week in Videogames",
+     "url": "https://thisweekinvideogames.com/news/ballooning-game-development-budgets-mean-youre-too-big-to-fail-says-playstation-cto/"
+    }
+   ]
+  },
+  {
+   "slug": "casey-hudson-save-mass-effect-campaign-game-awards-bioware-closure",
+   "section": "industry",
+   "date": "2026-12-12",
+   "title": "Casey Hudson backs the Save Mass Effect campaign on The Game Awards stage",
+   "dek": "The longtime BioWare leader used his Best RPG presenting slot to mourn the studio's closure and praise fans fighting to keep Mass Effect alive.",
+   "facts": [
+    [
+     "Who",
+     "Casey Hudson, former BioWare studio head"
+    ],
+    [
+     "Moment",
+     "Presenting Best RPG"
+    ],
+    [
+     "BioWare",
+     "Closed by EA in October 2026"
+    ],
+    [
+     "Cancelled",
+     "Next Mass Effect, before reveal"
+    ],
+    [
+     "Petition",
+     "More than 339,000 signatures"
+    ]
+   ],
+   "body": "Casey Hudson, who directed the original Mass Effect trilogy and later ran BioWare, used his time presenting the Best RPG award at The Game Awards to address the studio's closure head-on, VGC reports.\nHudson told the audience that this year brought the end of BioWare, a studio he said he was fortunate to work at for many years, and said it had been humbling to see fans unite to save Mass Effect. The crowd in Los Angeles cheered.\n## What fans are asking for\nEA announced in October that it was closing BioWare, and the next Mass Effect game was cancelled before it was ever shown. VGC says the closure was reportedly tied to EA shifting focus to a new Star Wars Battlefront.\nFans responded with the Save Mass Effect campaign, led by the group We Are Mass Effect. Its petition asking EA to preserve the series had passed 339,000 signatures at the time of VGC's report. The group has paid for billboards, including in Times Square, and ran a mobile billboard near the Game Awards venue that also showed support for the United Videogame Workers union.\n## Who owns it now\nThe campaign now has a new target to think about. EA has been owned since this year by a consortium led by Saudi Arabia's Public Investment Fund, and the Financial Times reported this week that the fund is close to merging EA with its Savvy Games Group. EA hasn't said anything publicly about the future of the Mass Effect license.\nHudson's remarks were among several pointed moments on a night when developers used the stage to speak about layoffs, unions and politics.",
+   "sources": [
+    {
+     "name": "VGC",
+     "url": "https://www.videogameschronicle.com/news/casey-hudson-calls-out-the-save-mass-effect-campaign-on-the-game-awards-stage/"
+    }
+   ]
+  },
+  {
+   "slug": "clair-obscur-expedition-33-concert-stade-de-france-july-2028-largest-game-concert",
+   "section": "news",
+   "date": "2026-12-12",
+   "title": "Clair Obscur: Expedition 33's concert tour will end at the Stade de France in 2028",
+   "dek": "A Painted Symphony aims to fill 80,000 seats on July 29, 2028, which would make it the biggest video game concert ever staged. Tickets go on sale December 14.",
+   "facts": [
+    [
+     "Venue",
+     "Stade de France, near Paris"
+    ],
+    [
+     "Date",
+     "July 29, 2028"
+    ],
+    [
+     "Target audience",
+     "80,000"
+    ],
+    [
+     "Tickets",
+     "On sale December 14"
+    ],
+    [
+     "Performers",
+     "Lorien Testard, Alice Duport-Percier, Curieux"
+    ]
+   ],
+   "body": "Clair Obscur: Expedition 33's music is going stadium-sized. The final show of A Painted Symphony, the concert tour built around Sandfall Interactive's 2025 RPG, will take place at the Stade de France on July 29, 2028, VGC reports. The date was announced at The Game Awards.\nOrganisers want to sell around 80,000 seats, close to the stadium's full capacity, and are billing it as the largest concert dedicated to a single video game. They promise staging designed specifically for the venue, plus new arrangements of the soundtrack. Tickets go on sale on December 14.\n## Who's playing\nThe show is orchestrated by Curieux and led by the game's composer, Lorien Testard, with vocalist Alice Duport-Percier, whose voice features throughout the score. The tour began in 2025 and has already played venues including the Greek Theatre in Los Angeles and London's O2 Arena.\n## Why it matters\nGame music concerts have grown fast, but they mostly fill theaters and arenas. Filling France's national stadium would be a statement about how far Expedition 33 has travelled since its launch. The French-made RPG won Game of the Year at The Game Awards 2025.\nThe 2028 date gives organisers more than eighteen months to sell the show, which will be the tour's grand finale.",
+   "sources": [
+    {
+     "name": "VGC",
+     "url": "https://www.videogameschronicle.com/news/clair-obscur-expedition-33-tour-finale-will-be-the-largest-ever-video-game-concert/"
+    }
+   ]
+  },
+  {
+   "slug": "marathon-steam-peak-50000-symbiosis-update-free-week-pve-expedition",
+   "section": "news",
+   "date": "2026-12-12",
+   "title": "Marathon's Symbiosis update and free week push it past 50,000 players on Steam",
+   "dek": "Bungie's extraction shooter had often fallen below 3,000 concurrent Steam players. A new PvE mode and a free trial have brought it back to its best level since launch month.",
+   "facts": [
+    [
+     "Steam peak",
+     "50,538 concurrent players (SteamDB)"
+    ],
+    [
+     "Launch peak",
+     "About 88,000"
+    ],
+    [
+     "Update",
+     "1.3.0 Symbiosis, December 8"
+    ],
+    [
+     "Free week",
+     "Until December 15"
+    ],
+    [
+     "New modes",
+     "Expedition (PvE), Team Deathmatch"
+    ]
+   ],
+   "body": "Bungie's Marathon has had its best week on Steam since it launched. Following the Symbiosis update and a free trial, the extraction shooter peaked at 50,538 concurrent players on Steam, according to SteamDB figures reported by MP1st and This Week in Videogames.\nThat is a sharp turnaround. MP1st says Marathon often dipped below 3,000 concurrent Steam players before the update, and This Week in Videogames puts the new peak at more than ten times its typical daily high in recent weeks. The all-time record remains the roughly 88,000 players it reached in its launch month earlier this year.\n## What changed\nUpdate 1.3.0, released on December 8, adds:\n- Expedition, a permanent player-versus-environment mode for people who don't want to fight other players.\n- A Team Deathmatch mode.\n- A new social hub.\n- Changes to how movement and combat feel.\nThe full game is also free to play until December 15. Progress and items earned during the trial carry over if players buy the game afterward.\n## Can it last?\nMarathon has had a rough year. Bungie went through large layoffs in the summer, game director Joe Ziegler left in July, and the studio dropped its seasonal update model in September. Free weeks often bring a spike that fades, so the real test will be how many players stay once the trial ends. Steam is reportedly Marathon's biggest platform by far, with analysts at Alinea estimating about 70% of early sales came from Valve's store.",
+   "sources": [
+    {
+     "name": "MP1st",
+     "url": "https://mp1st.com/news/marathon-reaches-highest-player-count-since-launch"
+    },
+    {
+     "name": "This Week in Videogames",
+     "url": "https://thisweekinvideogames.com/news/marathon-achieves-highest-steam-peak-since-launch-month-following-symbiosis-update/"
+    }
+   ]
   }
  ],
  "releases": [
-  {
-   "date": "2026-12-11",
-   "title": "Hollow Knight: Silksong – Sea of Sorrow",
-   "platforms": "All Silksong platforms",
-   "note": "Free expansion",
-   "link": "silksong-sea-of-sorrow-free-december-11-team-cherry-presents"
-  },
-  {
-   "date": "2026-12-11",
-   "title": "Halo Fest",
-   "platforms": "Event",
-   "note": "Runs December 11–13",
-   "link": "activision-acquires-methodical-games-next-halo-halo-studios-stays"
-  },
-  {
-   "date": "2026-12-11",
-   "title": "Path of Exile 2 1.0",
-   "platforms": "PS5, Xbox Series X|S, PC",
-   "note": "Leaves early access, goes free-to-play",
-   "link": "path-of-exile-2-1-0-free-to-play-december-11-duelist-shadow-acts-5-6"
-  },
   {
    "date": "2026-12-16",
    "title": "Fire Emblem: Fortune's Weave – Expansion Pass Wave 2",
@@ -6130,6 +6426,18 @@
    "link": "fatal-fury-city-of-the-wolves-reina-december-17-season-4-rise-of-the-eclipse"
   },
   {
+   "date": "2026-12-17",
+   "title": "Steam Winter Sale",
+   "platforms": "PC (Steam)",
+   "note": "Runs to January 4, 10am Pacific"
+  },
+  {
+   "date": "2027-01-14",
+   "title": "Danganronpa 2x2",
+   "platforms": "PS5, Xbox Series X|S, Switch 2, Switch, PC",
+   "note": "Expanded take on Danganronpa 2"
+  },
+  {
    "date": "2027-01-15",
    "title": "Stranger Than Heaven",
    "platforms": "PS5, Xbox Series X|S, PC",
@@ -6141,6 +6449,12 @@
    "platforms": "PS5, PC",
    "note": "Dated at The Game Awards",
    "link": "game-awards-2026-reveals-roundup-armored-core-back-4-blood-2-exodus-witcher-4"
+  },
+  {
+   "date": "2027-01-19",
+   "title": "Titan Quest II",
+   "platforms": "PS5, Xbox Series X|S, PC",
+   "note": "Leaves early access"
   },
   {
    "date": "2027-01-21",
@@ -6159,21 +6473,15 @@
    "title": "Until Dawn 2",
    "platforms": "PS5",
    "note": "Supermassive horror sequel"
+  },
+  {
+   "date": "2027-01-28",
+   "title": "Metroid Ravenous",
+   "platforms": "Switch 2",
+   "note": "New 2D Metroid"
   }
  ],
  "releaseSources": [
-  {
-   "name": "Windows Central (Halo Fest)",
-   "url": "https://www.windowscentral.com/gaming/halo/halo-studios-will-continue-supporting-under-activision"
-  },
-  {
-   "name": "GGRecon (Sea of Sorrow)",
-   "url": "https://www.ggrecon.com/articles/silksong-sea-of-sorrow-december-11/"
-  },
-  {
-   "name": "RPG Site (Path of Exile 2)",
-   "url": "https://www.rpgsite.net/news/21188-path-of-exile-2-reaches-its-10-full-release-on-december-11"
-  },
   {
    "name": "Nintendo Life (Fire Emblem: Fortune's Weave)",
    "url": "https://www.nintendolife.com/news/2026/12/fire-emblem-fortunes-weave-free-update-version-1-2-0-and-expansion-pass-wave-2-dlc-out-next-week"
@@ -6201,6 +6509,22 @@
   {
    "name": "PlayStation Blog (Until Dawn 2)",
    "url": "https://blog.playstation.com/2026/09/03/until-dawn-2-launches-january-28/"
+  },
+  {
+   "name": "Outsider Gaming (Steam Winter Sale)",
+   "url": "https://outsidergaming.com/steam-winter-sale/"
+  },
+  {
+   "name": "Gematsu (Danganronpa 2x2)",
+   "url": "https://www.gematsu.com/2026/09/danganronpa-2x2-launches-january-14-2027"
+  },
+  {
+   "name": "Gematsu (Titan Quest II)",
+   "url": "https://www.gematsu.com/2026/09/titan-quest-ii-launches-january-19-2027"
+  },
+  {
+   "name": "Engadget (Metroid Ravenous)",
+   "url": "https://engadget.com/2253801/metroid-ravenous-the-latest-2d-adventure-for-samus-aran-arrives-on-january-28-2027/"
   }
  ]
 }
