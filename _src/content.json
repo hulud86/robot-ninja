@@ -1,7 +1,10 @@
 {
- "edition": "2026-12-12",
- "lead": "house-house-big-walk-game-awards-boycott-xbox-untitled-goose-game-delisted",
- "leadCallout": null,
+ "edition": "2026-12-13",
+ "lead": "007-first-light-five-million-sales-yolo-free-dlc-crown-of-the-aleph-doja-cat",
+ "leadCallout": {
+  "big": "5M+",
+  "small": "copies of 007 First Light sold, according to IO Interactive"
+ },
  "articles": [
   {
    "slug": "gta-vi-first-day-sales-24-million-2-36-billion-sensor-tower",
@@ -6071,7 +6074,7 @@
      "2028"
     ]
    ],
-   "body": "Beyond the headline reveals, The Game Awards 2026 crammed in dozens of trailers and dates. Here is what else was shown, based on the live coverage from PC Gamer and KeenGamer's full list.\n## New announcements\n- Armored Core: Prisoner's Vigil, a new mech action game from FromSoftware and Bandai Namco, is listed for 2027 on PS5, Xbox Series X|S and PC.\n- The Lord of the Rings: Legolas from Crystal Dynamics got its first trailer.\n- Sabotage Studio, maker of Sea of Stars, revealed Ovates of the Wheel.\n- Tales of the Abyss: Reprise is coming in 2027, and a remastered The Simpsons: Hit & Run is due in summer 2027.\n- Atlus said Persona 6 is still in development, without showing it.\n## New and confirmed dates\n- TankRat: January 15, 2027.\n- Witchfire leaves early access on February 16, 2027.\n- Clutch, an open-world driving game from former Forza developers at Maverick Games: March 8, 2027.\n- Exodus from Archetype Entertainment: April 7, 2027, with a demo out now on Steam.\n- Back 4 Blood 2 from Turtle Rock: May 27, 2027, confirming the game that surfaced on SteamDB last month.\n- Resident Evil Requiem's Echoes of Spencer DLC, starring Chris Redfield: March 19, 2027.\n## Familiar faces\nCD Projekt Red showed a new cinematic trailer for The Witcher 4, which remains targeted for 2028 and won Most Anticipated Game on the night. Square Enix showed Kingdom Hearts IV, still due in late 2027, and Saber Interactive's Star Wars: Knights of the Old Republic remake reappeared after years out of sight, without a release date. Ken Levine's Judas is now listed for 2027.",
+   "body": "Beyond the headline reveals, The Game Awards 2026 crammed in dozens of trailers and dates. Here is what else was shown, based on the live coverage from PC Gamer and KeenGamer's full list.\n## New announcements\n- Armored Core: Prisoner's Vigil, a new mech action game from FromSoftware and Bandai Namco, is listed for 2027 on PS5, Xbox Series X|S and PC.\n- The Lord of the Rings: Legolas from Crystal Dynamics got its first trailer.\n- Sabotage Studio, maker of Sea of Stars, revealed Ovates of the Wheel.\n- Tales of the Abyss: Reprise is coming in 2027, and a remastered The Simpsons: Hit & Run is due in summer 2027.\n- Atlus closed a 30th-anniversary Persona performance with a brief Persona 6 teaser, the first look at its protagonist. There is still no release window.\n## New and confirmed dates\n- TankRat: January 15, 2027.\n- Witchfire leaves early access on February 16, 2027.\n- Clutch, an open-world driving game from former Forza developers at Maverick Games: March 8, 2027.\n- Exodus from Archetype Entertainment: April 7, 2027, with a demo out now on Steam.\n- Back 4 Blood 2 from Turtle Rock: May 27, 2027, confirming the game that surfaced on SteamDB last month.\n- Resident Evil Requiem's Echoes of Spencer DLC, starring Chris Redfield: March 19, 2027.\n## Familiar faces\nCD Projekt Red showed a new cinematic trailer for The Witcher 4, which remains targeted for 2028 and won Most Anticipated Game on the night. Square Enix showed Kingdom Hearts IV, still due in late 2027, and Saber Interactive's Star Wars: Knights of the Old Republic remake reappeared after years out of sight, without a release date. Ken Levine's Judas is now listed for 2027.",
    "sources": [
     {
      "name": "PC Gamer",
@@ -6080,8 +6083,13 @@
     {
      "name": "KeenGamer",
      "url": "https://www.keengamer.com/articles/news/the-game-awards-2026-all-announcements-trailers-and-world-premieres/"
+    },
+    {
+     "name": "Automaton",
+     "url": "https://automaton-media.com/en/news/atlus-teases-persona-6-with-first-look-at-protagonist/"
     }
-   ]
+   ],
+   "updated": "2026-12-13"
   },
   {
    "slug": "house-house-big-walk-game-awards-boycott-xbox-untitled-goose-game-delisted",
@@ -6402,6 +6410,258 @@
      "url": "https://thisweekinvideogames.com/news/marathon-achieves-highest-steam-peak-since-launch-month-following-symbiosis-update/"
     }
    ]
+  },
+  {
+   "slug": "007-first-light-five-million-sales-yolo-free-dlc-crown-of-the-aleph-doja-cat",
+   "section": "news",
+   "date": "2026-12-13",
+   "title": "007 First Light passes five million sales as IO Interactive adds free modes and dates its first 00 Mission",
+   "dek": "IO Interactive's James Bond game has sold more than five million copies. A free update adds a one-life mode and a roguelite arena, and a story mission featuring Doja Cat follows in February.",
+   "facts": [
+    [
+     "Sales",
+     "More than 5 million copies"
+    ],
+    [
+     "Launched",
+     "May 27, 2026 (PS5, Xbox Series X|S, PC)"
+    ],
+    [
+     "Free update",
+     "You Only Live Once, out now"
+    ],
+    [
+     "Next DLC",
+     "Crown of the Aleph 00 Mission, February 2027"
+    ],
+    [
+     "Switch 2",
+     "March 18, 2027"
+    ]
+   ],
+   "body": "IO Interactive says 007 First Light has now sold more than five million copies worldwide. The studio shared the milestone the day after The Game Awards, alongside a free update and the first details of its next story content.\nThe origin story for a young James Bond launched on May 27, 2026 on PS5, Xbox Series X|S and PC. It has been the fastest-selling game in IO Interactive's history, passing four million copies in August before this latest jump over the holiday period.\n## You Only Live Once\nThe free You Only Live Once update, released on December 10, adds two modes:\n- You Only Live Once, which asks players to finish the campaign without dying. It can be stacked on top of any difficulty, including the toughest 00 setting.\n- TacSim Double or Die, a roguelite run of simulated arenas with randomized challenges. Between fights, players upgrade gear and pick modifiers that change the rules.\nThe update also adds the G2 Glasses, a gadget that shows enemies through walls and smoke, previews their patrol routes and highlights weak spots, along with new weapon skins.\n## The first 00 Mission\nIO Interactive also unveiled Crown of the Aleph, the first of its planned 00 Missions. It arrives in February 2027 and features musician Doja Cat. According to GamesBeat, her character is tasked with protecting Bawma, the character played by Lenny Kravitz in the main game. The studio has not yet said how the mission will be priced.\n## Switch 2 version\nThe Nintendo Switch 2 version is still set for March 18, 2027. Nintendo Life lists it at $69.99 in North America and £59.99 in the UK.",
+   "sources": [
+    {
+     "name": "Nintendo Life",
+     "url": "https://www.nintendolife.com/news/2026/12/007-first-light-unveils-free-dlc-first-00-mission-and-surpasses-five-million-sales"
+    },
+    {
+     "name": "Game Informer",
+     "url": "https://gameinformer.com/2026/12/10/free-007-first-light-yolo-dlc-adds-new-gadget-roguelike-and-permadeath-modes-and-more"
+    },
+    {
+     "name": "GamesBeat",
+     "url": "https://gamesbeat.com/007-first-light-crosses-5m-copies-sold/"
+    }
+   ]
+  },
+  {
+   "slug": "forza-horizon-6-racers-paradise-expansion-okinawa-january-21-2027",
+   "section": "news",
+   "date": "2026-12-13",
+   "title": "Forza Horizon 6's first expansion, Racers Paradise, takes players to Okinawa on January 21",
+   "dek": "Playground Games' Racers Paradise is the largest map yet for a Forza Horizon expansion. It adds ten cars, a new knockout race type and Sung Kang as the island's final boss.",
+   "facts": [
+    [
+     "Release",
+     "January 21, 2027"
+    ],
+    [
+     "Setting",
+     "Okinawa, Japan"
+    ],
+    [
+     "Platforms",
+     "Xbox Series X|S, PC, PS5"
+    ],
+    [
+     "New cars",
+     "10"
+    ],
+    [
+     "Included with",
+     "Premium Edition, Premium Upgrade, Expansions Bundle"
+    ]
+   ],
+   "body": "Forza Horizon 6 is getting its first paid expansion next month. Racers Paradise, announced at The Game Awards, launches on January 21, 2027 and moves the action to the Japanese island of Okinawa.\nAccording to the official Forza site, it is the biggest map Playground Games has built for a Forza Horizon expansion. Areas include a reef coastline, tropical forest, farmland and the neon-lit city of Naha.\n## What's in it\nThe campaign is framed around a fictional car magazine and four racing scenes, each with a scout to beat before you can take on its captain. Other additions include:\n- Knockout Races, a new event type where the last three drivers are eliminated at set intervals.\n- A story thread in which you turn a 2002 Chevrolet Corvette Z06 into a widebody show car, which unlocks the island's final boss, played by Fast and Furious actor Sung Kang.\n- Ten new cars, among them the Ferrari SF90 XX Stradale, Bentley Bacalar, Yangwang U9 and a 1988 Nissan 200SX Safari Rally car.\n- New time attack and drift circuits, a drag meet, 18 landmarks and a beach house to unlock.\n## Who gets it\nRacers Paradise is included for owners of the Premium Edition, Premium Upgrade or Expansions Bundle, and will also be sold on its own. It comes to Xbox Series X|S, PC and PS5. The expansion lands just ahead of the PS5 version of the base game, which launches on January 26. PS5 players who buy the Premium Edition get up to five days of early access.\n## A free update for everyone\nAll players will get a free update alongside the expansion. It adds customizable underglow lighting, a long-requested feature, plus 14 new paint finishes, new music on the in-game Anjuna radio station, new character options, HDR improvements and better ultrawide support on PC.",
+   "sources": [
+    {
+     "name": "Forza.net",
+     "url": "https://forza.net/news/forza-horizon-6-racers-paradise"
+    },
+    {
+     "name": "Gematsu",
+     "url": "https://www.gematsu.com/2026/12/forza-horizon-6-expansion-racers-paradise-announced"
+    }
+   ]
+  },
+  {
+   "slug": "monster-hunter-wilds-ascendance-expansion-open-beta-teostra-2027",
+   "section": "news",
+   "date": "2026-12-13",
+   "title": "Monster Hunter Wilds expansion Ascendance is coming in 2027, and its open beta is live until Monday",
+   "dek": "Capcom's Master Rank expansion adds a floating sky region and a new Boost mechanic for every weapon. The cross-play open beta on PS5, Xbox and PC runs until December 14.",
+   "facts": [
+    [
+     "Expansion",
+     "Ascendance (Master Rank)"
+    ],
+    [
+     "Release",
+     "2027"
+    ],
+    [
+     "Platforms",
+     "PS5, Xbox Series X|S, Switch 2, PC"
+    ],
+    [
+     "Open beta",
+     "Until 9pm PT, December 14"
+    ],
+    [
+     "Beta monsters",
+     "Araketa, Teostra"
+    ]
+   ],
+   "body": "Capcom used The Game Awards to put its first big Monster Hunter Wilds expansion in players' hands. Ascendance is due in 2027, and an open beta went live straight after the show.\n## The expansion\nAscendance continues the story of Wilds and brings back Master Rank, the harder tier of hunts that traditionally arrives in Monster Hunter expansions. It adds a new locale, the Skybound Eyrie, a set of floating ruins in the sky, and brings back elder dragons. It is coming to PS5, Xbox Series X|S, Nintendo Switch 2 and PC via Steam. No exact date or price has been announced.\nThe main new mechanic is Boosted Actions, which applies to all 14 weapon types. According to GosuGamers, players build up energy by attacking aggressively and then trigger a boosted state that opens up new combos and stronger attacks.\n## The open beta\nThe beta is online-only and supports cross-play. It runs on PS5, Xbox Series X|S and Steam from now until 9pm Pacific on Monday, December 14 (midnight Eastern, December 15). It includes:\n- Hunts in the Skybound Eyrie.\n- The returning elder dragon Teostra.\n- Araketa, a new flying wyvern that attacks in packs.\n- The Training Area, where every weapon's boosted moves can be tried.\nCapcom says feedback will be used to tune the final release. A separate beta for Switch 2 will follow at a later date. The Switch 2 version of the base game launched on December 4.",
+   "sources": [
+    {
+     "name": "Gematsu",
+     "url": "https://gematsu.com/2026/12/monster-hunter-wilds-expansion-ascendance-open-beta-test-now-available-for-ps5-xbox-series-and-pc"
+    },
+    {
+     "name": "GosuGamers",
+     "url": "https://www.gosugamers.net/entertainment/news/79591-monster-hunter-wilds-ascendance-to-host-surprise-open-beta-test-until-14-december"
+    }
+   ]
+  },
+  {
+   "slug": "spyro-a-realm-beyond-april-2-2027-switch-2-game-key-card",
+   "section": "news",
+   "date": "2026-12-13",
+   "title": "Spyro: A Realm Beyond launches April 2, but its Switch 2 cartridge may only be a game-key card",
+   "dek": "The first all-new Spyro game in 18 years showed gameplay and got a date at The Game Awards. Activision's own support page now lists the Switch 2 physical edition as a game-key card.",
+   "facts": [
+    [
+     "Release",
+     "April 2, 2027"
+    ],
+    [
+     "Platforms",
+     "PS5, Xbox Series X|S, Switch 2, PC"
+    ],
+    [
+     "Developer",
+     "Toys for Bob"
+    ],
+    [
+     "Price",
+     "$60 standard, $70 Digital Deluxe"
+    ],
+    [
+     "Game Pass",
+     "Day one"
+    ]
+   ],
+   "body": "Spyro is back. Toys for Bob's Spyro: A Realm Beyond showed gameplay for the first time at The Game Awards and will launch on April 2, 2027 on PS5, Xbox Series X|S, Nintendo Switch 2 and PC. It will also be on Xbox Game Pass from day one.\n## The game\nVGC describes it as the first entirely new Spyro game in 18 years. Toys for Bob previously made the 2018 Spyro Reignited Trilogy remakes. This time Spyro is stranded in a new realm called Emestria, where an old enemy, the Scavs, is draining its magic. Flight is the centerpiece: Spyro can fly freely in any direction over open landscapes, as well as charge, glide and climb.\nAccording to Nintendo Everything, the standard edition costs $60. A $70 Digital Deluxe Edition adds three days of early access and ten extra looks for Spyro, and pre-orders include a round \"Chonky Spyro\" skin.\n## The Switch 2 question\nSwitch 2 owners hoping for the whole game on a cartridge got mixed messages. Nintendo Everything first reported that the physical Switch 2 version would contain the full game, then updated its story to say Activision may have misinformed it. When asked, Activision would only say it had confirmed a physical release, with more details to come.\nNintendo Life now reports that an Activision support page lists the Switch 2 physical standard edition as a game-key card, which holds a license rather than the game data and requires a download. European retailer listings reportedly say the same. The PS5 and Xbox physical editions are standard discs.",
+   "sources": [
+    {
+     "name": "VGC",
+     "url": "https://videogameschronicle.com/news/spyro-a-realm-beyond-gameplay-shown-for-the-first-time-as-release-date-also-confirmed"
+    },
+    {
+     "name": "Nintendo Life",
+     "url": "https://www.nintendolife.com/news/2026/12/spyro-a-realm-beyond-is-a-game-key-card-release-for-switch-2-according-to-activision"
+    },
+    {
+     "name": "Nintendo Everything",
+     "url": "https://nintendoeverything.com/spyro-a-realm-beyond-reveals-release-date-nintendo-switch-2-physical-release-new-trailer-more/"
+    }
+   ]
+  },
+  {
+   "slug": "bioshock-legacy-collection-free-upgrade-4k-60fps-new-collectibles",
+   "section": "news",
+   "date": "2026-12-13",
+   "title": "BioShock: The Collection becomes the Legacy Collection in a free update with 4K 60fps and new lore",
+   "dek": "2K quietly upgraded all three BioShock remasters on the night of The Game Awards. Existing owners get new collectibles, achievements and performance improvements at no cost.",
+   "facts": [
+    [
+     "Released",
+     "December 10, 2026"
+    ],
+    [
+     "Price",
+     "Free for existing owners"
+    ],
+    [
+     "Performance",
+     "60fps at up to 4K"
+    ],
+    [
+     "New content",
+     "Newspaper and journal collectibles"
+    ],
+    [
+     "Also coming",
+     "BioShock remake, 2028"
+    ]
+   ],
+   "body": "On the same night it revealed BioShock: Memento Mori and a remake of the original game, 2K also gave its existing BioShock games a free refresh. BioShock: The Collection is now BioShock: Legacy Collection, and each of its three games has been renamed a Legacy Edition.\n## What changes\nAccording to Gematsu, the update applies to BioShock, BioShock 2 and BioShock Infinite and brings:\n- New newspaper and journal collectibles, which 2K says add new or deeper backstory.\n- Three new trophies or achievements per game.\n- Support for 60 frames per second at up to 4K.\n- Korean and Traditional Chinese text.\n- A batch of crash fixes and quality-of-life changes, such as a mouse sensitivity slider and skippable logos in Infinite. Game Informer adds that Steam Deck support has improved.\nEach game also includes all of its post-launch DLC. Infinite's online leaderboards have been retired.\n## Who gets it\nOwners of BioShock: The Collection, or of the individual remastered games, get the Legacy Editions for free. Gematsu lists the update on PS4, Xbox One, Switch and PC via Steam and the Epic Games Store, and Game Informer reports that the Switch version runs at 60fps and a higher resolution on Switch 2.\nThere are also optional cosmetic extras: linking a 2K Account unlocks a gold weapon skin, and signing up for 2K's newsletters unlocks another set of skins. The newsletter skins aren't available to some child and teen accounts or in some regions.\nThe update gives players a way back into Rapture and Columbia ahead of the new BioShock projects, with the remake due in 2028.",
+   "sources": [
+    {
+     "name": "Gematsu",
+     "url": "https://gematsu.com/2026/12/bioshock-the-collection-legacy-edition-updates-now-available"
+    },
+    {
+     "name": "Game Informer",
+     "url": "https://gameinformer.com/2026/12/10/bioshock-legacy-collection-shadowdrops-for-free-for-existing-owners-features-new"
+    }
+   ]
+  },
+  {
+   "slug": "esa-asks-congress-federal-video-game-tax-credit-entertainment-revitalization-act",
+   "section": "industry",
+   "date": "2026-12-13",
+   "title": "The ESA asks Congress to give US game developers the same tax credit proposed for Hollywood",
+   "dek": "As lawmakers weigh a federal tax credit for film and TV production, the US games industry's trade body wants video games written into the bill.",
+   "facts": [
+    [
+     "Who",
+     "Entertainment Software Association (ESA)"
+    ],
+    [
+     "Bill",
+     "Motion Picture, Television, and Entertainment Revitalization Act"
+    ],
+    [
+     "Proposed film/TV credit",
+     "20%, per GamesIndustry.biz"
+    ],
+    [
+     "Committee",
+     "House Ways and Means"
+    ],
+    [
+     "Hearing",
+     "December 10, 2026"
+    ]
+   ],
+   "body": "The Entertainment Software Association, the trade group for US game publishers, is lobbying Congress to include video games in a proposed federal tax credit for the entertainment business.\nThe Motion Picture, Television, and Entertainment Revitalization Act is a bipartisan bill aimed at keeping film and TV shoots in the United States. According to GamesIndustry.biz, it would create a 20% federal business tax credit for eligible domestic film and TV production. The House Ways and Means Committee held a hearing on it on December 10, and the ESA used the occasion to send the committee a letter.\n## The ESA's argument\nIn the letter, ESA president Stanley Pierre-Louis argues that game development is a global business and that the US is at a disadvantage. Several US states offer their own incentives for game studios, but there is no nationwide one. Meanwhile Canada, the UK, France, Ireland and Australia all offer tax relief for game production. Game World Observer notes that some foreign programs cover 30% to 40% of production costs.\nThe ESA also points to the growing overlap between games and Hollywood, citing TV adaptations such as Fallout and The Last of Us and films based on Sonic the Hedgehog and Super Mario, according to Game Developer. It cites its own 2026 figures putting the industry's annual US economic impact at $95.8 billion and supporting more than 250,000 jobs. The group says it is ready to help draft legislation.\n## Why it matters now\nThe request comes during a brutal stretch for US game workers, with large layoffs at Xbox, Sony and many smaller studios this year. Studios in places such as Montreal and the UK have long used generous local tax breaks to attract work, and the ESA argues a federal credit would help keep development jobs in the US. There is no sign yet that the bill's sponsors will add games.",
+   "sources": [
+    {
+     "name": "Game Developer",
+     "url": "https://www.gamedeveloper.com/business/the-esa-seeks-a-u-s-video-game-tax-credit"
+    },
+    {
+     "name": "GamesIndustry.biz via GameDev.net",
+     "url": "https://gamedev.net/news/7713-esa-calls-on-us-government-to-extend-proposed-tax-incentive-bill-for-film-and/"
+    },
+    {
+     "name": "Game World Observer",
+     "url": "https://gameworldobserver.com/2026/12/11/the-esa-has-urged-the-u-s-authorities-to-introduce-tax-incentives-for-game-developers"
+    }
+   ]
   }
  ],
  "releases": [
@@ -6458,9 +6718,10 @@
   },
   {
    "date": "2027-01-21",
-   "title": "Forza Horizon 6 – first Premium Expansion",
+   "title": "Forza Horizon 6: Racers Paradise",
    "platforms": "Xbox Series X|S, PC, PS5",
-   "note": "Same day as PS5 Premium early access"
+   "note": "Okinawa expansion; PS5 Premium early access begins",
+   "link": "forza-horizon-6-racers-paradise-expansion-okinawa-january-21-2027"
   },
   {
    "date": "2027-01-26",
@@ -6503,10 +6764,6 @@
    "url": "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
   },
   {
-   "name": "God is a Geek (Forza Horizon 6)",
-   "url": "https://godisageek.com/2026/10/forza-horizon-6-ps5-release-date/"
-  },
-  {
    "name": "PlayStation Blog (Until Dawn 2)",
    "url": "https://blog.playstation.com/2026/09/03/until-dawn-2-launches-january-28/"
   },
@@ -6525,6 +6782,14 @@
   {
    "name": "Engadget (Metroid Ravenous)",
    "url": "https://engadget.com/2253801/metroid-ravenous-the-latest-2d-adventure-for-samus-aran-arrives-on-january-28-2027/"
+  },
+  {
+   "name": "Forza.net (Forza Horizon 6: Racers Paradise)",
+   "url": "https://forza.net/news/forza-horizon-6-racers-paradise"
+  },
+  {
+   "name": "God is a Geek (Forza Horizon 6 PS5)",
+   "url": "https://godisageek.com/2026/10/forza-horizon-6-ps5-release-date/"
   }
  ]
 }
