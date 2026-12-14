@@ -1,9 +1,9 @@
 {
- "edition": "2026-12-13",
- "lead": "007-first-light-five-million-sales-yolo-free-dlc-crown-of-the-aleph-doja-cat",
+ "edition": "2026-12-14",
+ "lead": "path-of-exile-2-958000-concurrent-players-steam-record-682000-1-0-launch",
  "leadCallout": {
-  "big": "5M+",
-  "small": "copies of 007 First Light sold, according to IO Interactive"
+  "big": "958K",
+  "small": "peak concurrent Path of Exile 2 players across all platforms, according to Kakao Games"
  },
  "articles": [
   {
@@ -6662,9 +6662,308 @@
      "url": "https://gameworldobserver.com/2026/12/11/the-esa-has-urged-the-u-s-authorities-to-introduce-tax-incentives-for-game-developers"
     }
    ]
+  },
+  {
+   "slug": "path-of-exile-2-958000-concurrent-players-steam-record-682000-1-0-launch",
+   "section": "news",
+   "date": "2026-12-14",
+   "title": "Path of Exile 2 hits about 958,000 concurrent players in its first weekend out of early access",
+   "dek": "Grinding Gear Games' action RPG set a new Steam record of more than 682,000 players after going free to play with version 1.0, according to publisher Kakao Games.",
+   "facts": [
+    [
+     "Global peak",
+     "About 958,000 concurrent players"
+    ],
+    [
+     "Steam peak",
+     "682,105 on December 13"
+    ],
+    [
+     "Reported by",
+     "Kakao Games (Korean publisher)"
+    ],
+    [
+     "Developer",
+     "Grinding Gear Games"
+    ],
+    [
+     "Price",
+     "Free to play since 1.0"
+    ]
+   ],
+   "body": "Path of Exile 2 has had an enormous first weekend as a finished game. Korean publisher Kakao Games says the action RPG peaked at roughly 958,000 simultaneous players across all platforms, and on Steam alone it reached 682,105 concurrent players on December 13, a new high for the game on Valve's store.\nThe numbers follow last week's version 1.0 launch, which ended about two years of paid early access and made the game free to play. Grinding Gear Games, the New Zealand studio behind the series, thanked players on its community channels.\n## Where the global figure comes from\nThe Steam number can be checked on public trackers. The 958,000 figure is the publisher's own count across every platform, recorded at 2am Korea time on December 14, according to Inven Global. Neither Kakao nor Grinding Gear has broken that total down by platform.\n## What players are getting\nAccording to Inven Global, the 1.0 release includes:\n- A six-act campaign.\n- 10 character classes and 26 Ascendancy classes.\n- More than 800 monster types and over 100 bosses.\n- 320 skill gems and 535 support gems.\n- Endgame mapping and boss fights, plus faction warfare and siege battles.\n## Why it matters\nFree-to-play launches usually bring a big opening spike, and the real test is how many people are still playing in a month. Even so, a near-million peak puts Path of Exile 2 among the biggest PC launches of the year, landing in the same busy stretch as the Steam Winter Sale, which starts on December 17.",
+   "sources": [
+    {
+     "name": "Inven Global",
+     "url": "https://www.invenglobal.com/articles/29952/path-of-exile-2-hits-958000-global-concurrent-players-following-official-launch"
+    }
+   ]
+  },
+  {
+   "slug": "escape-from-tarkov-servers-offline-indefinitely-battlestate-compensation",
+   "section": "news",
+   "date": "2026-12-14",
+   "title": "Escape from Tarkov is offline indefinitely after Battlestate extends emergency maintenance",
+   "dek": "What was meant to be about six hours of downtime has stretched past a day. Battlestate promises compensation and says player profiles are safe, but has given no return date.",
+   "facts": [
+    [
+     "Game",
+     "Escape from Tarkov"
+    ],
+    [
+     "Developer",
+     "Battlestate Games"
+    ],
+    [
+     "Outage began",
+     "December 13, 2026"
+    ],
+    [
+     "First estimate",
+     "About six hours"
+    ],
+    [
+     "Status",
+     "Maintenance \"extended indefinitely\""
+    ],
+    [
+     "Compensation",
+     "Promised to all players, details not given"
+    ]
+   ],
+   "body": "Escape from Tarkov's servers have been down since December 13, and Battlestate Games can't yet say when they will be back.\nThe studio first announced on X that it was suspending the servers for roughly six hours of technical maintenance, adding that the window might be extended. A few hours later it said the maintenance had been extended indefinitely. By the time Kotaku and PC Gamer reported on it the next day, the extraction shooter had been offline for well over 12 hours.\n## What Battlestate has said\nBattlestate has not explained exactly what went wrong. Its posts say extra measures were needed so the game runs properly after it comes back, and earlier wording referred to unexpected technical issues on the backend.\nStudio head Nikita Buyanov tried to calm players who feared a hack or data breach, saying profiles are secure and progress will not be affected. Kotaku notes there is no evidence of a cyberattack.\n## Compensation\nThe studio says all players will be compensated for the time the servers were unavailable, but has not said what that will be. PC Gamer points out that an in-game event, Hold the Point, with Twitch Drops, began on December 11 and is due to end on December 18. It is not yet known whether it will be extended.\nBattlestate says it will restore access once it has confirmed every system is working and will post when maintenance ends.",
+   "sources": [
+    {
+     "name": "Kotaku",
+     "url": "https://kotaku.com/escape-from-tarkov-offline-servers-down-indefinite-battlestate-extraction-shooter-2001008487"
+    },
+    {
+     "name": "PC Gamer",
+     "url": "https://www.pcgamer.com/games/fps/escape-from-tarkov-servers-down-indefinitely-as-unscheduled-maintenance-lasts-over-12-hours/"
+    },
+    {
+     "name": "Dexerto",
+     "url": "https://www.dexerto.com/escape-from-tarkov/escape-from-tarkov-dev-responds-as-game-taken-offline-indefinitely-3436419/"
+    }
+   ]
+  },
+  {
+   "slug": "eve-online-data-breach-fenris-creations-player-names-emails-exposed",
+   "section": "industry",
+   "date": "2026-12-14",
+   "title": "EVE Online data breach exposes player emails, character names and some real identities",
+   "dek": "Fenris Creations says an attacker used a leaked internal login credential to scrape account data. Passwords and payment details were not taken, the studio says.",
+   "facts": [
+    [
+     "Developer",
+     "Fenris Creations (formerly CCP Games)"
+    ],
+    [
+     "Breach",
+     "December 5, 2026"
+    ],
+    [
+     "Discovered",
+     "December 9, 2026"
+    ],
+    [
+     "Exposed",
+     "Emails, usernames, character names; some real names and birth dates"
+    ],
+    [
+     "Not exposed",
+     "Passwords and payment details"
+    ],
+    [
+     "Also affected",
+     "EVE Vanguard"
+    ]
+   ],
+   "body": "Fenris Creations, the Icelandic studio behind EVE Online that was previously known as CCP Games, has disclosed a data breach that could link players' secret alternate characters to their real identities.\nAccording to the studio, someone obtained an internal credential for its login service on December 5 and used it to collect account information at scale. Fenris told BleepingComputer the credential had been accidentally exposed on one of its websites. The studio spotted the breach on December 9, closed the hole, revoked access and replaced the credential the same day. It has notified data protection regulators in Iceland and the UK.\n## What was taken\n- For most accounts: email addresses, usernames and character names.\n- For some, mainly older accounts: full names and dates of birth. Kotaku reports this mostly affects accounts created before 2019.\n- Passwords and payment information were not taken, Fenris says, and there is no sign anyone accessed characters, items or ISK.\nThe breach also covers EVE Vanguard, which uses the same account system. Fenris has not said how many players are affected.\n## Why EVE players are especially worried\nEVE is famous for spying and betrayal, and many players run secret alts in rival corporations. Because the stolen data ties characters on the same account together, players fear it could expose spy networks, PC Gamer reports. Others worry about harassment if their real names are linked to in-game feuds.\nFenris and security outlets advise players to turn on two-factor authentication, change any reused passwords, and watch for phishing emails that use their character names.",
+   "sources": [
+    {
+     "name": "BleepingComputer",
+     "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/"
+    },
+    {
+     "name": "Kotaku",
+     "url": "https://kotaku.com/eve-online-suffers-major-data-breach-potentially-exposing-real-world-identities-of-players-2001008326"
+    },
+    {
+     "name": "PC Gamer",
+     "url": "https://www.pcgamer.com/games/mmo/eve-online-suffers-data-breach-with-player-identities-compromised-and-the-community-worries-this-may-put-in-game-spy-networks-at-risk-someone-could-use-this-information-to-work-out-which-characters-are-yours/"
+    }
+   ]
+  },
+  {
+   "slug": "halo-campaign-evolved-firefight-update-december-15-nine-modes-theater",
+   "section": "news",
+   "date": "2026-12-14",
+   "title": "Halo: Campaign Evolved's free Firefight update arrives December 15 with nine co-op modes",
+   "dek": "The Halo remake adds four-player wave defense, 10 new arenas, Theater mode and campaign scoring on Xbox, PS5 and PC, with crossplay across all three.",
+   "facts": [
+    [
+     "Release",
+     "Tuesday, December 15, 2026"
+    ],
+    [
+     "Price",
+     "Free update"
+    ],
+    [
+     "Platforms",
+     "Xbox Series X|S, PS5, PC (crossplay)"
+    ],
+    [
+     "Players",
+     "Up to four; two-player local split-screen"
+    ],
+    [
+     "New arenas",
+     "10"
+    ],
+    [
+     "Also new",
+     "Theater mode, campaign scoring"
+    ]
+   ],
+   "body": "Halo: Campaign Evolved, the remake of the first Halo's campaign, gets its first big free update on Tuesday, December 15. The headline addition is Firefight, the co-op wave defense mode that debuted in Halo 3: ODST.\nThe update is coming to Xbox, PS5 and PC, with crossplay matchmaking across all three, according to VGC. Up to four players can team up, and two can play together on one screen.\n## Nine ways to play\n- Firefight Classic: three rounds of five waves.\n- Firefight Unlimited: waves that never stop.\n- Fiestafight: unlimited lives and a random loadout every time you respawn.\n- Rocketfight and Sniperfight: explosives only or long-range weapons only.\n- Gruntpocalypse: huge numbers of Grunts.\n- Floodfight, Covenantfight and Sacristanfight: waves made up of a single faction, including the new Sacristan enemies.\nThere are 10 new arena maps based on campaign locations, three new enemy variants, and 33 armor and weapon customization items unlocked through Firefight challenges.\n## More for campaign fans\nThe update also adds a Theater mode for replaying campaign and Firefight sessions with a free camera. Campaign scoring, along with par scores and par times, comes to all 10 main missions and the three-mission Operation: Meteorite.\nFirefight was first promised for this winter in November. The full patch notes are on Halo Waypoint.",
+   "sources": [
+    {
+     "name": "VGC",
+     "url": "https://www.videogameschronicle.com/news/halo-campaign-evolved-is-getting-a-free-co-op-pve-firefight-update-this-week/"
+    },
+    {
+     "name": "Game Informer",
+     "url": "https://gameinformer.com/2026/11/12/halo-campaign-evolved-gets-firefight-mode-in-free-update-this-winter"
+    }
+   ]
+  },
+  {
+   "slug": "xbox-incorrectly-suspended-players-gta-vi-chapter-2-achievement-profanity",
+   "section": "news",
+   "date": "2026-12-14",
+   "title": "Xbox lifts suspensions wrongly handed out over a profane GTA VI achievement",
+   "dek": "Players were hit with two-day communication bans after a Chapter 2 achievement with a swear in its name showed up on their profiles. Xbox says it has issued a fix.",
+   "facts": [
+    [
+     "Game",
+     "Grand Theft Auto VI"
+    ],
+    [
+     "Trigger",
+     "Profane achievement for finishing Chapter 2"
+    ],
+    [
+     "Penalty",
+     "Two-day communication suspension"
+    ],
+    [
+     "Xbox's word",
+     "Accounts \"incorrectly suspended\""
+    ],
+    [
+     "Status",
+     "Fix issued, suspensions being removed"
+    ]
+   ],
+   "body": "Microsoft has admitted that some Xbox players were wrongly suspended for something Rockstar wrote. The problem was a Grand Theft Auto VI achievement for completing Chapter 2, whose title contains crude language.\nAchievements post to a player's activity feed by default. According to VGC and Kotaku, other players reported those profiles, and Xbox's automated moderation, which Kotaku says uses AI, treated the achievement text as the player's own profanity. The result was a two-day suspension that blocked chatting, joining multiplayer games and uploading media.\n## What Xbox says\nIn a post from its Xbox Support account on X, Microsoft said some accounts had been incorrectly suspended, that it had issued a fix, and that it was removing suspensions given for this reason. Kotaku notes it is unclear whether the fix covers only this achievement or changes how such reports are handled more broadly. That matters because enforcement strikes can add up to a permanent ban.\n## How to avoid it\nIf you haven't finished Chapter 2 yet and want to be safe, you can stop achievements from appearing in your feed. VGC points to the setting under Profile & system, then Settings, Preferences and Activity feed.\nThis is not the first moderation headache for GTA VI on Xbox. Last month players reported penalties after the console automatically uploaded gameplay clips.",
+   "sources": [
+    {
+     "name": "VGC",
+     "url": "https://www.videogameschronicle.com/news/xbox-says-players-are-being-incorrectly-suspended-after-earning-gta-6-achievement-with-swearing-in-its-title/"
+    },
+    {
+     "name": "Kotaku",
+     "url": "https://kotaku.com/grand-theft-auto-vi-gta6-rockstar-achievement-ai-xbox-profile-ban-2001008472"
+    }
+   ]
+  },
+  {
+   "slug": "jun-maeda-dies-key-co-founder-clannad-kanon-air-heaven-burns-red",
+   "section": "industry",
+   "date": "2026-12-14",
+   "title": "Jun Maeda, co-founder of Key and creator of Clannad, has died",
+   "dek": "The writer and composer behind Kanon, Air and Clannad died on November 28 after a cancer diagnosis in October. He was still working on Heaven Burns Red.",
+   "facts": [
+    [
+     "Died",
+     "November 28, 2026"
+    ],
+    [
+     "Announced",
+     "December 8 by Visual Arts and Key"
+    ],
+    [
+     "Known for",
+     "Kanon, Air, Clannad, Angel Beats!"
+    ],
+    [
+     "Roles",
+     "Scenario writer and composer"
+    ],
+    [
+     "Last project",
+     "Heaven Burns Red"
+    ]
+   ],
+   "body": "Jun Maeda, the writer and composer who co-founded visual novel studio Key, died on November 28. Key and its parent company Visual Arts announced his death on December 8.\nAccording to Automaton, Maeda was diagnosed with pharyngeal cancer in October and chose palliative care over active treatment so that he could keep working. Reports differ slightly on his age; Automaton says he was 52, while Kotaku and others say 51. His family held a private funeral, and Key says a public memorial will be announced later.\n## A defining voice in visual novels\nMaeda co-founded Key in 1998 and wrote and scored many of its best-known games. Kanon (1999), Air (2000) and Clannad (2004) helped define the emotional, slice-of-life style of story the studio became known for, and all three became popular anime series. Clannad, Key's first game made for all ages, grew into a large franchise. Maeda also created the original anime Angel Beats!.\nHis music is as much a part of that legacy as his writing. His most recent soundtrack work was for Summer Pockets, and at the time of his death he was still writing for Heaven Burns Red, the mobile and PC RPG Key makes with Wright Flyer Studios.\nKey has asked fans not to send flowers, gifts or condolence visits.",
+   "sources": [
+    {
+     "name": "Automaton",
+     "url": "https://automaton-media.com/en/news/acclaimed-visual-novel-writer-and-composer-jun-maeda-dies-at-52/"
+    },
+    {
+     "name": "Kotaku",
+     "url": "https://kotaku.com/jun-maeda-monumentally-influential-visual-novel-creator-behind-clannad-dies-at-51-2001008138"
+    }
+   ]
+  },
+  {
+   "slug": "leaked-xbox-internal-survey-staff-confidence-leadership-falls-vertical-slice",
+   "section": "industry",
+   "date": "2026-12-14",
+   "title": "Leaked survey reportedly shows Xbox staff losing confidence in leadership",
+   "dek": "Microsoft's twice-yearly employee poll scored confidence in Xbox leadership at 53 out of 100, according to Vertical Slice, after a year of deep layoffs and studio closures.",
+   "facts": [
+    [
+     "Original report",
+     "Vertical Slice, via Kotaku"
+    ],
+    [
+     "Confidence in leadership",
+     "53 (falling)"
+    ],
+    [
+     "Is Xbox \"thriving\"",
+     "72, down 3 points"
+    ],
+    [
+     "Sense of belonging",
+     "47"
+    ],
+    [
+     "Response rate",
+     "69%, down from 74%"
+    ]
+   ],
+   "body": "Morale inside Xbox appears to be sliding, according to an internal employee survey obtained by Vertical Slice and reported by Kotaku.\nMicrosoft runs the poll twice a year. Staff answer on a scale from strongly disagree to strongly agree, and the company reportedly turns the results into scores out of 100.\n## The reported numbers\n- Confidence in leadership: 53, down from the previous survey.\n- Whether Xbox is \"thriving\": 72, down three points.\n- Sense of belonging: 47.\n- Response rate: 69%, down from 74%.\nKotaku says engagement and satisfaction are trending down overall, though staff still have strong confidence in the Xbox brand itself. Microsoft had not commented in Kotaku's report.\n## Context\nIt has been a hard year inside Microsoft's games business. Asha Sharma took over as Xbox CEO in February, with Matt Booty as chief content officer. Since then the division has made some of its deepest cuts in years, cutting thousands of jobs and closing studios including Double Fine, and it is reportedly close to selling Arkane Lyon.\nThe survey is reported, not published by Microsoft, so the figures can't be independently checked. But a falling response rate alongside lower scores fits the picture painted by other recent reports of unease among Xbox developers.",
+   "sources": [
+    {
+     "name": "Kotaku",
+     "url": "https://kotaku.com/leaked-internal-survey-suggests-xbox-staff-are-losing-confidence-with-leadership-2001008168"
+    }
+   ]
   }
  ],
  "releases": [
+  {
+   "date": "2026-12-15",
+   "title": "Halo: Campaign Evolved – Firefight update",
+   "platforms": "Xbox Series X|S, PS5, PC",
+   "note": "Free co-op wave mode, Theater and scoring",
+   "link": "halo-campaign-evolved-firefight-update-december-15-nine-modes-theater"
+  },
   {
    "date": "2026-12-16",
    "title": "Fire Emblem: Fortune's Weave – Expansion Pass Wave 2",
@@ -6709,12 +7008,6 @@
    "platforms": "PS5, PC",
    "note": "Dated at The Game Awards",
    "link": "game-awards-2026-reveals-roundup-armored-core-back-4-blood-2-exodus-witcher-4"
-  },
-  {
-   "date": "2027-01-19",
-   "title": "Titan Quest II",
-   "platforms": "PS5, Xbox Series X|S, PC",
-   "note": "Leaves early access"
   },
   {
    "date": "2027-01-21",
@@ -6776,10 +7069,6 @@
    "url": "https://www.gematsu.com/2026/09/danganronpa-2x2-launches-january-14-2027"
   },
   {
-   "name": "Gematsu (Titan Quest II)",
-   "url": "https://www.gematsu.com/2026/09/titan-quest-ii-launches-january-19-2027"
-  },
-  {
    "name": "Engadget (Metroid Ravenous)",
    "url": "https://engadget.com/2253801/metroid-ravenous-the-latest-2d-adventure-for-samus-aran-arrives-on-january-28-2027/"
   },
@@ -6790,6 +7079,10 @@
   {
    "name": "God is a Geek (Forza Horizon 6 PS5)",
    "url": "https://godisageek.com/2026/10/forza-horizon-6-ps5-release-date/"
+  },
+  {
+   "name": "VGC (Halo: Campaign Evolved Firefight)",
+   "url": "https://www.videogameschronicle.com/news/halo-campaign-evolved-is-getting-a-free-co-op-pve-firefight-update-this-week/"
   }
  ]
 }
