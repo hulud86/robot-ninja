@@ -1,10 +1,7 @@
 {
- "edition": "2026-12-14",
- "lead": "path-of-exile-2-958000-concurrent-players-steam-record-682000-1-0-launch",
- "leadCallout": {
-  "big": "958K",
-  "small": "peak concurrent Path of Exile 2 players across all platforms, according to Kakao Games"
- },
+ "edition": "2026-12-15",
+ "lead": "larian-divinity-90-minute-live-gameplay-reveal-pax-east-april-22-2027",
+ "leadCallout": null,
  "articles": [
   {
    "slug": "gta-vi-first-day-sales-24-million-2-36-billion-sensor-tower",
@@ -6954,6 +6951,286 @@
      "url": "https://kotaku.com/leaked-internal-survey-suggests-xbox-staff-are-losing-confidence-with-leadership-2001008168"
     }
    ]
+  },
+  {
+   "slug": "larian-divinity-90-minute-live-gameplay-reveal-pax-east-april-22-2027",
+   "section": "news",
+   "date": "2026-12-15",
+   "title": "Larian will show 90 minutes of live Divinity gameplay at PAX East in April",
+   "dek": "Swen Vincke will play and commentate unedited Divinity footage in Boston on April 22, 2027, and Larian says the RPG's choices will make Baldur's Gate 3 look linear by comparison.",
+   "facts": [
+    [
+     "Game",
+     "Divinity (Larian Studios)"
+    ],
+    [
+     "Reveal",
+     "About 90 minutes of live gameplay"
+    ],
+    [
+     "When",
+     "Thursday, April 22, 2027"
+    ],
+    [
+     "Where",
+     "PAX East, Boston, plus a livestream"
+    ],
+    [
+     "Release window",
+     "Not announced"
+    ]
+   ],
+   "body": "Larian Studios has set a date for the first proper look at Divinity, the fantasy RPG it revealed at The Game Awards 2025. The studio will show roughly 90 minutes of gameplay at PAX East in Boston on Thursday, April 22, 2027, according to VGC and Kotaku.\nStudio founder and director Swen Vincke will provide live commentary over the footage, and Larian says the session is unedited gameplay rather than a trailer. Kotaku reports the audience will get to make some in-game choices during the panel. The full presentation will be livestreamed and kept online afterward, so fans who are not in Boston will not miss it.\n## Bigger than Baldur's Gate 3\nVincke is setting expectations high. He told fans the team has been building a game meant to dwarf Baldur's Gate 3, and claimed Divinity's choice and consequence systems make the 2023 hit seem like a linear game in comparison, according to VGC. Show attendees will also be able to see other versions of the same section behind closed doors, which suggests Larian wants to demonstrate how differently a scene can play out.\n## What we know so far\n- Divinity is set in Rivellon, the world of Larian's earlier Divinity: Original Sin games.\n- Larian promises deep turn-based combat and consequences that ripple across the world.\n- The studio has said it will not use generative AI for the game's concept art, according to Kotaku.\n- Platforms and a release window have not been announced.\nThe date was revealed in Larian's first Divinity community update, a 17-minute comedy skit in which Vincke travels between the company's studios to gather the team, in the style of the videos Larian made during Baldur's Gate 3's development.\nPAX East runs from April 22 to 25, 2027.",
+   "sources": [
+    {
+     "name": "VGC",
+     "url": "https://www.videogameschronicle.com/news/larian-sets-divinity-gameplay-reveal-says-it-makes-baldurs-gate-3-look-like-a-linear-game/"
+    },
+    {
+     "name": "Kotaku",
+     "url": "https://kotaku.com/divinity-community-update-larian-studios-pax-east-baldurs-gate-3-2001008547"
+    }
+   ]
+  },
+  {
+   "slug": "nintendo-eshop-content-guidelines-low-effort-games-asset-flips-penalties",
+   "section": "industry",
+   "date": "2026-12-15",
+   "title": "Nintendo publishes new eShop rules aimed at low-effort and copycat games",
+   "dek": "New content guidelines for the Switch 2 eShop ban asset flips, misleading store pages and mass-produced releases, and let Nintendo bury or remove offending games and publishers.",
+   "facts": [
+    [
+     "Platform",
+     "Nintendo eShop on Switch 2"
+    ],
+    [
+     "Takes effect",
+     "January 6, 2027, per Kotaku"
+    ],
+    [
+     "Prohibited criteria",
+     "Eight"
+    ],
+    [
+     "Penalties",
+     "Store restrictions, removal, account suspension"
+    ],
+    [
+     "First spotted by",
+     "Simon Carless, GameDiscoverCo"
+    ]
+   ],
+   "body": "Nintendo has drawn up new content guidelines for the eShop that spell out which kinds of games it will not allow and what happens to publishers that break the rules. The guidelines were posted on Nintendo's developer portal and first shared by GameDiscoverCo founder Simon Carless. Game Developer says it verified that they are genuine, and Kotaku reports they take effect on January 6, 2027.\nThe move targets what players often call eShop slop: cheap asset flips, near-identical games released over and over, and titles that try to pass themselves off as better-known ones.\n## What is not allowed\nAccording to the guidelines as reported by Game Developer and Kotaku, content can be blocked if it:\n- Repeats assets heavily or is internally inconsistent because of poor quality control.\n- Has very limited features or largely repetitive gameplay.\n- Reuses assets, gameplay or store pages from other games, including the same publisher's, without meaningful changes.\n- Ships with significant unresolved bugs, including in ports.\n- Imitates another game or franchise without the owner's approval.\n- Misrepresents the game in its store page or marketing, or uses titles and descriptions mainly to game search results.\n- Is part of a pattern of mass-produced, barely different releases.\n## The penalties\nNintendo can restrict a game temporarily or permanently, for example by keeping it out of the New Releases and Great Deals sections, hiding it from search, or pulling it from the store. It can also suspend or close a publisher's developer account, which can take down all of its games, and act against affiliated publishers that set up new accounts to get around a ban. Notably, Nintendo says it can act even on games that already passed its lot check.\nNintendo had not commented publicly when Game Developer asked. The rules arrive as Valve faces a similar flood of low-quality submissions on Steam, where it recently cancelled the February 2027 Next Fest to deal with a review backlog.",
+   "sources": [
+    {
+     "name": "Game Developer",
+     "url": "https://www.gamedeveloper.com/console/nintendo-appears-to-update-eshop-guidelines-to-bar-extremely-low-effort-games"
+    },
+    {
+     "name": "Kotaku",
+     "url": "https://kotaku.com/nintendo-makes-a-big-move-in-its-ongoing-war-with-eshop-slop-2001008525"
+    }
+   ]
+  },
+  {
+   "slug": "world-of-warcraft-patch-12-2-eclipse-delayed-february-16-eight-week-cadence-dropped",
+   "section": "news",
+   "date": "2026-12-15",
+   "title": "World of Warcraft delays Eclipse patch to February and drops its eight-week schedule",
+   "dek": "Blizzard says patch 12.2 needs more polish after a run of buggy updates, and it will stop tying major content to a fixed eight-week rhythm.",
+   "facts": [
+    [
+     "Patch",
+     "12.2, Eclipse"
+    ],
+    [
+     "Expansion",
+     "World of Warcraft: Midnight"
+    ],
+    [
+     "Old target",
+     "End of January 2027"
+    ],
+    [
+     "New target",
+     "Mid-February, likely February 16"
+    ],
+    [
+     "Announced by",
+     "Executive producer Ion Hazzikostas"
+    ]
+   ],
+   "body": "Blizzard has pushed back World of Warcraft's next major update and is rethinking how often it ships patches. In a post on the official WoW site on December 14, executive producer Ion Hazzikostas said patch 12.2, called Eclipse, will now arrive in mid-February, most likely on February 16, though that could still change.\nEclipse had been planned for the end of January, eight weeks after patch 12.1.7. It is expected to wrap up the story of the current expansion, Midnight.\n## Why the delay\nBlizzard says the extra time is for polish, not extra content. Recent patches have shipped with serious bugs, some of them game-breaking, according to Kotaku. Patch 12.1.7 reset many players' custom interfaces and wiped some players' faction reputations.\nHazzikostas wrote that frequent updates are not worth much if quality suffers, and admitted the studio's schedule had become part of the problem.\n## The end of the eight-week clock\nSince 2023, WoW has broadly followed a rhythm of a new update roughly every eight weeks. Blizzard now says it will drop that fixed deadline and choose whatever pace works best, according to Windows Central. The studio also says it does not want to return to the long content droughts that the regular schedule was designed to prevent.\nFor players, that means a longer wait for Eclipse but, Blizzard hopes, fewer emergency hotfixes once it lands.",
+   "sources": [
+    {
+     "name": "Kotaku",
+     "url": "https://kotaku.com/world-of-warcrafts-next-major-patch-delayed-after-multiple-messy-releases-2001008609"
+    },
+    {
+     "name": "Windows Central",
+     "url": "https://www.windowscentral.com/gaming/blizzard/world-of-warcraft-kills-its-8-week-patch-deadline-promising-quality-over-quantity"
+    }
+   ]
+  },
+  {
+   "slug": "nway-closing-after-15-years-power-rangers-battle-for-the-grid-legacy-wars-offline",
+   "section": "industry",
+   "date": "2026-12-15",
+   "title": "Power Rangers: Battle for the Grid developer nWay is closing after 15 years",
+   "dek": "CEO Steve Kuroki says the studio is shutting down, days after it delisted Battle for the Grid. Online play for both of its Power Rangers games ends on December 31.",
+   "facts": [
+    [
+     "Studio",
+     "nWay"
+    ],
+    [
+     "Announced by",
+     "CEO Steve Kuroki, on LinkedIn"
+    ],
+    [
+     "Years active",
+     "15"
+    ],
+    [
+     "Online shutdown",
+     "December 31, 2026"
+    ],
+    [
+     "Affected games",
+     "Battle for the Grid, Legacy Wars"
+    ]
+   ],
+   "body": "nWay, the studio behind the fighting game Power Rangers: Battle for the Grid, is closing. CEO Steve Kuroki announced the shutdown on LinkedIn, saying the company is closing its doors after 15 years, according to Nintendo Life.\nThe news follows the studio's announcement earlier this month that Battle for the Grid and its DLC would be delisted from digital stores and that its online services would end. It now explains why: there will be no studio left to run them.\n## What happens to the games\n- Online play for both Battle for the Grid and the mobile game Power Rangers: Legacy Wars ends on December 31, 2026.\n- In Battle for the Grid, ranked and casual matchmaking, online lobbies, crossplay and leaderboards go away on that date.\n- Arcade, story, training and local versus modes keep working for people who already own the game.\nThe studio has not given a reason for the closure.\n## Looking back\nKuroki's post highlights Legacy Wars, which he says reached nearly 120 million downloads, alongside Battle for the Grid. He also listed work on Chronoblade, the mech fighter Wreck League and Power Rangers, WWE, Olympics and Street Fighter projects. According to AllKeyShop, he described nWay as a small team, said he was proudest that players could feel how much the developers cared, and asked other studios and publishers to get in touch about hiring his staff.\nBattle for the Grid launched in 2019 and built a loyal following among fighting game fans for its accessible tag-team system. Physical copies will keep offline modes available after the servers go dark.",
+   "sources": [
+    {
+     "name": "Nintendo Life",
+     "url": "https://www.nintendolife.com/news/2026/12/power-rangers-battle-for-the-grid-developer-nway-shuts-down"
+    },
+    {
+     "name": "AllKeyShop",
+     "url": "https://allkeyshop.com/blog/nway-shutting-down-power-rangers-games-offline-news-n"
+    }
+   ]
+  },
+  {
+   "slug": "marathon-cryo-archive-pve-expeditions-december-15-new-tau-ceti-zone-march-2027",
+   "section": "news",
+   "date": "2026-12-15",
+   "title": "Marathon brings Cryo Archive to its PvE mode today, with a new zone due in March",
+   "dek": "Bungie has reworked the icy raid-style map for Expeditions, its player-versus-environment mode, and teased an \"alien and weird\" new area of Tau Ceti IV for March 2027.",
+   "facts": [
+    [
+     "Game",
+     "Marathon (Bungie)"
+    ],
+    [
+     "Cryo Archive in Expeditions",
+     "December 15, 2026"
+    ],
+    [
+     "Next new area",
+     "March 2027, unnamed"
+    ],
+    [
+     "Also coming",
+     "Shell upgrade trees"
+    ],
+    [
+     "Later",
+     "Daytime Marsh returns, new endgame activities"
+    ]
+   ],
+   "body": "Bungie is keeping Marathon's momentum going. Cryo Archive, the extraction shooter's toughest map, arrives today, December 15, in Expeditions, the player-versus-environment mode added in last week's Symbiosis update, according to PC Gamer.\nCryo Archive has until now been a high-stakes area where players also have to watch out for rival crews. Bungie says it has been significantly retooled for Expeditions, so squads can explore the generation ship's frozen data vault without other players, facing new challenges built for PvE.\n## Coming in March\nThe next big addition is a new region of Tau Ceti IV, planned for March 2027. It does not have a name yet, but Bungie says this one leans more into the alien and weird, and an early work-in-progress image shows blue and black growths spreading over white walls. Bungie says the area will bring:\n- New events and crew objectives.\n- New enemies to fight.\n- A new challenge run.\nExpeditions progression is also being reworked, with upgrade trees that let players build their runner shells around particular play styles.\n## Further out\nBeyond March, Bungie plans to bring back the daytime version of the Marsh map, add more ways for players to socialize and introduce new endgame activities alongside Cryo Archive. None of those have dates.\nThe roadmap follows Marathon's best week on Steam since launch. Symbiosis and a free trial pushed it past 50,000 concurrent players on Steam last week. The free trial ends today, so the next few weeks will show how many of those players stay.",
+   "sources": [
+    {
+     "name": "PC Gamer",
+     "url": "https://www.pcgamer.com/games/fps/marathon-is-getting-pve-cryo-archive-later-this-month-and-a-new-map-in-march-next-year-this-ones-definitely-leaning-more-into-the-alien-and-weird/"
+    },
+    {
+     "name": "Critical Hits",
+     "url": "https://criticalhits.com.br/games/marathon-recebe-cryo-archive-em-modo-pve-em-15-de-dezembro/"
+    }
+   ]
+  },
+  {
+   "slug": "discovery-days-human-curated-demo-event-replaces-cancelled-steam-next-fest-february-2027",
+   "section": "industry",
+   "date": "2026-12-15",
+   "title": "Discovery Days, a human-curated demo event, will fill February's Steam Next Fest gap",
+   "dek": "Hosted by Lucy James on Player.gg, the week-long event runs February 22 to March 1, 2027, after Valve cancelled its February Next Fest.",
+   "facts": [
+    [
+     "Dates",
+     "February 22 to March 1, 2027"
+    ],
+    [
+     "Host",
+     "Lucy James"
+    ],
+    [
+     "Platform",
+     "Player.gg (FirstLook.gg)"
+    ],
+    [
+     "Partners",
+     "Twitch, TikTok, Discord, Medal.tv"
+    ],
+    [
+     "AI policy",
+     "Generative AI use disclosed, not banned"
+    ]
+   ],
+   "body": "Indie developers who were counting on February's Steam Next Fest have a new option. Discovery Days, a week-long showcase for upcoming games, will run from February 22 to March 1, 2027, according to Kotaku.\nThe event is organized by Lucy James, who writes the lookingfor.game newsletter and co-hosts Summer Game Fest Live. It will be based on Player.gg, a playtesting hub owned by FirstLook.gg, with Twitch, TikTok, Discord and Medal.tv as partners.\n## Why it exists\nValve cancelled the February 2027 Next Fest at the start of this month. It said a surge in new games, demos and DLC had caused long review delays and that the event needed reworking, and it does not plan a replacement, according to VGC. The June 2027 Next Fest is expected to go ahead.\nMany developers and players blame the flood of low-effort and AI-generated games on Steam for the backlog. Discovery Days is pitching itself as the opposite: an event where people, not algorithms, decide what gets shown.\n## How it works\n- Two live showcases open and close the week. One is hosted by James with Justin Woodward of Media Indie Exchange, and the other is hosted live in San Francisco by Kinda Funny Games.\n- In between, there will be curated collections, creator streams and community events.\n- Player.gg will offer demo downloads and playtest sign-ups, with one-click links to Steam wishlists and Discord communities.\n- Human curators review games ahead of time.\nLike Valve, Discovery Days will not ban games made with generative AI, but it will tell players when a spotlighted game uses it.",
+   "sources": [
+    {
+     "name": "Kotaku",
+     "url": "https://kotaku.com/human-curated-discovery-days-event-wants-to-fill-the-void-left-by-the-february-2027-steam-next-fest-canceled-due-to-ai-2001008620"
+    },
+    {
+     "name": "VGC",
+     "url": "https://www.videogameschronicle.com/news/valve-has-cancelled-its-february-2027-steam-next-fest-so-it-can-take-time-to-improve-how-it-works/"
+    }
+   ]
+  },
+  {
+   "slug": "mega-man-anniversary-special-december-16-dual-override-release-date",
+   "section": "news",
+   "date": "2026-12-15",
+   "title": "Capcom's Mega Man Anniversary Special airs December 16 with a Dual Override date",
+   "dek": "The roughly 30-minute broadcast celebrates the series' 39th birthday, will reveal when Mega Man: Dual Override launches, and will outline plans for the 40th anniversary.",
+   "facts": [
+    [
+     "When",
+     "December 16, 2pm PT / 5pm ET / 10pm GMT"
+    ],
+    [
+     "Where",
+     "Capcom's YouTube, in English and Japanese"
+    ],
+    [
+     "Length",
+     "About 30 minutes"
+    ],
+    [
+     "Featured game",
+     "Mega Man: Dual Override"
+    ],
+    [
+     "Dual Override window",
+     "Spring 2027"
+    ]
+   ],
+   "body": "Capcom will hold a Mega Man Anniversary Special on Wednesday, December 16, to mark 39 years of the Blue Bomber. The broadcast starts at 2pm Pacific, 5pm Eastern and 10pm in the UK, which is 7am on December 17 in Japan, according to Gematsu and Time Extension.\nIt will stream on YouTube in English and Japanese versions and is scheduled to run about half an hour.\n## What to expect\n- Updates on Mega Man: Dual Override, including its release date.\n- Plans for the series' 40th anniversary, which falls in December 2027.\nDual Override was announced at The Game Awards 2025 as the 12th mainline Mega Man game. It is a 2D platformer in which Mega Man teams up with Proto Man against Dr. Wily's robots, and Capcom has described it as part of its effort to bring the series back as one of its core brands.\nThe game is due in spring 2027. Gematsu lists it for PS5, PS4, Xbox Series X|S, Xbox One, Switch 2, Switch and PC via Steam and the Epic Games Store.\nThe first Mega Man launched on the NES in Japan in December 1987, and this will be the first new mainline entry since Mega Man 11 in 2018.",
+   "sources": [
+    {
+     "name": "Gematsu",
+     "url": "https://gematsu.com/2026/12/mega-man-anniversary-special-broadcast-set-for-december-16"
+    },
+    {
+     "name": "Time Extension",
+     "url": "https://www.timeextension.com/news/2026/12/mega-man-anniversary-stream-scheduled-for-dec-16-bringing-new-details-on-mega-man-dual-override"
+    }
+   ]
   }
  ],
  "releases": [
@@ -6965,10 +7242,24 @@
    "link": "halo-campaign-evolved-firefight-update-december-15-nine-modes-theater"
   },
   {
+   "date": "2026-12-15",
+   "title": "Marathon: Cryo Archive in Expeditions",
+   "platforms": "PS5, Xbox Series X|S, PC",
+   "note": "Free PvE version of the raid-style map",
+   "link": "marathon-cryo-archive-pve-expeditions-december-15-new-tau-ceti-zone-march-2027"
+  },
+  {
    "date": "2026-12-16",
    "title": "Fire Emblem: Fortune's Weave – Expansion Pass Wave 2",
    "platforms": "Switch 2",
    "note": "DLC plus free 1.2.0 update"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "Mega Man Anniversary Special",
+   "platforms": "YouTube",
+   "note": "2pm PT; Dual Override release date",
+   "link": "mega-man-anniversary-special-december-16-dual-override-release-date"
   },
   {
    "date": "2026-12-17",
@@ -6976,13 +7267,6 @@
    "platforms": "PS5, PC",
    "note": "Final DLC, moved up from February",
    "link": "nioh-3-bloody-insurrection-dlc-december-17-xbox-january-28"
-  },
-  {
-   "date": "2026-12-17",
-   "title": "Fatal Fury: City of the Wolves – Reina",
-   "platforms": "PS5, PS4, Xbox Series X|S, Switch 2, PC",
-   "note": "DLC fighter",
-   "link": "fatal-fury-city-of-the-wolves-reina-december-17-season-4-rise-of-the-eclipse"
   },
   {
    "date": "2026-12-17",
@@ -7001,13 +7285,6 @@
    "title": "Stranger Than Heaven",
    "platforms": "PS5, Xbox Series X|S, PC",
    "note": "RGG Studio's 1940s–60s crime drama"
-  },
-  {
-   "date": "2027-01-15",
-   "title": "TankRat",
-   "platforms": "PS5, PC",
-   "note": "Dated at The Game Awards",
-   "link": "game-awards-2026-reveals-roundup-armored-core-back-4-blood-2-exodus-witcher-4"
   },
   {
    "date": "2027-01-21",
@@ -7045,16 +7322,8 @@
    "url": "https://www.gamesradar.com/games/action/ahead-of-schedule-nioh-3-is-getting-its-second-dlc-next-month-and-the-action-series-is-finally-coming-to-xbox-in-january-after-almost-a-decade-of-playstation-exclusivity/"
   },
   {
-   "name": "Gematsu (Fatal Fury)",
-   "url": "https://www.gematsu.com/2026/11/fatal-fury-city-of-the-wolves-dlc-character-reina-launches-december-17-season-4-announced"
-  },
-  {
    "name": "Gematsu (Stranger Than Heaven)",
    "url": "https://www.gematsu.com/2026/06/stranger-than-heaven-launches-january-15-2027"
-  },
-  {
-   "name": "PC Gamer (TankRat)",
-   "url": "https://www.pcgamer.com/gaming-industry/live/news/the-game-awards-2026-live-coverage/"
   },
   {
    "name": "PlayStation Blog (Until Dawn 2)",
@@ -7083,6 +7352,14 @@
   {
    "name": "VGC (Halo: Campaign Evolved Firefight)",
    "url": "https://www.videogameschronicle.com/news/halo-campaign-evolved-is-getting-a-free-co-op-pve-firefight-update-this-week/"
+  },
+  {
+   "name": "PC Gamer (Marathon Cryo Archive)",
+   "url": "https://www.pcgamer.com/games/fps/marathon-is-getting-pve-cryo-archive-later-this-month-and-a-new-map-in-march-next-year-this-ones-definitely-leaning-more-into-the-alien-and-weird/"
+  },
+  {
+   "name": "Gematsu (Mega Man Anniversary Special)",
+   "url": "https://gematsu.com/2026/12/mega-man-anniversary-special-broadcast-set-for-december-16"
   }
  ]
 }
