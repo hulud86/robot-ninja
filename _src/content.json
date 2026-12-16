@@ -1,6 +1,6 @@
 {
- "edition": "2026-12-15",
- "lead": "larian-divinity-90-minute-live-gameplay-reveal-pax-east-april-22-2027",
+ "edition": "2026-12-16",
+ "lead": "steam-replay-2026-live-winter-sale-december-17-steam-awards-hall-of-fame",
  "leadCallout": null,
  "articles": [
   {
@@ -7231,23 +7231,281 @@
      "url": "https://www.timeextension.com/news/2026/12/mega-man-anniversary-stream-scheduled-for-dec-16-bringing-new-details-on-mega-man-dual-override"
     }
    ]
+  },
+  {
+   "slug": "steam-replay-2026-live-winter-sale-december-17-steam-awards-hall-of-fame",
+   "section": "news",
+   "date": "2026-12-16",
+   "title": "Steam Replay 2026 is live ahead of the Winter Sale and Steam Awards on December 17",
+   "dek": "Valve's yearly playtime recap is out now. The Steam Winter Sale starts Thursday at 10am Pacific, the same moment voting opens for the 10th Steam Awards and their new Hall of Fame category.",
+   "facts": [
+    [
+     "Steam Replay 2026",
+     "Available now"
+    ],
+    [
+     "Winter Sale",
+     "December 17, 10am PT, to January 4, 10am PT"
+    ],
+    [
+     "Steam Awards voting",
+     "December 17 to January 2, 10am PT"
+    ],
+    [
+     "Categories",
+     "14, including a new Hall of Fame"
+    ],
+    [
+     "Best of Steam 2026",
+     "December 29"
+    ]
+   ],
+   "body": "Valve has switched on Steam Replay 2026, its annual look back at how each player spent the year on the platform. Signing in with your Steam account brings up your most-played games, how this year's playtime compares with previous years, and the achievements you unlocked, according to ShiftDelete.Net.\nThe main addition this year is completed achievement sets, which build on the Steam Achievement Sets feature that reached all users in November.\n## Winter Sale starts Thursday\nThe Steam Winter Sale begins on Thursday, December 17, at 10am Pacific (1pm Eastern, 6pm UK) and runs until 10am Pacific on Monday, January 4, 2027, according to Outsider Gaming. That is an 18-day run, starting a day earlier than last year's sale. Valve hasn't revealed which games will be discounted.\n## The Steam Awards turn 10\nVoting in the 2026 Steam Awards opens at the same time as the sale, with five finalists in each category picked from player nominations that closed on November 30. Voting closes at 10am Pacific on January 2, and the winners will be announced shortly after.\nThere are 14 categories this year. Most are familiar, such as Game of the Year, Labor of Love, Best Game You Suck At and Best Handheld Game. The new one is a Hall of Fame award, which asks players to pick from earlier Game of the Year winners to mark the event's 10th anniversary.\n- Other categories include VR Game of the Year, Better With Friends, Outstanding Visual Style, Outstanding Story-Rich Game, Sit Back and Relax, Best Soundtrack, Just Five More Minutes, Defies Description and This Is My Job Now.\nValve's Best of Steam 2026 charts, which rank the year's top sellers and most-played games, are due on December 29.",
+   "sources": [
+    {
+     "name": "ShiftDelete.Net",
+     "url": "https://shiftdelete.net/en/steam-replay-2026-live-winter-sale-december-17"
+    },
+    {
+     "name": "Outsider Gaming",
+     "url": "https://outsidergaming.com/steam-winter-sale/"
+    }
+   ]
+  },
+  {
+   "slug": "xbox-pc-app-rewritten-in-rust-testing-60-percent-faster-boots-under-two-seconds",
+   "section": "news",
+   "date": "2026-12-16",
+   "title": "Microsoft is testing an Xbox PC app rebuilt in Rust that it says boots in under two seconds",
+   "dek": "Xbox CEO Asha Sharma says the rewritten app is up to 60% faster and uses 70% less memory. Xbox Insiders in the PC Preview's Xbox Labs ring can try it now.",
+   "facts": [
+    [
+     "What",
+     "Xbox app for PC rewritten in Rust"
+    ],
+    [
+     "Claimed speed-up",
+     "Up to 60% faster"
+    ],
+    [
+     "Claimed memory use",
+     "70% less"
+    ],
+    [
+     "Boot time",
+     "Under two seconds, per Microsoft"
+    ],
+    [
+     "Who can test",
+     "Xbox Insiders, PC Preview, Xbox Labs ring"
+    ]
+   ],
+   "body": "Microsoft has started testing a new version of the Xbox app for Windows PCs that has been rebuilt from scratch in the Rust programming language.\nXbox CEO Asha Sharma promoted the new app on social media, saying it is up to 60% faster, uses 70% less memory and boots in under two seconds, according to Windows Central and Pure Xbox. Those numbers come from Microsoft and have not been independently measured.\nThe official Xbox account said the team first made the existing app 60% faster, then went further and rewrote it in Rust on a new codebase. Microsoft stresses that it is still testing the new version.\n## How to try it\nThe Rust build is available to members of the Xbox Insider Program who join the PC Preview and pick the Xbox Labs ring.\nWindows Central's Jez Corden tried it and said it did seem faster, with no major bugs. He did find that right-clicking doesn't work in some parts of the app, including the option to install games. He also noted that moving to a Rust core could break some compatibility with web-based accessibility and customisation plugins.\n## Why it matters\nThe Xbox PC app is the storefront and launcher for PC Game Pass and Microsoft's PC games, so its speed affects a large number of players. A quicker, lighter app could make a noticeable difference on handheld gaming PCs, where memory and battery are tight.\nMicrosoft hasn't said when the Rust version will reach all users.",
+   "sources": [
+    {
+     "name": "Windows Central",
+     "url": "https://www.windowscentral.com/gaming/xbox/xbox-on-pc-now-has-a-rust-version-in-testing-with-huge-performance-gains"
+    },
+    {
+     "name": "Pure Xbox",
+     "url": "https://www.purexbox.com/news/2026/12/it-boots-in-under-two-seconds-xbox-ceo-applauds-new-rust-powered-xbox-pc-app"
+    }
+   ]
+  },
+  {
+   "slug": "ubisoft-hires-creative-assembly-roger-collum-creative-house-4-prince-of-persia-rayman",
+   "section": "industry",
+   "date": "2026-12-16",
+   "title": "Ubisoft hires Creative Assembly's Roger Collum to run its Prince of Persia and Rayman division",
+   "dek": "Collum, a Creative Assembly vice president who led the Total War business, starts in January as general manager of Creative House 4, home to Prince of Persia, Rayman, Beyond Good & Evil and Anno.",
+   "facts": [
+    [
+     "Hire",
+     "Roger Collum"
+    ],
+    [
+     "Previous role",
+     "Vice president at Creative Assembly (Total War)"
+    ],
+    [
+     "New role",
+     "General manager, Ubisoft Creative House 4"
+    ],
+    [
+     "Starts",
+     "January 2027"
+    ],
+    [
+     "Studios",
+     "Ubisoft Mainz, Milan, Montpellier"
+    ],
+    [
+     "Franchises",
+     "Anno, Beyond Good & Evil, Might & Magic, Prince of Persia, Rayman"
+    ]
+   ],
+   "body": "Ubisoft has appointed Roger Collum as general manager of Creative House 4, one of the business units it created during this year's company overhaul. He starts in January, according to VGC.\nCollum joins from Sega-owned Creative Assembly, where he was a vice president overseeing the Total War series. Before that he worked at DICE and Epic Games. CEO Yves Guillemot welcomed him in Ubisoft's announcement on Tuesday.\n## What Creative House 4 covers\nThe division is built around three studios: Ubisoft Mainz in Germany, Ubisoft Milan in Italy and Ubisoft Montpellier in France. Its franchises are:\n- Anno, the city-building strategy series made in Mainz.\n- Beyond Good & Evil.\n- Might & Magic.\n- Prince of Persia.\n- Rayman, whose Rayman Legends Retold remake launched on December 3.\n## Ubisoft's new structure\nUbisoft split itself into Creative Houses as part of what it called a major reset earlier this year. Vantage Studios, the subsidiary part-owned by Tencent, handles Assassin's Creed and Far Cry. Massive Entertainment leads The Division and Ghost Recon, a Live and Casual unit runs games such as The Crew and Skull and Bones, and a fifth group covers Ubisoft's Motherbrain AI work and creative network.\nThe hire comes as Ubisoft continues to cut costs. The company has closed or downsized several studios this year, including 166 layoffs in Montreal and Quebec City in November.\nUbisoft hasn't said what Creative House 4 is working on beyond its existing series, or whether new Prince of Persia or Rayman projects are planned.",
+   "sources": [
+    {
+     "name": "VGC",
+     "url": "https://www.videogameschronicle.com/news/ubisoft-hires-total-war-boss-for-beyond-good-evil-rayman-and-prince-of-persia-division/"
+    }
+   ]
+  },
+  {
+   "slug": "metroid-ravenous-nintendo-direct-january-7-2027-15-minutes",
+   "section": "news",
+   "date": "2026-12-16",
+   "title": "Nintendo sets a 15-minute Metroid Ravenous Direct for January 7",
+   "dek": "The Switch 2 game's dedicated showcase airs at 6am Pacific, three weeks before Samus Aran's new 2D adventure launches on January 28.",
+   "facts": [
+    [
+     "Event",
+     "Metroid Ravenous Direct"
+    ],
+    [
+     "When",
+     "January 7, 2027, 6am PT / 9am ET / 2pm GMT"
+    ],
+    [
+     "Length",
+     "About 15 minutes"
+    ],
+    [
+     "Where",
+     "Nintendo's YouTube channels and Nintendo.com"
+    ],
+    [
+     "Game launch",
+     "January 28, 2027, Switch 2"
+    ]
+   ],
+   "body": "Nintendo will hold a Nintendo Direct dedicated to Metroid Ravenous on Thursday, January 7, 2027. The presentation starts at 6am Pacific, 9am Eastern and 2pm in the UK, and runs for roughly 15 minutes, according to Gematsu and VGC.\nNintendo has only said the show will contain about 15 minutes of new information on the game. It will stream on Nintendo's regional YouTube channels and on Nintendo.com.\n## About the game\nMetroid Ravenous is a new 2D Metroid for Switch 2, revealed in a Nintendo Direct in September. Nintendo's announcement had Samus Aran stranded on a hostile planet, with a new power to devour enemies at the heart of the action.\nThe game launches on January 28, 2027, which puts the Direct three weeks before release. Nintendo has used similar single-game Directs ahead of other big launches to walk through new mechanics and features.\nIt will be Samus's first new 2D adventure since Metroid Dread, which came out on the original Switch in 2021, and one of the first major Nintendo releases of 2027.",
+   "sources": [
+    {
+     "name": "Gematsu",
+     "url": "https://www.gematsu.com/2026/12/metroid-ravenous-direct-set-for-january-7-2027"
+    },
+    {
+     "name": "VGC",
+     "url": "https://www.videogameschronicle.com/news/a-new-nintendo-direct-focused-on-metroid-ravenous-is-coming-early-next-month/"
+    }
+   ]
+  },
+  {
+   "slug": "007-first-light-amazon-luna-prime-standard-tier-stream",
+   "section": "news",
+   "date": "2026-12-16",
+   "title": "007 First Light can now be streamed on Amazon Luna at no extra cost for Prime members",
+   "dek": "IO Interactive's James Bond game has joined Luna's Standard tier, which comes with Amazon Prime. It plays on PC, Mac, Fire TV and some smart TVs with a controller.",
+   "facts": [
+    [
+     "Game",
+     "007 First Light"
+    ],
+    [
+     "Developer",
+     "IO Interactive"
+    ],
+    [
+     "Service",
+     "Amazon Luna, Standard tier"
+    ],
+    [
+     "Cost",
+     "Included with Amazon Prime"
+    ],
+    [
+     "Devices",
+     "PC, Mac, Fire TV, Fire Tablet, select smart TVs"
+    ]
+   ],
+   "body": "007 First Light has been added to Amazon Luna's Standard tier, which means Amazon Prime subscribers can stream IO Interactive's James Bond game without buying it, according to VGC.\nLuna announced the addition on December 14, telling players they already have the game with Prime. Streaming works on PC, Mac, Fire TV, Fire Tablets and selected smart TVs, and players need a controller rather than a console.\n## A big addition for Luna\nFirst Light is one of the year's most praised action games and was a Game of the Year nominee at The Game Awards. VGC's own review called it a classic and stressed that it is not simply a Hitman game with Bond on top.\nAmazon's gaming general manager, Jeff Gattis, called the game a new way to experience Bond's story and thanked Amazon MGM Studios, which owns the Bond franchise, and IO Interactive.\nVGC says it is the 95th game on Luna's Standard tier. Other recent additions include Kingdom Come: Deliverance 2, Dispatch, Assassin's Creed Mirage and Lego Star Wars: The Skywalker Saga.\n## What we don't know\nAmazon hasn't said how long the game will stay in the Prime offer or in which countries it is available. The game, which launched in May, remains on sale separately on PS5, Xbox Series X|S and PC.",
+   "sources": [
+    {
+     "name": "VGC",
+     "url": "https://www.videogameschronicle.com/news/007-first-light-is-free-to-stream-on-amazon-luna-for-all-prime-subscribers/"
+    }
+   ]
+  },
+  {
+   "slug": "bandai-namco-fromsoftware-join-xbox-disc-to-digital-elden-ring-dark-souls",
+   "section": "news",
+   "date": "2026-12-16",
+   "title": "Elden Ring and Dark Souls join Xbox's disc-to-digital program as Bandai Namco signs up",
+   "dek": "Xbox owners can now turn discs of Elden Ring, Dark Souls II and III, Little Nightmares and more into digital licences. Square Enix is now one of the few big holdouts.",
+   "facts": [
+    [
+     "Program",
+     "Xbox disc-to-digital"
+    ],
+    [
+     "New publisher",
+     "Bandai Namco (including FromSoftware games)"
+    ],
+    [
+     "Confirmed games",
+     "Elden Ring, Dark Souls II, Dark Souls III, Little Nightmares, Blood of the Dawnwalker"
+    ],
+    [
+     "Unsupported titles",
+     "About 148 of 1,900, per XCT.live"
+    ],
+    [
+     "Notable holdout",
+     "Square Enix (about 35 games)"
+    ]
+   ],
+   "body": "Bandai Namco has joined Xbox's disc-to-digital program, adding several of its biggest games, including FromSoftware's, to the list of discs that can be converted into digital copies.\nXbox vice president Jason Ronald named Elden Ring, Dark Souls II, Dark Souls III, Little Nightmares and Blood of the Dawnwalker in an announcement, according to VGC and Pure Xbox. The community database XCT.live has also confirmed support for games including Armored Core VI, Ace Combat 8, We Love Katamari Reroll, The Dark Pictures Anthology and Klonoa Phantasy Reverie Series.\n## How it works\nPutting a supported Xbox One or Xbox Series X disc in the console grants a digital licence for the game, so the disc no longer has to be in the drive. Players keep the disc.\nThe digital licence brings the usual benefits of a digital purchase, such as playing on other Xbox consoles, including the disc-less Series S. Where a game supports Xbox Play Anywhere or Xbox Cloud Gaming, those extras apply too.\nThe feature was tested with Xbox Insiders and opened to all players in September.\n## Who is still missing\nAccording to XCT.live, around 148 of roughly 1,900 Xbox titles still don't support the program, including about 33 Bandai Namco games that are awaiting confirmation. Square Enix is now one of the few major publishers not taking part, with about 35 of its games unsupported. Ubisoft's games were missing at launch but were added 10 days later.",
+   "sources": [
+    {
+     "name": "VGC",
+     "url": "https://www.videogameschronicle.com/news/a-number-of-bandai-namco-and-fromsoftware-titles-have-been-added-to-xboxs-disc-to-digital-service/"
+    },
+    {
+     "name": "Pure Xbox",
+     "url": "https://www.purexbox.com/news/2026/12/bandai-namco-has-finally-joined-xbox-disc-to-digital"
+    }
+   ]
+  },
+  {
+   "slug": "epic-coo-daniel-vogel-gta-6-not-out-of-reach-of-ai-backlash",
+   "section": "industry",
+   "date": "2026-12-16",
+   "title": "Epic COO Daniel Vogel draws criticism for saying AI could build a GTA 6-scale game in months",
+   "dek": "Epic Games' chief operating officer argued on X that none of Grand Theft Auto VI's features are beyond AI, and that a game Rockstar spent about a decade on could be iterated in a few months.",
+   "facts": [
+    [
+     "Who",
+     "Daniel Vogel, Epic Games COO"
+    ],
+    [
+     "Where",
+     "Posts on X"
+    ],
+    [
+     "Claim",
+     "GTA VI's features are not out of reach of AI"
+    ],
+    [
+     "Timescale suggested",
+     "A few months with enough agents and hardware"
+    ],
+    [
+     "Reaction",
+     "Widely called disrespectful to Rockstar's developers"
+    ]
+   ],
+   "body": "Epic Games chief operating officer Daniel Vogel has sparked a backlash after arguing that generative AI could recreate a game on the scale of Grand Theft Auto VI in a matter of months, according to Kotaku.\nIn posts on X, Vogel described GTA VI's features as decomposable and said none of them are out of reach of AI. In his view, the mechanical work of building such a game, including the world's size, its content, interactions and systems, could be done quickly by AI agents given enough hardware, followed by a few months of refining what makes it fun.\nAsked how long a GTA VI-sized project might take with AI, he suggested a game Rockstar worked on for roughly a decade could be made in a few months. He said the part that would still need lots of people is human validation of whether the game is fun.\n## Context\nVogel was responding to an update to an OpenAI model, which he called the future of artistic expression. He argued that creative work will move from making assets by hand to describing or sketching ideas that AI turns into assets. Kotaku notes it is not clear whether he was talking about any real Epic project.\nThe comments landed days after GTA VI won Game of the Year at The Game Awards, where several speeches stressed the human craft behind games. Many replies called Vogel's remarks disrespectful to the thousands of people who worked on Rockstar's game.\n## A live issue\nGenerative AI has become one of the most divisive topics in games this year. Valve cancelled February's Steam Next Fest over AI-related concerns, and European game worker unions published a manifesto calling for limits on the technology. Epic itself already uses AI in Fortnite and offers AI tools to Unreal Engine developers.",
+   "sources": [
+    {
+     "name": "Kotaku",
+     "url": "https://kotaku.com/grand-theft-auto-6-fortnite-ai-epic-games-coo-daniel-vogel-2001008621"
+    }
+   ]
   }
  ],
  "releases": [
-  {
-   "date": "2026-12-15",
-   "title": "Halo: Campaign Evolved – Firefight update",
-   "platforms": "Xbox Series X|S, PS5, PC",
-   "note": "Free co-op wave mode, Theater and scoring",
-   "link": "halo-campaign-evolved-firefight-update-december-15-nine-modes-theater"
-  },
-  {
-   "date": "2026-12-15",
-   "title": "Marathon: Cryo Archive in Expeditions",
-   "platforms": "PS5, Xbox Series X|S, PC",
-   "note": "Free PvE version of the raid-style map",
-   "link": "marathon-cryo-archive-pve-expeditions-december-15-new-tau-ceti-zone-march-2027"
-  },
   {
    "date": "2026-12-16",
    "title": "Fire Emblem: Fortune's Weave – Expansion Pass Wave 2",
@@ -7272,7 +7530,15 @@
    "date": "2026-12-17",
    "title": "Steam Winter Sale",
    "platforms": "PC (Steam)",
-   "note": "Runs to January 4, 10am Pacific"
+   "note": "Runs to January 4, 10am Pacific",
+   "link": "steam-replay-2026-live-winter-sale-december-17-steam-awards-hall-of-fame"
+  },
+  {
+   "date": "2027-01-07",
+   "title": "Metroid Ravenous Direct",
+   "platforms": "YouTube / Nintendo.com",
+   "note": "6am PT, about 15 minutes",
+   "link": "metroid-ravenous-nintendo-direct-january-7-2027-15-minutes"
   },
   {
    "date": "2027-01-14",
@@ -7350,16 +7616,12 @@
    "url": "https://godisageek.com/2026/10/forza-horizon-6-ps5-release-date/"
   },
   {
-   "name": "VGC (Halo: Campaign Evolved Firefight)",
-   "url": "https://www.videogameschronicle.com/news/halo-campaign-evolved-is-getting-a-free-co-op-pve-firefight-update-this-week/"
-  },
-  {
-   "name": "PC Gamer (Marathon Cryo Archive)",
-   "url": "https://www.pcgamer.com/games/fps/marathon-is-getting-pve-cryo-archive-later-this-month-and-a-new-map-in-march-next-year-this-ones-definitely-leaning-more-into-the-alien-and-weird/"
-  },
-  {
    "name": "Gematsu (Mega Man Anniversary Special)",
    "url": "https://gematsu.com/2026/12/mega-man-anniversary-special-broadcast-set-for-december-16"
+  },
+  {
+   "name": "Gematsu (Metroid Ravenous Direct)",
+   "url": "https://www.gematsu.com/2026/12/metroid-ravenous-direct-set-for-january-7-2027"
   }
  ]
 }
