@@ -1,7 +1,10 @@
 {
- "edition": "2026-12-17",
- "lead": "squadron-42-release-date-june-30-2027-pc-steam-vr-support",
- "leadCallout": null,
+ "edition": "2026-12-18",
+ "lead": "circana-november-2026-us-sales-record-7-14-billion-gta-vi-biggest-launch-ocarina-of-time",
+ "leadCallout": {
+  "big": "$7.14B",
+  "small": "US video game spending in November 2026, a record for the month, according to Circana"
+ },
  "articles": [
   {
    "slug": "gta-vi-first-day-sales-24-million-2-36-billion-sensor-tower",
@@ -7791,29 +7794,297 @@
      "url": "https://gamereactor.eu/1047-games-layoffs-buy-once-pledge-postmortem"
     }
    ]
+  },
+  {
+   "slug": "circana-november-2026-us-sales-record-7-14-billion-gta-vi-biggest-launch-ocarina-of-time",
+   "section": "industry",
+   "date": "2026-12-18",
+   "title": "GTA VI powers a record $7.14 billion November in the US as Circana crowns it the biggest launch ever",
+   "dek": "Circana says GTA VI is the largest US video game launch in dollar sales, while Zelda: Ocarina of Time debuted at No. 2 and Switch 2 led hardware.",
+   "facts": [
+    [
+     "Total US spending",
+     "$7.14 billion (up 31%)"
+    ],
+    [
+     "Previous November record",
+     "$6.97 billion (2020)"
+    ],
+    [
+     "No. 1 game",
+     "Grand Theft Auto VI"
+    ],
+    [
+     "No. 2 game",
+     "Zelda: Ocarina of Time"
+    ],
+    [
+     "Hardware spending",
+     "$1.1 billion (up 56%)"
+    ],
+    [
+     "Top console",
+     "Switch 2 (units and dollars)"
+    ]
+   ],
+   "body": "Grand Theft Auto VI is now the biggest video game launch in US history by dollar sales, according to Circana's November 2026 report released on December 17. Its launch month pushed total US spending on games to $7.14 billion, up 31% on last year and ahead of the previous November high of $6.97 billion, set in 2020.\nCircana says GTA VI is already the best-selling game life-to-date in dollars on both PS5 and Xbox Series, and it projects the game will finish as the best seller of 2026 despite launching on November 19.\n## The chart\nThe Legend of Zelda: Ocarina of Time, Nintendo's Switch 2 remake, debuted at No. 2. It is now the best-selling Switch 2 game in projected US dollar sales, passing Donkey Kong Bananza, which itself jumped from No. 34 back into the top 10. The November top 10:\n- 1. Grand Theft Auto VI\n- 2. The Legend of Zelda: Ocarina of Time\n- 3. Call of Duty: Modern Warfare 4\n- 4. NBA 2K27\n- 5. Madden NFL 27\n- 6. EA Sports FC 27\n- 7. Donkey Kong Bananza\n- 8. Nintendo Switch Sports Resort\n- 9. Grand Theft Auto V\n- 10. Star Wars: Galactic Racer\nAccording to Kotaku's report, the top two games accounted for more than 93% of top-10 sales, and Grand Theft Auto V also returned to the chart at a heavily discounted average price.\n## Hardware and spending\nHardware spending rose 56% to $1.1 billion. Switch 2 led in both units and dollars, followed by PS5 and Xbox Series. Software spending rose 27%, and accessory spending set a November record.\nCircana analyst Mat Piscatella cautioned that the record month rested heavily on two games, and that it is unclear how much it changes the wider market's problems.",
+   "sources": [
+    {
+     "name": "VGC",
+     "url": "https://www.videogameschronicle.com/news/gta-6-smashes-us-sales-records-fuelling-the-games-industrys-biggest-november-on-record/"
+    },
+    {
+     "name": "Kotaku",
+     "url": "https://kotaku.com/grand-theft-auto-6-was-the-biggest-video-game-launch-in-u-s-history-2001010026"
+    },
+    {
+     "name": "Nintendo Everything",
+     "url": "https://nintendoeverything.com/best-selling-games-in-the-u-s-for-november-2026-zelda-ocarina-of-time-has-massive-debut-donkey-kong-bananza-back-in-the-top-10/"
+    }
+   ]
+  },
+  {
+   "slug": "sony-ceo-totoki-no-rush-ps6-generational-transition-ps5-100-million-memory-costs",
+   "section": "news",
+   "date": "2026-12-18",
+   "title": "Sony CEO says there is no need to rush a PS6 while PS5 keeps selling",
+   "dek": "Hiroki Totoki told a Mizuho analyst that Sony doesn't need to aggressively push a generational transition, making a 2027 PS6 look unlikely.",
+   "facts": [
+    [
+     "Who",
+     "Sony CEO Hiroki Totoki"
+    ],
+    [
+     "Interviewer",
+     "Mizuho Securities analyst Yasuo Nakane"
+    ],
+    [
+     "PS5 sales",
+     "Over 100 million units"
+    ],
+    [
+     "PS6 status",
+     "Not officially announced"
+    ],
+    [
+     "Pressure point",
+     "Rising memory costs"
+    ]
+   ],
+   "body": "Sony is in no hurry to replace the PlayStation 5. In an investor interview with Mizuho Securities analyst Yasuo Nakane, posted on Sony's investor relations site, CEO Hiroki Totoki said the PS5 is doing very well and that Sony is not in a position where it has to aggressively push a generational transition.\nTotoki pointed out that customers kept buying the console even after past price increases, and that with an installed base now above 100 million units, Sony does not need to chase hardware penetration. He said the company will watch how prices and the market respond.\n## Memory squeeze\nThe comments come during an industry-wide memory shortage that has driven up component costs. Totoki said Sony has secured the memory it expects to need for the next fiscal year, but that higher costs will weigh on profitability. Kotaku notes the interview also covered Sony's plans to secure enough memory for future PlayStation hardware through 2028.\n## What it means for PS6\nSony has not announced the PS6. A report earlier this year suggested the console had at one point been targeting 2027, but Push Square and others read Totoki's remarks as making that timing unlikely.\n## On AI\nIn the same interview, Totoki said Sony may use AI to reduce costs, but argued that AI-made media tends to become similar and lose what makes it distinctive. He added that there is already an enormous amount of music, games, films and shows, so the value lies in the stories of the people who make them.",
+   "sources": [
+    {
+     "name": "Push Square",
+     "url": "https://www.pushsquare.com/news/2026/12/we-dont-need-to-push-a-generational-transition-ps6-in-2027-looking-unlikely-as-sony-ceo-speaks"
+    },
+    {
+     "name": "Kotaku",
+     "url": "https://kotaku.com/sony-ceo-says-ai-may-reduce-costs-but-the-company-wont-rely-on-the-tech-as-its-not-distinctive-and-theres-already-more-than-enough-content-2001010376"
+    }
+   ]
+  },
+  {
+   "slug": "ea-savvy-games-group-merge-savvy-entertainment-andrew-wilson-ceo-pif",
+   "section": "industry",
+   "date": "2026-12-18",
+   "title": "EA and Savvy Games Group will merge into Savvy Entertainment, led by Andrew Wilson",
+   "dek": "Saudi Arabia's PIF confirmed the combination of EA with the owner of Scopely and Pokémon Go. EA remains a brand, and the deal still needs regulatory approval.",
+   "facts": [
+    [
+     "New company",
+     "Savvy Entertainment"
+    ],
+    [
+     "CEO",
+     "Andrew Wilson"
+    ],
+    [
+     "CFO",
+     "Stuart Canfield"
+    ],
+    [
+     "Owner",
+     "Saudi Arabia's Public Investment Fund"
+    ],
+    [
+     "Status",
+     "Subject to regulatory approval"
+    ],
+    [
+     "Follows",
+     "$55 billion EA buyout"
+    ]
+   ],
+   "body": "Saudi Arabia's Public Investment Fund has confirmed it will merge Electronic Arts with Savvy Games Group to form a new company called Savvy Entertainment. The announcement on December 16 follows reports last week that the deal was close.\nEA CEO Andrew Wilson will run the combined business, and EA CFO Stuart Canfield keeps the same role, according to The National. EA continues as a brand within the group, also under Wilson. The merger still needs regulatory approval, and no closing date has been given.\n## What comes together\n- EA brings Battlefield, The Sims, Mass Effect and the EA Sports lineup.\n- Savvy owns Scopely, the Monopoly Go publisher that also took over Pokémon Go from Niantic, along with licensed games based on Star Trek, Monster Hunter and WWE.\n- Savvy has also held stakes in companies including Nintendo, Take-Two and Embracer, according to Kotaku.\n## Background\nA consortium led by PIF, with Silver Lake and Affinity Partners, completed its $55 billion takeover of EA in August. The buyout, the largest leveraged buyout on record, left the company carrying about $20 billion in debt. Former Savvy CEO Brian Ward stepped down after the EA purchase closed.\nPIF deputy governor Turqi Alnowaiser called the move a defining milestone for the fund's investments in entertainment and sports. The fund ties its games spending to Saudi Arabia's Vision 2030 plan to diversify the economy away from oil.",
+   "sources": [
+    {
+     "name": "The National",
+     "url": "https://www.thenationalnews.com/business/2026/12/16/saudi-arabias-pif-to-merge-ea-with-savvy-to-create-video-gaming-major/"
+    },
+    {
+     "name": "Kotaku",
+     "url": "https://kotaku.com/ea-will-merge-with-saudi-arabias-pif-backed-savvy-games-group-to-form-savvy-entertainment-2001009907"
+    },
+    {
+     "name": "Game Developer",
+     "url": "https://www.gamedeveloper.com/business/saudi-arabia-s-public-investment-fund-officially-merges-savvy-games-group-with-electronic-arts"
+    }
+   ]
+  },
+  {
+   "slug": "halo-studios-head-pierre-hintze-leaving-cj-cowan-joins-methodical-games",
+   "section": "industry",
+   "date": "2026-12-18",
+   "title": "Halo Studios head Pierre Hintze is leaving as a classic Halo veteran joins Methodical",
+   "dek": "Damon Conn and Angela Hession take over Halo Studios, while former Bungie cinematics lead CJ Cowan becomes narrative design director on Activision's next Halo.",
+   "facts": [
+    [
+     "Departing",
+     "Pierre Hintze, Halo Studios head"
+    ],
+    [
+     "New Halo Studios leads",
+     "Damon Conn and Angela Hession"
+    ],
+    [
+     "New hire",
+     "CJ Cowan, narrative design director"
+    ],
+    [
+     "Cowan's studio",
+     "Methodical Games"
+    ],
+    [
+     "First reported by",
+     "Variety"
+    ]
+   ],
+   "body": "Pierre Hintze, the head of Halo Studios, is leaving the company, according to a Variety report picked up by Game Developer, VGC and Insider Gaming. Hintze had worked on the Halo series for almost nine years.\nTwo veterans are stepping up to run the studio. Damon Conn, who has worked on Halo for about 13 years, including on Halo 5, Halo Infinite and Halo: Campaign Evolved, becomes executive producer. Angela Hession, who joined Halo Studios in 2025 after a long stint at Microsoft and a spell as Twitch's VP of trust and safety, becomes director of operations. Together they will lead support for existing Halo games.\n## Meanwhile, at Methodical\nHalo Studios is not making the next Halo. Earlier this month Activision acquired Methodical Games and put it in charge of the next mainline entry, with Xbox saying Halo Studios will continue rather than close.\nMethodical has now hired CJ Cowan as narrative design director. Cowan led cinematics on the Bungie-era games, working on Halo 2, Halo 3, Halo 3: ODST and Halo: Reach, and later worked on story development for Destiny.\nActivision describes Methodical as a purpose-built Halo team, separate from Call of Duty, made up of veterans from Halo, Titanfall, Gears of War, Destiny, Fortnite, Apex Legends and Call of Duty. No release window has been given for its game.",
+   "sources": [
+    {
+     "name": "Insider Gaming",
+     "url": "https://insider-gaming.com/halo-studios-and-methodical-games-make-major-leadership-changes/"
+    },
+    {
+     "name": "VGC",
+     "url": "https://www.videogameschronicle.com/news/original-halo-veteran-joins-activisions-new-halo-studio-for-franchise-revival/"
+    }
+   ]
+  },
+  {
+   "slug": "paradox-town-hall-ai-use-mandatory-refusing-has-consequences-report",
+   "section": "industry",
+   "date": "2026-12-18",
+   "title": "Paradox reportedly told staff AI use is mandatory and refusing has consequences",
+   "dek": "A town hall slide said opting out is no longer accepted, according to Vertical Slice. Paradox called some of the wording too aggressive but stands by the push.",
+   "facts": [
+    [
+     "Company",
+     "Paradox Interactive"
+    ],
+    [
+     "First reported by",
+     "Vertical Slice"
+    ],
+    [
+     "Slide wording",
+     "AI use mandatory; opting out not accepted"
+    ],
+    [
+     "Company response",
+     "Language was too aggressive"
+    ],
+    [
+     "Background",
+     "Crusader Kings 3 AI text controversy"
+    ]
+   ],
+   "body": "Paradox Interactive has told employees that using AI is no longer optional, according to a report from Vertical Slice covered by Kotaku. A slide shown at an internal town hall this week reportedly said staff should learn AI for their role and use it wherever it adds value, starting now. It also said opting out, or choosing not to build the skill, is no longer accepted, and that refusing has consequences.\nPer the report, Paradox's VP of data, analytics and AI defended the expectation on the company Slack, acknowledging the tone landed badly but saying the expectations stand. Kotaku reports some employees are worried they could be marked down in performance reviews without a record of using AI tools.\n## Paradox's response\nA Paradox spokesperson said some of the language in the presentation was unnecessarily aggressive and not appropriate. The company did not walk back the policy, saying teams have flexibility in how they try and adopt AI but that it expects staff to use it and have a plan for doing so.\n## Why it matters now\nThe report lands about a week after Paradox apologized for Crusader Kings 3's Silk and Silver DLC, which shipped with AI-assisted event text that players flagged for errors. The game's recent Steam reviews dropped sharply. Paradox Development Studio leadership has since said its studios use AI as a tool for tasks such as bug investigation and prototyping, while insisting great games come from human collaboration.",
+   "sources": [
+    {
+     "name": "Kotaku",
+     "url": "https://kotaku.com/report-crusader-kings-publisher-tells-employees-that-using-ai-is-no-longer-a-personal-choice-and-that-refusing-has-consequences-2001010382"
+    },
+    {
+     "name": "GamingOnLinux",
+     "url": "https://gamingonlinux.com/2026/12/paradox-interactive-confirm-theyre-all-in-on-ai-across-their-games-and-teams/"
+    }
+   ]
+  },
+  {
+   "slug": "myst-creator-rand-miller-retires-cyan-worlds-hannah-gamiel-ceo",
+   "section": "industry",
+   "date": "2026-12-18",
+   "title": "Myst co-creator Rand Miller retires as Cyan names Hannah Gamiel CEO",
+   "dek": "Miller is stepping down after nearly 40 years leading the studio he founded with his brother Robyn. Co-studio head Hannah Gamiel takes over.",
+   "facts": [
+    [
+     "Retiring",
+     "Rand Miller"
+    ],
+    [
+     "New CEO",
+     "Hannah Gamiel"
+    ],
+    [
+     "Studio",
+     "Cyan Worlds"
+    ],
+    [
+     "Founded with",
+     "Robyn Miller"
+    ],
+    [
+     "Best known for",
+     "Myst (1993), Riven"
+    ]
+   ],
+   "body": "Rand Miller is retiring from running Cyan Worlds, the studio behind Myst, after nearly 40 years at its head. Co-studio head Hannah Gamiel will become CEO while continuing to oversee day-to-day operations, according to Game Developer, which cited a report from Variety.\nMiller founded the company, originally just called Cyan, with his brother Robyn, and has led it ever since. Their 1993 puzzle adventure Myst became a defining PC game of the CD-ROM era and spent years as the best-selling PC title. The studio followed it with Riven and a long line of sequels, spin-offs and remakes.\n## The studio today\nIn recent years Cyan has focused on bringing its catalog to modern hardware and VR. It released a full remake of Myst in 2021 and a ground-up remake of Riven in 2024, alongside original projects such as Firmament.\nNo details have been shared about whether Miller will keep any role at the studio after he steps down.",
+   "sources": [
+    {
+     "name": "Game Developer",
+     "url": "https://www.gamedeveloper.com/business/myst-creator-rand-miller-retires-cyan-worlds-taps-new-ceo"
+    }
+   ]
+  },
+  {
+   "slug": "blackbird-interactive-union-cwa-canada-160-workers-hardspace-shipbreaker",
+   "section": "industry",
+   "date": "2026-12-18",
+   "title": "Hardspace: Shipbreaker studio Blackbird Interactive unionizes with CWA Canada",
+   "dek": "About 160 workers across three provinces formed a wall-to-wall union, and CEO Eric Torin has publicly welcomed it.",
+   "facts": [
+    [
+     "Studio",
+     "Blackbird Interactive"
+    ],
+    [
+     "Workers",
+     "About 160"
+    ],
+    [
+     "Union",
+     "CWA Canada Local 30223"
+    ],
+    [
+     "Certified by",
+     "Canada Industrial Relations Board"
+    ],
+    [
+     "Provinces",
+     "British Columbia, Ontario, Quebec"
+    ]
+   ],
+   "body": "Workers at Blackbird Interactive, the Canadian studio behind Hardspace: Shipbreaker, have unionized with CWA Canada. The union covers about 160 staff in British Columbia, Ontario and Quebec, according to Game Developer.\nIt is a wall-to-wall unit that includes QA, audio, engineering, art, design and production roles. The Canada Industrial Relations Board certified the union after a majority vote in early November, and the workers have joined CWA Canada Local 30223. Management and the union are now discussing a voluntary recognition agreement to reinforce the certification.\n## A friendly start\nCEO Eric Torin publicly welcomed the union and said he hopes for a productive working relationship, a contrast with the resistance seen at some other studios.\n## The studio\nBlackbird makes original games such as Hardspace: Shipbreaker and does co-development and contract work, including on Minecraft Legends and updates for Starfield. It bought back the Hardspace rights from Focus Entertainment in 2025 and has said several Hardspace projects are in development.\nThe vote adds to a wave of organizing in the games industry this year, which has included Activision QA testers ratifying their first contract and union drives at large studios.",
+   "sources": [
+    {
+     "name": "Game Developer",
+     "url": "https://www.gamedeveloper.com/pc/blackbird-interactive-unionizes-with-cwa-canada"
+    }
+   ]
   }
  ],
  "releases": [
-  {
-   "date": "2026-12-17",
-   "title": "Nioh 3: Bloody Insurrection",
-   "platforms": "PS5, PC",
-   "note": "Final DLC, moved up from February",
-   "link": "nioh-3-bloody-insurrection-dlc-december-17-xbox-january-28"
-  },
-  {
-   "date": "2026-12-17",
-   "title": "Steam Winter Sale",
-   "platforms": "PC (Steam)",
-   "note": "Runs to January 4, 10am Pacific",
-   "link": "steam-replay-2026-live-winter-sale-december-17-steam-awards-hall-of-fame"
-  },
-  {
-   "date": "2026-12-17",
-   "title": "Echo Generation 2",
-   "platforms": "Xbox Series X|S, PC",
-   "note": "Day one on Game Pass Premium"
-  },
   {
    "date": "2027-01-07",
    "title": "Metroid Ravenous Direct",
@@ -7864,13 +8135,28 @@
    "platforms": "PS5, Xbox Series X|S, PC",
    "note": "Series debut on Xbox, both DLCs included",
    "link": "nioh-3-bloody-insurrection-dlc-december-17-xbox-january-28"
+  },
+  {
+   "date": "2027-01-28",
+   "title": "Warhammer 40,000: Dark Heresy",
+   "platforms": "PS5, Xbox Series X|S, PC",
+   "note": "Owlcat's Warhammer CRPG"
+  },
+  {
+   "date": "2027-01-28",
+   "title": "Tropico 7",
+   "platforms": "PS5, Xbox Series X|S, Switch 2, PC",
+   "note": "City-building sequel"
+  },
+  {
+   "date": "2027-02-04",
+   "title": "Metro 2039",
+   "platforms": "PS5, Xbox Series X|S, PC",
+   "note": "Gone gold",
+   "link": "metro-2039-goes-gold-february-4-2027-ps5-xbox-series-pc"
   }
  ],
  "releaseSources": [
-  {
-   "name": "GamesRadar (Nioh 3)",
-   "url": "https://www.gamesradar.com/games/action/ahead-of-schedule-nioh-3-is-getting-its-second-dlc-next-month-and-the-action-series-is-finally-coming-to-xbox-in-january-after-almost-a-decade-of-playstation-exclusivity/"
-  },
   {
    "name": "Gematsu (Stranger Than Heaven)",
    "url": "https://www.gematsu.com/2026/06/stranger-than-heaven-launches-january-15-2027"
@@ -7878,10 +8164,6 @@
   {
    "name": "PlayStation Blog (Until Dawn 2)",
    "url": "https://blog.playstation.com/2026/09/03/until-dawn-2-launches-january-28/"
-  },
-  {
-   "name": "Outsider Gaming (Steam Winter Sale)",
-   "url": "https://outsidergaming.com/steam-winter-sale/"
   },
   {
    "name": "Gematsu (Danganronpa 2x2)",
@@ -7904,12 +8186,12 @@
    "url": "https://www.gematsu.com/2026/12/metroid-ravenous-direct-set-for-january-7-2027"
   },
   {
-   "name": "Pure Xbox (Echo Generation 2)",
-   "url": "https://www.purexbox.com/news/2026/12/11-xbox-games-are-releasing-today-plus-the-final-additions-to-xbox-game-pass-in-2026-december-17"
-  },
-  {
    "name": "Gematsu (Nioh 3 Complete Edition)",
    "url": "https://www.gematsu.com/2026/11/nioh-3-dlc-bloody-insurrection-launches-december-17-complete-edition-launches-january-28-2027"
+  },
+  {
+   "name": "Shacknews (2027 release calendar)",
+   "url": "https://www.shacknews.com/article/150148/2027-video-games"
   }
  ]
 }
