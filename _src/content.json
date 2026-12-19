@@ -1,10 +1,7 @@
 {
- "edition": "2026-12-18",
- "lead": "circana-november-2026-us-sales-record-7-14-billion-gta-vi-biggest-launch-ocarina-of-time",
- "leadCallout": {
-  "big": "$7.14B",
-  "small": "US video game spending in November 2026, a record for the month, according to Circana"
- },
+ "edition": "2026-12-19",
+ "lead": "007-first-light-sequel-in-development-io-interactive-amazon-mgm-patrick-gibson",
+ "leadCallout": null,
  "articles": [
   {
    "slug": "gta-vi-first-day-sales-24-million-2-36-billion-sensor-tower",
@@ -8082,9 +8079,284 @@
      "url": "https://www.gamedeveloper.com/pc/blackbird-interactive-unionizes-with-cwa-canada"
     }
    ]
+  },
+  {
+   "slug": "007-first-light-sequel-in-development-io-interactive-amazon-mgm-patrick-gibson",
+   "section": "news",
+   "date": "2026-12-19",
+   "title": "A 007 First Light sequel is in development at IO Interactive",
+   "dek": "IO Interactive and Amazon MGM Studios have confirmed a follow-up to the James Bond origin story, with Patrick Gibson returning as Bond. No platforms or release window yet.",
+   "facts": [
+    [
+     "Developer",
+     "IO Interactive"
+    ],
+    [
+     "Partner",
+     "Amazon MGM Studios"
+    ],
+    [
+     "Bond",
+     "Patrick Gibson returns, according to Game Informer"
+    ],
+    [
+     "First game sales",
+     "More than 5 million copies"
+    ],
+    [
+     "Release window",
+     "Not announced"
+    ]
+   ],
+   "body": "James Bond is getting a second mission. IO Interactive and Amazon MGM Studios announced on December 18 that a sequel to 007 First Light is now in development at the Copenhagen studio that made the original.\nThe joint press release offered few specifics. It says the new game will build on the first one's globe-trotting story, characters, set-pieces, gadgets and approach to play. IO Interactive CEO Hakan Abrak said the team is eager to show players where Bond's story goes next, and Amazon MGM Studios' Michelle Rothman described the sequel as the next chapter for fans.\n## What we know\n- IO Interactive is developing the sequel, with Amazon MGM Studios, which controls the Bond rights.\n- Patrick Gibson will return as the young Bond, according to Game Informer, citing comments Abrak made to IGN after the announcement.\n- No platforms, title or release window have been announced.\n## Why it happened\n007 First Light launched on May 27, 2026 on PS5, Xbox Series X|S and PC. It has become IO Interactive's fastest-selling game, passing five million copies in mid-December, and it earned four nominations at The Game Awards. Before launch, both IO Interactive and Amazon had said a sequel would depend on how players received the first game.\n## Still to come for the first game\nSupport for the original continues. The free You Only Live Once update arrived earlier this month, the Crown of the Aleph 00 Mission featuring Doja Cat is due in February 2027, and the Switch 2 version launches on March 18, 2027.",
+   "sources": [
+    {
+     "name": "Gematsu",
+     "url": "https://www.gematsu.com/2026/12/007-first-light-sequel-in-development"
+    },
+    {
+     "name": "Game Informer",
+     "url": "https://gameinformer.com/2026/12/18/007-first-light-is-officially-getting-a-sequel-from-io-interactive"
+    }
+   ]
+  },
+  {
+   "slug": "palworld-removed-epic-games-store-three-days-after-launch-fortnite-depresso-crossover-cancelled",
+   "section": "news",
+   "date": "2026-12-19",
+   "title": "Epic pulls Palworld from its store three days after launch and cancels the Fortnite Depresso crossover",
+   "dek": "Epic says it made a mistake on its end and can't deliver the promised Depresso outfit. Buyers get a refund and keep the game for free, and Palworld should return to the store soon.",
+   "facts": [
+    [
+     "Added to Epic",
+     "December 15, 2026, with the Side By Side update"
+    ],
+    [
+     "Removed",
+     "December 18, 2026"
+    ],
+    [
+     "Cancelled",
+     "Fortnite Depresso outfit and Palworld cosmetics"
+    ],
+    [
+     "Buyers",
+     "Refunded and gifted the game"
+    ],
+    [
+     "Return",
+     "Epic says soon; no date"
+    ]
+   ],
+   "body": "Palworld's stay on the Epic Games Store lasted just three days. Epic removed Pocketpair's creature-collecting survival game from sale on December 18 and cancelled a planned Fortnite crossover that was meant to come with it.\nPalworld arrived on Epic's store on December 15 alongside its Side By Side update. As part of the launch, Epic had promised a Fortnite outfit based on Depresso, one of the game's most recognizable Pals, plus an emote for people who bought Palworld on Epic. Other Palworld cosmetics were expected in the Fortnite Item Shop.\n## What Epic said\nIn a short statement, Epic took the blame, saying it had made an error on its side and could not deliver the Depresso outfit as promised. It did not say what went wrong. Epic says Palworld will return to its store soon.\n## What happens to buyers\n- Everyone who bought Palworld on the Epic Games Store will be refunded.\n- They will also have the game gifted to their library for free, so they will not have to pay again when it comes back.\nAccording to MMORPG.com, the refunds suggest the promised Fortnite items may never appear, since they were tied to Epic purchases.\n## Unanswered questions\nPocketpair has not commented publicly. Some fans have speculated that the use of AI in the crossover cosmetics, or a disagreement between the companies, was behind the reversal, but TheGamer notes that none of this has been confirmed.\nPalworld is also available on Steam, PS5 and Xbox Series X|S, where it is unaffected.",
+   "sources": [
+    {
+     "name": "TheGamer",
+     "url": "https://www.thegamer.com/palworld-fortnite-crossover-depresso-skin-canceled-removed-epic-games-store/"
+    },
+    {
+     "name": "MMORPG.com",
+     "url": "https://www.mmorpg.com/news/palworld-pulled-from-epic-games-store-days-after-launch-epic-cannot-deliver-promised-fortnite-collab-2000139528"
+    }
+   ]
+  },
+  {
+   "slug": "valve-blocks-third-party-steam-demo-events-replacing-cancelled-next-fest-build-review-backlog",
+   "section": "industry",
+   "date": "2026-12-19",
+   "title": "Valve won't approve third-party Steam demo events to replace the cancelled February Next Fest",
+   "dek": "Valve says demo-focused events would hit the same build review backlog that forced it to cancel Next Fest, and it has tightened its rules for third-party events.",
+   "facts": [
+    [
+     "Announced",
+     "December 18, 2026, on Steamworks"
+    ],
+    [
+     "Next Fest cancelled",
+     "November 30, 2026"
+    ],
+    [
+     "Rule",
+     "Demo-centered third-party events won't qualify"
+    ],
+    [
+     "Reason",
+     "Build review backlog"
+    ],
+    [
+     "Not affected",
+     "Off-Steam events such as Discovery Days"
+    ]
+   ],
+   "body": "Developers hoping to recreate February's Steam Next Fest on Steam itself have been told no. In a Steamworks announcement on December 18, Valve said it will not approve third-party events built mainly around demos.\nValve cancelled the February 2027 Next Fest on November 30, saying a surge in new games, demos, DLC and new Steam Direct partners had caused long delays in reviewing builds. After that, it received a wave of submissions for third-party demo events set around the same time. Valve says those events would run into the same build review process and backlog that led to the cancellation, so it will not accept them.\n## New rules for third-party events\nValve has also changed how it judges third-party events in general:\n- Events must be clearly built around a specific theme, genre or group of players.\n- They should overlap as little as possible with other events.\n- Featuring on the store will be decided by algorithmic matching between games and users, based on factors such as which games take part and how many are discounted.\n- Showcases and other events without discounts will still be reviewed for a featured slot.\nValve says the changes are part of a longer push to personalize promotions on Steam, including a more personalized Discounts and Events page. It also says it is making progress on build review times and onboarding new developers.\n## What it means\nThe decision applies to events hosted on Steam. Off-platform showcases are not covered, including Discovery Days, the curated demo event running on Player.gg from February 22 to March 1, 2027. The June 2027 Next Fest is still expected to go ahead.",
+   "sources": [
+    {
+     "name": "Inven Global",
+     "url": "https://www.invenglobal.com/articles/30233/valve-will-not-approve-third-party-steam-demo-events-to-replace-cancelled-next-fest"
+    }
+   ]
+  },
+  {
+   "slug": "rgg-studio-head-yokoyama-fine-if-female-fans-leave-abema-like-a-dragon",
+   "section": "industry",
+   "date": "2026-12-19",
+   "title": "RGG Studio head draws criticism after saying it would be fine if the series' female fans left",
+   "dek": "Masayoshi Yokoyama made the remark on a Japanese TV stream in November. Sega has not commented as Stranger Than Heaven nears its January 15 launch.",
+   "facts": [
+    [
+     "Who",
+     "Masayoshi Yokoyama, head of RGG Studio since 2021"
+    ],
+    [
+     "Where",
+     "ABEMA Prime, November 2026"
+    ],
+    [
+     "His estimate",
+     "About 40% of players are now women"
+    ],
+    [
+     "Sega response",
+     "None so far"
+    ],
+    [
+     "Next RGG game",
+     "Stranger Than Heaven, January 15, 2027"
+    ]
+   ],
+   "body": "Masayoshi Yokoyama, the head of Sega's RGG Studio, is facing criticism over comments he made about women who play the Like a Dragon series.\nThe remarks came during an appearance on ABEMA Prime, a Japanese streaming show, in November. They gained wider attention this week after The Nerd Stash translated them, and Kotaku had freelance translator James Galizio check the wording. Kotaku concluded that the translation is accurate.\n## What he said\nYokoyama said the original Yakuza had a male-to-female player ratio of about 99 to 1, and that women now make up roughly 40 percent of the audience, which he credited to protagonist Ichiban Kasuga. Game Informer notes these figures appear to be off-the-cuff estimates.\nAsked whether that shift had changed his approach, Yokoyama said he does not cater to female fans and that it would be fine if they all left, as long as men kept playing. According to Kotaku's translation, he added that his real worry was sales falling in general.\n## Context\nIn a 2024 Sega Sammy interview, Yokoyama had sounded more welcoming, saying he was grateful for the growing number of female players while insisting he would not change the games' content because of it.\nThe comments add to a difficult stretch for the studio. RGG's next major game, Stranger Than Heaven, launches on January 15, 2027, and has already drawn controversy for its use of late celebrities, including Tupac Shakur. The studio was also criticized this year for a casting decision in Yakuza Kiwami 3.\nGame Informer and Kotaku both contacted Sega for comment. Neither had received a response at the time of writing.",
+   "sources": [
+    {
+     "name": "Kotaku",
+     "url": "https://kotaku.com/the-head-of-the-like-a-dragon-series-is-totally-cool-if-all-us-women-left-the-fandom-as-long-as-men-replaced-us-2001010367"
+    },
+    {
+     "name": "Game Informer",
+     "url": "https://gameinformer.com/2026/12/17/rgg-studio-head-says-it-would-be-fine-if-female-fans-were-replaced-by-male-fans"
+    },
+    {
+     "name": "Game Developer",
+     "url": "https://www.gamedeveloper.com/marketing/-it-s-fine-if-they-all-leave-rgg-studio-head-dismisses-growing-female-fanbase-in-livestream-appearance"
+    }
+   ]
+  },
+  {
+   "slug": "legend-of-zelda-movie-direct-december-22-live-action-film-april-30-2027",
+   "section": "news",
+   "date": "2026-12-19",
+   "title": "Nintendo sets a Legend of Zelda movie Direct for December 22",
+   "dek": "The broadcast will give a first look at the live-action Zelda film, which opens in theaters on April 30, 2027. Nintendo says it will include no game news.",
+   "facts": [
+    [
+     "When",
+     "December 22, 6am PT / 9am ET / 2pm GMT"
+    ],
+    [
+     "Where",
+     "YouTube and Nintendo.com"
+    ],
+    [
+     "Content",
+     "First look at the live-action film"
+    ],
+    [
+     "Game news",
+     "None"
+    ],
+    [
+     "Film release",
+     "April 30, 2027"
+    ]
+   ],
+   "body": "Nintendo will hold a Direct dedicated to its live-action Legend of Zelda film on Monday, December 22.\nThe broadcast starts at 6am PT, 9am ET and 2pm GMT, and will stream on Nintendo's YouTube channels and Nintendo.com. Nintendo is billing it as a first look at the world of Zelda brought to life on screen. It has not said how long the presentation will run.\n## No games\nNintendo has been clear that the show will contain no game information, so anyone hoping for a new Zelda game or other Switch 2 announcements should keep expectations in check. The next game-focused broadcast on the calendar is the Metroid Ravenous Direct on January 7, 2027.\n## The film\nThe Legend of Zelda is a live-action film from Nintendo and Sony Pictures. It is set to open in theaters on April 30, 2027. The Direct will likely be the most substantial look at the film so far.\nThe Zelda film follows Nintendo's earlier move into movies with its animated Super Mario projects, and it is the first live-action film Nintendo has made from one of its own series.",
+   "sources": [
+    {
+     "name": "Gematsu",
+     "url": "https://www.gematsu.com/2026/12/the-legend-of-zelda-movie-direct-set-for-december-22"
+    }
+   ]
+  },
+  {
+   "slug": "outlast-movie-neon-red-barrels-roy-lee-jt-petty",
+   "section": "news",
+   "date": "2026-12-19",
+   "title": "Neon picks up the Outlast movie, with series writer JT Petty on script",
+   "dek": "The Exit 8 distributor has acquired worldwide rights to Red Barrels' horror series. Producer Roy Lee, who made Zach Cregger's Resident Evil film, remains attached.",
+   "facts": [
+    [
+     "Studio",
+     "Neon"
+    ],
+    [
+     "Producers",
+     "Roy Lee and Lucan Toh, with Red Barrels"
+    ],
+    [
+     "Writer",
+     "JT Petty"
+    ],
+    [
+     "Director",
+     "Not yet attached"
+    ],
+    [
+     "Previous home",
+     "Lionsgate, announced October 2024"
+    ]
+   ],
+   "body": "The Outlast film has a new home. Neon has acquired worldwide rights to a live-action adaptation of Red Barrels' survival horror series, Deadline reported on December 17.\nThe film will be produced by Roy Lee of Vertigo Entertainment and Lucan Toh of Two & Two Pictures, working with Red Barrels. JT Petty, who wrote the original Outlast and later games in the series, is writing the script. No director has been announced, and there is no release window yet.\n## A second attempt\nThis is not the first time Outlast has been headed for theaters. Red Barrels announced a film deal with Lionsgate in October 2024, with Lee and Petty already attached. That project has now moved to Neon.\n## Why Neon\nNeon has recent experience bringing an unusual horror game to the screen. It released the film adaptation of The Exit 8 earlier this year. Lee also produced Zach Cregger's Resident Evil film, which Deadline says has grossed more than $425 million worldwide, a sign of how much studios are now willing to bet on horror game adaptations.\nOutlast, first released in 2013, follows defenseless characters who can only run, hide and film what they see. Red Barrels' most recent game, The Outlast Trials, is a co-op spin-off. According to Inven Global, the series has reportedly passed 60 million players.\nNeither Neon nor Red Barrels had posted about the deal at the time of the report.",
+   "sources": [
+    {
+     "name": "Inven Global",
+     "url": "https://www.invenglobal.com/articles/30163/neon-is-making-a-live-action-outlast-film-with-series-writer-jt-petty-on-script"
+    }
+   ]
+  },
+  {
+   "slug": "persona-3-reload-tops-four-million-sales-atlus",
+   "section": "news",
+   "date": "2026-12-19",
+   "title": "Persona 3 Reload passes four million sales",
+   "dek": "Atlus says the remake has topped four million in shipments and digital sales worldwide, about a million more than it reported in June.",
+   "facts": [
+    [
+     "Sales",
+     "More than 4 million (shipments and digital)"
+    ],
+    [
+     "Previous milestone",
+     "3 million, reported June 25, 2026"
+    ],
+    [
+     "Original launch",
+     "February 2, 2024"
+    ],
+    [
+     "Switch 2",
+     "October 23, 2025"
+    ],
+    [
+     "Platforms",
+     "PS5, PS4, Xbox Series X|S, Xbox One, PC, Switch 2"
+    ]
+   ],
+   "body": "Persona 3 Reload has now passed four million copies worldwide, Atlus announced on December 18. The figure combines physical shipments and digital sales.\nAtlus last updated the total on June 25, 2026, when the remake had reached three million. That means it has added roughly a million sales in the past six months, nearly three years after launch.\n## A long tail\nPersona 3 Reload first launched on February 2, 2024 on PS5, PS4, Xbox Series X|S, Xbox One and PC, and was also available on Game Pass. A Switch 2 version followed on October 23, 2025, giving the game a fresh audience on Nintendo's new console.\nThe remake rebuilds the 2006 RPG with updated visuals, quality-of-life changes, new scenes and more voice acting, while keeping the original's mix of school life and dungeon crawling.\n## What's next for Atlus\nThe milestone lands as Atlus prepares more remakes. Persona 4 Revival is scheduled for May 20, 2027, including on Switch 2, which Atlus recently said it nearly cancelled.",
+   "sources": [
+    {
+     "name": "Gematsu",
+     "url": "https://www.gematsu.com/2026/12/persona-3-reload-shipments-and-digital-sales-top-four-million"
+    }
+   ]
   }
  ],
  "releases": [
+  {
+   "date": "2026-12-22",
+   "title": "The Legend of Zelda (Movie) Direct",
+   "platforms": "YouTube / Nintendo.com",
+   "note": "6am PT; first look at the film, no game news",
+   "link": "legend-of-zelda-movie-direct-december-22-live-action-film-april-30-2027"
+  },
   {
    "date": "2027-01-07",
    "title": "Metroid Ravenous Direct",
@@ -8192,6 +8464,10 @@
   {
    "name": "Shacknews (2027 release calendar)",
    "url": "https://www.shacknews.com/article/150148/2027-video-games"
+  },
+  {
+   "name": "Gematsu (Zelda movie Direct)",
+   "url": "https://www.gematsu.com/2026/12/the-legend-of-zelda-movie-direct-set-for-december-22"
   }
  ]
 }
