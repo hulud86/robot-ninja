@@ -1,7 +1,10 @@
 {
-  "edition": "2026-12-20",
-  "lead": "halo-movie-warcraft-tv-series-skydance-xbox-jonathan-nolan-lisa-joy",
-  "leadCallout": null,
+  "edition": "2026-12-21",
+  "lead": "megabonk-developer-vedinad-revealed-youtuber-danidev-four-million-sales",
+  "leadCallout": {
+    "big": "4M",
+    "small": "Megabonk copies sold, according to Dani's reveal video"
+  },
   "articles": [
     {
       "slug": "gta-vi-first-day-sales-24-million-2-36-billion-sensor-tower",
@@ -8587,6 +8590,282 @@
           "url": "https://nintendoeverything.com/famitsu-sales-12-7-26-12-13-26-first-week-sales-revealed-for-professor-layton-and-the-new-world-of-steam/"
         }
       ]
+    },
+    {
+      "slug": "megabonk-developer-vedinad-revealed-youtuber-danidev-four-million-sales",
+      "section": "news",
+      "date": "2026-12-21",
+      "title": "Megabonk's anonymous developer was YouTuber Dani all along",
+      "dek": "Dani, the YouTuber behind Muck and Crab Game, says he secretly made 2025's surprise roguelike hit under the name vedinad to prove his games can sell without his audience.",
+      "facts": [
+        [
+          "Game",
+          "Megabonk (PC, Steam)"
+        ],
+        [
+          "Launched",
+          "September 18, 2025"
+        ],
+        [
+          "Developer alias",
+          "vedinad, \"DaniDev\" spelled backwards"
+        ],
+        [
+          "Reveal",
+          "YouTube video posted December 18, 2026"
+        ],
+        [
+          "Sales",
+          "1 million in two weeks; 4 million listed in the video description"
+        ],
+        [
+          "Next for the game",
+          "Multiplayer, Dani says"
+        ]
+      ],
+      "body": "One of gaming's longest-running indie mysteries is over. Dani, the YouTuber and developer behind Muck and Crab Game, has confirmed that he is vedinad, the supposedly unknown solo developer of the 3D action roguelike Megabonk.\nHe made the reveal in a roughly 40-minute video titled \"I Secretly Made a Viral Game,\" his first upload in about four years. According to Dexerto, the video, uploaded on December 18, had passed six million views by the following afternoon.\n## Why he hid it\nDani said he built Megabonk under a new identity to answer commenters who claimed his games only sold because of his large YouTube following. He set himself the challenge of making a hit without using that following at all. PC Gamer reports that he went as far as creating a separate persona and using a voice modulator to disguise his voice in vedinad's videos.\nFans had suspected the link for more than a year, since vedinad is \"DaniDev\" written backwards. The theory spread further in November 2025, when vedinad withdrew Megabonk from The Game Awards' Best Debut Indie category on the grounds that it was not his first game. In the video, Dani said Geoff Keighley's post about the withdrawal made the speculation much worse.\n## How big it got\n- Megabonk launched on Steam on September 18, 2025.\n- Dani said it sold a million copies in its first two weeks and two million within a month.\n- The video's description now puts the total at four million, according to Dexerto.\n- He said multiplayer is the next major addition he is planning.\nDani also told viewers who cannot afford the game that they have his permission to pirate it. Megabonk is currently discounted in the Steam winter sale.\n## Background\nDani went quiet in 2022 amid pressure around Karlson, a shooter he had shown on his channel that has still not been released.",
+      "sources": [
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/roguelike/megabonks-secretive-creator-revealed-to-be-youtuber-danidev-who-made-the-action-roguelike-to-prove-that-his-games-arent-popular-because-he-is/"
+        },
+        {
+          "name": "Dexerto",
+          "url": "https://www.dexerto.com/gaming/youtuber-dani-returns-after-four-years-to-reveal-he-made-megabonk-and-encourages-fans-to-pirate-it-3438194/"
+        }
+      ]
+    },
+    {
+      "slug": "helldivers-2-stratagem-bouncing-hellpod-steering-rework-february-2027",
+      "section": "news",
+      "date": "2026-12-21",
+      "title": "Helldivers 2 will stop bouncing stratagems and free up hellpod steering in February",
+      "dek": "Arrowhead is reworking two launch-era systems that turned dense maps into invisible walls. Stratagems that land in a bad spot will now fail with an explanation and refund the cooldown.",
+      "facts": [
+        [
+          "Game",
+          "Helldivers 2"
+        ],
+        [
+          "Developer",
+          "Arrowhead Game Studios"
+        ],
+        [
+          "Change",
+          "Rework of stratagem bouncing and hellpod steering"
+        ],
+        [
+          "Timing",
+          "February 2027 update (window, not a date)"
+        ],
+        [
+          "Announced",
+          "December 2026 developer blog, December 17"
+        ]
+      ],
+      "body": "Arrowhead Game Studios has laid out how it plans to fix two of the most common complaints in Helldivers 2: stratagem beacons that bounce away from where they were thrown, and hellpods that refuse to steer where players want them to land.\nIn its December developer blog, the studio explained that neither behavior is a bug in the usual sense. Both are restrictions built before the game's February 2024 launch to keep drops from blocking objectives and terminals, and to stop support weapons from landing somewhere players could never reach.\n## Why it broke down\nEvery object on a map carries its own no-landing zone. As later maps such as megacities and megafactories packed in more objects, those zones began overlapping into invisible barriers. Arrowhead said simply switching the systems off brought the original problems back, so it is rebuilding them instead.\n## What changes\nAccording to Gamereactor's summary of the blog:\n- Hellpods can be steered for the entire descent.\n- Thrown stratagem balls should bounce about 60 percent less.\n- If a beacon lands somewhere invalid, the stratagem fails, the ball flashes yellow, an on-screen message explains why, and the cooldown resets so it can be thrown again immediately.\n- The Super Destroyer's repositioning delay drops from more than 15 seconds to at most 2.5 seconds.\n- Supply pods are pushed aside instead of landing on terminals and valves, and reinforcements spawn closer to the beacon.\n- Climbing limits are loosened, but enemies will call in air reinforcements if players camp on unreachable high ground for too long.\n## When\nThe changes are targeted for an update in February 2027. Arrowhead says the work is still in testing and that an exact date will come closer to release.",
+      "sources": [
+        {
+          "name": "Gamereactor",
+          "url": "https://www.gamereactor.eu/helldivers-2-stratagem-hellpod-rework-february-2027/"
+        },
+        {
+          "name": "Steam (Helldivers 2 developer blog)",
+          "url": "https://store.steampowered.com/news/app/553850/view/435323919973482938"
+        }
+      ]
+    },
+    {
+      "slug": "ken-levine-not-meaningfully-involved-bioshock-remake-half-hour-2k-call",
+      "section": "news",
+      "date": "2026-12-21",
+      "title": "Ken Levine says he is not meaningfully involved in the BioShock remake",
+      "dek": "BioShock's creator says 2K spoke to him for about half an hour about what he would fix, but he has no real role in the 2028 remake from Certain Affinity and Lightkeeper.",
+      "facts": [
+        [
+          "Who",
+          "Ken Levine, creator of BioShock"
+        ],
+        [
+          "Interview",
+          "IGN"
+        ],
+        [
+          "His input",
+          "One roughly 30-minute call with 2K"
+        ],
+        [
+          "Remake developers",
+          "Certain Affinity and Lightkeeper"
+        ],
+        [
+          "Remake release",
+          "Scheduled for 2028"
+        ],
+        [
+          "Levine's next game",
+          "Judas, aiming for 2027"
+        ]
+      ],
+      "body": "BioShock's original creative director has distanced himself from the series' upcoming remake. In an interview with IGN, Ken Levine said he is not meaningfully involved with the project, though he added that he is looking forward to playing it.\nThe remake was announced at The Game Awards earlier this month alongside BioShock: Memento Mori, and 2K has described it as a complete ground-up rebuild. It is being made by Certain Affinity and Lightkeeper, the studio led by Rod Fergusson, and is currently scheduled for 2028.\n## A half-hour conversation\nFergusson has said one of the remake's starting points was asking Levine what he wished he had done better in the original. Levine's account suggests that input was limited. According to PC Gamer and Destructoid, he said he did not talk to Fergusson directly. Instead, he had a call of about half an hour with people at 2K who asked what he might fix, and he said that level of contact does not really amount to being involved.\n## Relaxed about remakes\nLevine said he is generally comfortable with remakes because players can decide for themselves whether to buy them. He praised recent remakes of Thief and System Shock for making older games easier to approach.\nHe did object to what he saw as a lack of credit for original developer Looking Glass on the Thief remake's Steam page. PC Gamer notes that the page does credit Looking Glass. The outlet also found that the BioShock remake's own Steam listing does not name Irrational Games, 2K Boston or 2K Australia, the studios behind the 2007 original.\n## What Levine is working on\nLevine's own studio is making Judas, a first-person shooter often described as a spiritual successor to BioShock. It is aiming to launch in 2027, and was the real subject of a cryptic marketing campaign that ran around The Game Awards.",
+      "sources": [
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out/"
+        },
+        {
+          "name": "Destructoid",
+          "url": "https://www.destructoid.com/ken-levine-is-not-meaningfully-involved-with-bioshock-remake/"
+        }
+      ]
+    },
+    {
+      "slug": "io-interactive-hakan-abrak-zero-ai-007-first-light-testing-ai-workflows",
+      "section": "industry",
+      "date": "2026-12-21",
+      "title": "IO Interactive says 007 First Light used no AI, but it is testing AI for workflows",
+      "dek": "CEO Hakan Abrak told IGN the Bond game was made without AI, while the Hitman studio researches ways to speed up some production work with a human in charge.",
+      "facts": [
+        [
+          "Studio",
+          "IO Interactive (Copenhagen)"
+        ],
+        [
+          "Who",
+          "CEO Hakan Abrak"
+        ],
+        [
+          "Said to",
+          "IGN"
+        ],
+        [
+          "007 First Light",
+          "No AI used, according to Abrak"
+        ],
+        [
+          "Now",
+          "Researching AI to boost some workflows"
+        ]
+      ],
+      "body": "IO Interactive, the studio behind Hitman and 007 First Light, has become the latest major developer to describe where it stands on generative AI.\nSpeaking to IGN after the announcement of a 007 First Light sequel, CEO Hakan Abrak said no AI was used to make the first Bond game. He also said the studio is now researching a number of workflows to see where AI tools could make some work more efficient.\n## The studio's line\nAccording to Kotaku, Abrak framed any future use around keeping people at the center of the work, saying it matters that IOI's games are made with a human heart. He did not say which tasks or tools the studio is testing, or whether any of them would be used on the sequel.\n## Why it matters\nThe comments land in a tense month for AI in games. Kotaku points to Crusader Kings 3 being review-bombed on Steam after an update with AI-written errors, and to Valve calling off February's Steam Next Fest after a flood of low-effort submissions. Paradox staff were also reportedly told this month that refusing to use AI could have consequences.\nIOI is in a strong position as it weighs those choices. 007 First Light is its fastest-selling game, passing five million copies this month, and the sequel is being developed in Copenhagen with Amazon MGM Studios. No platforms or release window have been announced for it.",
+      "sources": [
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/io-interactive-says-everything-we-do-is-with-a-soul-as-it-explores-using-ai-to-boost-some-workflows-2001010740"
+        }
+      ]
+    },
+    {
+      "slug": "gungrave-gore-blood-heat-release-date-march-25-2027-ps5-xbox-pc",
+      "section": "news",
+      "date": "2026-12-21",
+      "title": "Gungrave G.O.R.E: Blood Heat launches March 25, 2027",
+      "dek": "Studio IGGYMOB's Unreal Engine 5 rebuild of its 2022 shooter adds 360-degree movement, a new combat system and a new Beyond the Grave designed by Trigun creator Yasuhiro Nightow.",
+      "facts": [
+        [
+          "Release date",
+          "March 25, 2027"
+        ],
+        [
+          "Platforms",
+          "PS5, Xbox Series X|S, PC (Steam, Microsoft Store)"
+        ],
+        [
+          "Developer",
+          "Studio IGGYMOB"
+        ],
+        [
+          "Japan and Asia",
+          "Co-published by Sega, with a physical PS5 edition"
+        ],
+        [
+          "Engine",
+          "Unreal Engine 5"
+        ]
+      ],
+      "body": "Gungrave G.O.R.E: Blood Heat has a release date. Studio IGGYMOB's rebuilt version of its 2022 action game will launch on March 25, 2027 for PS5, Xbox Series X|S and PC, according to Gematsu.\nBlood Heat was announced in September 2025 as a full remake of Gungrave G.O.R.E rather than a remaster. The original received a lukewarm response, and the new version reworks how the game plays as well as how it looks.\n## What is new\n- Rebuilt in Unreal Engine 5, with upgraded characters, effects and cutscenes.\n- A new combat system and expanded movement, including a switch from eight-direction to full 360-degree controls.\n- Smarter, more varied enemies and more interaction with stages and objects.\n- New characters, including a new version of the hero Beyond the Grave designed by Yasuhiro Nightow, the Trigun creator who designed the series' original characters.\n## Where to get it\nOn PC it will be sold through both Steam and the Microsoft Store. Sega is co-publishing the game in Japan and Asia, where it will also get a physical PS5 release. Pricing and editions for other regions have not been announced.",
+      "sources": [
+        {
+          "name": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/gungrave-gore-blood-heat-launches-march-25-2027"
+        }
+      ]
+    },
+    {
+      "slug": "queens-domain-sells-500000-copies-freshly-baked-games-metroidvania",
+      "section": "news",
+      "date": "2026-12-21",
+      "title": "Two-person metroidvania Queen's Domain passes 500,000 sales",
+      "dek": "Freshly Baked Games' retro-styled adventure hit the milestone about two months after its October launch on Steam.",
+      "facts": [
+        [
+          "Game",
+          "Queen's Domain"
+        ],
+        [
+          "Developer",
+          "Freshly Baked Games (two people)"
+        ],
+        [
+          "Platform",
+          "PC (Steam)"
+        ],
+        [
+          "Launched",
+          "End of October 2026"
+        ],
+        [
+          "Sales",
+          "500,000 copies, per the developer"
+        ],
+        [
+          "Sale price",
+          "$16 until January 4"
+        ]
+      ],
+      "body": "Queen's Domain, a lo-fi metroidvania made by a team of two, has sold half a million copies. Developer Freshly Baked Games announced the milestone in a post on Steam, PC Gamer reports.\nThe game launched on Steam at the end of October. PC Gamer describes it as a lo-fi throwback to classic action RPGs and metroidvanias, and it has become one of the year's quieter indie success stories.\n## Reception\nPC Gamer has named it 2026's best metroidvania, and its review singled out the game's sense of old-fashioned adventure. That is notable in a year when Hollow Knight: Silksong was still drawing attention, including with its free Sea of Sorrow expansion this month.\n## Why the number matters\nFor a studio of two, half a million copies is a significant result, especially after Steam posted its first-ever November revenue drop, according to estimates from Alinea Analytics, as GTA VI drew players to consoles. The milestone follows other strong indie showings in December, including Poncle's surprise release of Vampire Party.\nQueen's Domain is discounted to $16 in the Steam winter sale until January 4.",
+      "sources": [
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/rpg/queens-domain-2026s-best-metroidvania-has-sold-half-a-million-copies/"
+        }
+      ]
+    },
+    {
+      "slug": "soulcalibur-30th-anniversary-logo-soul-edge-bandai-namco",
+      "section": "news",
+      "date": "2026-12-21",
+      "title": "Bandai Namco starts Soulcalibur's 30th anniversary with a new logo",
+      "dek": "The weapon-based fighting series marks 30 years since Soul Edge reached PlayStation in Japan. No new game has been announced, and Soulcalibur VI remains the latest entry.",
+      "facts": [
+        [
+          "Series",
+          "Soulcalibur"
+        ],
+        [
+          "Milestone",
+          "30 years since Soul Edge (Soul Blade) on PlayStation in Japan"
+        ],
+        [
+          "Original console release",
+          "December 20, 1996"
+        ],
+        [
+          "Announced",
+          "Anniversary logo and slogan on social media"
+        ],
+        [
+          "Latest game",
+          "Soulcalibur VI (2018)"
+        ]
+      ],
+      "body": "Bandai Namco has begun celebrating 30 years of Soulcalibur. The publisher shared an official anniversary logo on social media under the slogan \"The Legend Will Never Die,\" Nintendo Life reports.\nThe date marks the anniversary of Soul Edge, known as Soul Blade outside Japan, arriving on the original PlayStation in Japan on December 20, 1996. The weapon-based 3D fighter started in arcades, and its sequel, Soulcalibur, gave the series its lasting name.\n## Where the series stands\nThere have been six main entries. The most recent, Soulcalibur VI, came out in 2018 and has not had a successor. Soulcalibur II is currently playable through the Nintendo Switch Online classics service.\n## What to expect\nBandai Namco has not said what else it has planned for the anniversary, and the post did not tease a new game. Long-running rumors about remasters of the older entries remain unconfirmed. Anniversaries often come with announcements, but for now the logo is all that has been shown.\nThe celebration comes during a busy period for fighting games. Injustice 3 and Avatar Legends: The Fighting Game are among the genre's major new releases and reveals of recent months.",
+      "sources": [
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/soulcaliburs-30th-anniversary-begins-with-official-logo-reveal"
+        }
+      ]
     }
   ],
   "releases": [
@@ -8656,9 +8935,9 @@
     },
     {
       "date": "2027-01-28",
-      "title": "Tropico 7",
-      "platforms": "PS5, Xbox Series X|S, Switch 2, PC",
-      "note": "City-building sequel"
+      "title": "Fate/Extra Record",
+      "platforms": "PS5, Switch 2, PS4, Switch, PC",
+      "note": "Remake of the 2010 PSP RPG; demo out now"
     },
     {
       "date": "2027-02-04",
@@ -8708,6 +8987,10 @@
     {
       "name": "Gematsu (Zelda movie Direct)",
       "url": "https://www.gematsu.com/2026/12/the-legend-of-zelda-movie-direct-set-for-december-22"
+    },
+    {
+      "name": "Gematsu (Fate/Extra Record)",
+      "url": "https://gematsu.com/2026/09/fate-extra-record-launches-january-28-2027-for-ps5-switch-2-ps4-switch-and-pc"
     }
   ]
 }
