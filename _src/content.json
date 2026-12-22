@@ -1,10 +1,7 @@
 {
-  "edition": "2026-12-21",
-  "lead": "megabonk-developer-vedinad-revealed-youtuber-danidev-four-million-sales",
-  "leadCallout": {
-    "big": "4M",
-    "small": "Megabonk copies sold, according to Dani's reveal video"
-  },
+  "edition": "2026-12-22",
+  "lead": "legend-of-zelda-movie-first-trailer-nintendo-direct-ganondorf-uli-latukefu",
+  "leadCallout": null,
   "articles": [
     {
       "slug": "gta-vi-first-day-sales-24-million-2-36-billion-sensor-tower",
@@ -8271,13 +8268,14 @@
           "April 30, 2027"
         ]
       ],
-      "body": "Nintendo will hold a Direct dedicated to its live-action Legend of Zelda film on Monday, December 22.\nThe broadcast starts at 6am PT, 9am ET and 2pm GMT, and will stream on Nintendo's YouTube channels and Nintendo.com. Nintendo is billing it as a first look at the world of Zelda brought to life on screen. It has not said how long the presentation will run.\n## No games\nNintendo has been clear that the show will contain no game information, so anyone hoping for a new Zelda game or other Switch 2 announcements should keep expectations in check. The next game-focused broadcast on the calendar is the Metroid Ravenous Direct on January 7, 2027.\n## The film\nThe Legend of Zelda is a live-action film from Nintendo and Sony Pictures. It is set to open in theaters on April 30, 2027. The Direct will likely be the most substantial look at the film so far.\nThe Zelda film follows Nintendo's earlier move into movies with its animated Super Mario projects, and it is the first live-action film Nintendo has made from one of its own series.",
+      "body": "Nintendo will hold a Direct dedicated to its live-action Legend of Zelda film on Tuesday, December 22.\nThe broadcast starts at 6am PT, 9am ET and 2pm GMT, and will stream on Nintendo's YouTube channels and Nintendo.com. Nintendo is billing it as a first look at the world of Zelda brought to life on screen. It has not said how long the presentation will run.\n## No games\nNintendo has been clear that the show will contain no game information, so anyone hoping for a new Zelda game or other Switch 2 announcements should keep expectations in check. The next game-focused broadcast on the calendar is the Metroid Ravenous Direct on January 7, 2027.\n## The film\nThe Legend of Zelda is a live-action film from Nintendo and Sony Pictures. It is set to open in theaters on April 30, 2027. The Direct will likely be the most substantial look at the film so far.\nThe Zelda film follows Nintendo's earlier move into movies with its animated Super Mario projects, and it is the first live-action film Nintendo has made from one of its own series.",
       "sources": [
         {
           "name": "Gematsu",
           "url": "https://www.gematsu.com/2026/12/the-legend-of-zelda-movie-direct-set-for-december-22"
         }
-      ]
+      ],
+      "updated": "2026-12-22"
     },
     {
       "slug": "outlast-movie-neon-red-barrels-roy-lee-jt-petty",
@@ -8866,15 +8864,303 @@
           "url": "https://www.nintendolife.com/news/2026/12/soulcaliburs-30th-anniversary-begins-with-official-logo-reveal"
         }
       ]
+    },
+    {
+      "slug": "destiny-rising-shutting-down-february-21-2027-netease-season-of-afterglow",
+      "section": "news",
+      "date": "2026-12-22",
+      "title": "Destiny: Rising is shutting down on February 21, 2027, less than 18 months after launch",
+      "dek": "NetEase's mobile Destiny spinoff has stopped taking new players and purchases. One last season, Season of Afterglow, arrives on December 24 before the servers go dark.",
+      "facts": [
+        [
+          "Developer",
+          "NetEase Games, under license from Bungie"
+        ],
+        [
+          "Platforms",
+          "iOS and Android"
+        ],
+        [
+          "Launched",
+          "August 28, 2025"
+        ],
+        [
+          "Sign-ups and purchases",
+          "Closed December 20, 10pm PT"
+        ],
+        [
+          "Final season",
+          "Season of Afterglow, December 24"
+        ],
+        [
+          "Servers off",
+          "February 21, 2027, 11pm PT"
+        ]
+      ],
+      "body": "NetEase is ending service for Destiny: Rising, its free-to-play mobile shooter set in Bungie's Destiny universe. The servers will shut down for good at 11pm PT on February 21, 2027.\nThe news arrived through an in-game end-of-service notice that players began sharing over the weekend. The first stage has already taken effect: since 10pm PT on December 20, new account registrations and in-game currency top-ups have been switched off, and the game has been pulled from the App Store and Google Play for new downloads.\n## One last season\nExisting players still have a couple of months left. After maintenance on December 24, the game's seventh and final season, Season of Afterglow, goes live. According to Notebookcheck, it will be the last content update before the shutdown.\nThe notice does not mention refunds for money already spent, and NetEase has not given a public reason for the closure.\n## A short run\nDestiny: Rising launched worldwide on iOS and Android on August 28, 2025, after more than 10 million pre-registrations. It was an alternate-timeline take on Destiny built by NetEase, with Bungie licensing the series rather than developing the game.\nThird-party estimates suggest the game never kept its early momentum. Market tracker AppMagic puts its lifetime player spending at roughly $14 million, according to Notebookcheck, with a large share of that coming in the first full month. Earlier reports this year said its revenue and downloads had fallen sharply from the launch peak.\nThe closure is another blow for licensed live-service games on mobile, and it leaves Bungie's own Destiny 2 and Marathon as the main ways to play in the studio's worlds.",
+      "sources": [
+        {
+          "name": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/Destiny-Rising-ends-service-in-February-2027-after-final-season.1485406.0.html"
+        },
+        {
+          "name": "This Week in Videogames",
+          "url": "https://thisweekinvideogames.com/news/destiny-rising-shutting-down-in-february-2027/"
+        }
+      ]
+    },
+    {
+      "slug": "judge-dismisses-ps5-tariff-refund-lawsuit-sony-charles-breyer",
+      "section": "industry",
+      "date": "2026-12-22",
+      "title": "Judge dismisses lawsuit seeking PS5 buyers' share of Sony's tariff refunds",
+      "dek": "The suit argued Sony should pass on tariff refunds to people who paid higher PS5 prices. A federal judge disagreed, but the plaintiffs can file an amended complaint.",
+      "facts": [
+        [
+          "Plaintiffs",
+          "Amorey Walker and Bryce Foster-Quarles"
+        ],
+        [
+          "Judge",
+          "Charles Breyer"
+        ],
+        [
+          "Filed",
+          "May 2026"
+        ],
+        [
+          "Ruling",
+          "Sony's motion to dismiss granted"
+        ],
+        [
+          "Next step",
+          "Plaintiffs have 45 days to amend"
+        ]
+      ],
+      "body": "A US federal judge has thrown out a proposed class action that tried to make Sony share its tariff refunds with people who bought a PlayStation 5 after the company's 2025 price rise. Game File first reported the ruling.\n## The case\nSony raised PS5 prices in the United States in August 2025, pointing to tariffs on imported goods. In February 2026, the US Supreme Court ruled those tariffs unlawful, and a scheme was set up to refund importers.\nPlaintiffs Amorey Walker and Bryce Foster-Quarles sued in May, arguing that Sony was collecting twice: once from customers through higher prices and again through the refunds. They asked the court to make Sony pass the money on to console buyers.\n## Why it was dismissed\nJudge Charles Breyer granted Sony's motion to dismiss. According to Game File's reporting, as summarized by This Week in Videogames, he found that:\n- the tariff refunds were owed to importers, not to shoppers;\n- Sony's terms of sale said nothing about tariff-related price changes or refunds, so there was no breach of contract;\n- the plaintiffs offered no comparable cases or legal authority to support their theory.\nBreyer also agreed with Sony that accepting the argument could open the door to similar claims over tax rebates or currency swings.\nThe plaintiffs have 45 days to file an amended complaint, so the case may not be over.\n## Not just Sony\nMicrosoft and Nintendo have faced similar suits and made similar arguments. Earlier this year, Nintendo's lawyers said buyers received what they paid for, and Microsoft argued there was nothing unjust about selling an Xbox at its advertised price. This is one of the first rulings in that wave of cases.",
+      "sources": [
+        {
+          "name": "This Week in Videogames",
+          "url": "https://thisweekinvideogames.com/news/judge-rules-to-dismiss-playstation-tariff-refund-lawsuit/"
+        },
+        {
+          "name": "Insider Gaming (background)",
+          "url": "https://insider-gaming.com/sony-microsoft-tariff-refunds-gamers-lawsuit/"
+        }
+      ]
+    },
+    {
+      "slug": "yokoyama-apologizes-female-fans-comments-rgg-studio-games-for-grown-men",
+      "section": "industry",
+      "date": "2026-12-22",
+      "title": "RGG Studio's Masayoshi Yokoyama apologizes over female fan comments, but says the series won't change",
+      "dek": "The Like a Dragon boss said parts of his remarks were taken out of context and that all fans are valued, while repeating that RGG makes games for grown men.",
+      "facts": [
+        [
+          "Who",
+          "Masayoshi Yokoyama, RGG Studio head"
+        ],
+        [
+          "Where",
+          "His personal X account, in Japanese"
+        ],
+        [
+          "Original remarks",
+          "ABEMA Prime, November 2026"
+        ],
+        [
+          "Next RGG game",
+          "Stranger Than Heaven, January 15, 2027"
+        ]
+      ],
+      "body": "Masayoshi Yokoyama, head of Sega's RGG Studio, has apologized after criticism of remarks he made about the Like a Dragon series' female players. The apology stops short of a change in direction.\nYokoyama posted the message in Japanese on his X account over the weekend. According to English translations reported by EGW and This Week in Videogames, he said a part of what he said on a show had caused a stir he didn't intend, and he apologized to anyone who was upset, especially longtime fans. He said parts of his comments had been taken out of context.\n## Same audience\nYokoyama also said fans of every gender and age are valued members of the community. But he restated the series' focus, saying in effect that RGG would keep making games that appeal to grown men, as it has for 20 years. He wrote the post while thanking fans for an award win.\n## The original comments\nThe controversy began with an appearance on the Japanese show ABEMA Prime in November. Yokoyama said women now make up about 40 percent of the series' audience, up from almost none when Yakuza launched in 2005. Asked if that changed his approach, he said it would be fine if those players left, as long as men took their place, and that his real worry was falling sales. The figures were not backed by any published data.\nReaction to the apology has been mixed. Some players on social media said it addressed how the remarks were received rather than the view behind them.\nThe timing is awkward for Sega. RGG's next game, the period crime drama Stranger Than Heaven, launches on January 15, 2027, and a prologue demo is already available on PS5 and Xbox Series X|S.",
+      "sources": [
+        {
+          "name": "EGW.News",
+          "url": "https://egw.news/gaming/news/39320/like-a-dragon-yokoyama-says-sorry-series-still-aim-MXp7ZRx37"
+        },
+        {
+          "name": "This Week in Videogames",
+          "url": "https://thisweekinvideogames.com/news/like-a-dragon-studio-boss-apologises-for-comments-about-female-players-says-studio-will-still-make-games-for-grown-men/"
+        }
+      ]
+    },
+    {
+      "slug": "mortal-shell-ii-sales-top-one-million-cold-symmetry-playstack",
+      "section": "news",
+      "date": "2026-12-22",
+      "title": "Mortal Shell II sales top one million about four months after launch",
+      "dek": "Cold Symmetry's soulslike sequel passed the milestone faster than the first game, which took about three years to reach the same mark.",
+      "facts": [
+        [
+          "Developer",
+          "Cold Symmetry"
+        ],
+        [
+          "Publisher",
+          "Playstack"
+        ],
+        [
+          "Platforms",
+          "PS5, Xbox Series X|S, PC"
+        ],
+        [
+          "Launched",
+          "August 20, 2026"
+        ],
+        [
+          "Sales",
+          "Over 1 million units"
+        ]
+      ],
+      "body": "Mortal Shell II has sold more than one million copies, publisher Playstack and developer Cold Symmetry announced on the game's official social accounts on December 21.\nThe soulslike action RPG launched on August 20 for PS5, Xbox Series X|S and PC, which puts the milestone at roughly four months. The companies did not share a more precise figure or a breakdown by platform.\n## A faster climb\nThe pace is a clear step up for the series. The original Mortal Shell, a smaller, tightly focused game released in 2020, crossed one million sales in September 2023, about three years after launch.\nThe sequel is a standalone follow-up with a larger open world that Gematsu notes is home to more than 60 dungeons. Cold Symmetry kept the first game's central idea, where the player takes over the bodies of fallen warriors, each with its own fighting style.\n## What's next\nNeither Cold Symmetry nor Playstack has announced DLC or a content roadmap for the game so far.",
+      "sources": [
+        {
+          "name": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/mortal-shell-ii-sales-top-one-million"
+        },
+        {
+          "name": "GoNintendo (first game's milestone)",
+          "url": "https://www.gonintendo.com/contents/25485-mortal-shell-hits-1-million-units-sold-special-90-off-sale-announced"
+        }
+      ]
+    },
+    {
+      "slug": "god-save-birmingham-devolver-digital-publisher-early-access-march-2027",
+      "section": "news",
+      "date": "2026-12-22",
+      "title": "Devolver Digital takes over publishing God Save Birmingham, with Early Access set for March 2027",
+      "dek": "Ocean Drive Studio's medieval zombie survival game was previously published by Kakao Games. It will launch in Early Access on Steam with online co-op.",
+      "facts": [
+        [
+          "Developer",
+          "Ocean Drive Studio"
+        ],
+        [
+          "New publisher",
+          "Devolver Digital"
+        ],
+        [
+          "Previous publisher",
+          "Kakao Games"
+        ],
+        [
+          "Platform",
+          "PC (Steam)"
+        ],
+        [
+          "Early Access",
+          "March 2027"
+        ]
+      ],
+      "body": "God Save Birmingham, the physics-heavy zombie survival game set in 14th-century England, has a new publisher. Devolver Digital will release the game, which was previously published by Kakao Games, according to an announcement covered by Gematsu on December 21.\nDeveloper Ocean Drive Studio is targeting an Early Access launch on Steam in March 2027. Devolver marked the news with a new announcement trailer.\n## What it is\nThe player is the only survivor in a medieval Birmingham overrun by the undead. Day to day, that means keeping up with food, clean water, warmth and shelter while avoiding or fighting zombies.\nPhysics plays a big part. Players can barricade doors with furniture, knock enemies over with barrels and improvise with what they find. Other systems track illness, mental state and skills that improve with use, and there is base building plus crafting for weapons, furniture and fixtures. Real landmarks such as the Bull Ring and St Martin's Church appear as explorable locations.\n## Co-op in Early Access\nOnline co-op is planned for the Early Access release. Ocean Drive has previously said Early Access will combine the story with the open sandbox rather than keep them separate.\nThe game first drew attention with gameplay trailers in 2024 and has since been shown at events including Gamescom and PAX West. Devolver's involvement gives it a higher profile ahead of launch, and the publisher has a history of backing unusual indie projects.",
+      "sources": [
+        {
+          "name": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/god-save-birmingham-to-be-published-by-devolver-digital"
+        },
+        {
+          "name": "Guided (co-op plans)",
+          "url": "https://guided.news/en/news/god-save-birmingham-is-getting-co-op-in-early-access-and-merging-its-story-with-the-sandbox/"
+        }
+      ]
+    },
+    {
+      "slug": "playstation-store-holiday-sale-2026-up-to-75-percent-off-until-january-20",
+      "section": "news",
+      "date": "2026-12-22",
+      "title": "PlayStation Store Holiday Sale is live with up to 75% off, running until January 20",
+      "dek": "Sony's month-long sale started December 21. Many of 2026's biggest PS5 games are discounted, though some deals end early.",
+      "facts": [
+        [
+          "Starts",
+          "December 21, 2026"
+        ],
+        [
+          "Ends",
+          "January 20, 2027, 11:59pm local"
+        ],
+        [
+          "Discounts",
+          "Up to 75% off"
+        ],
+        [
+          "Watch out",
+          "Some titles leave the sale early"
+        ]
+      ],
+      "body": "Sony's PlayStation Store Holiday Sale began on Monday, December 21, and runs until 11:59pm local time on Wednesday, January 20, 2027. The PlayStation Blog promises discounts of up to 75 percent on selected games.\nSony's announcement is light on specifics. It says the lineup varies by region and that some titles will drop out of the promotion before it ends, with each product page showing its own sale dates.\n## Notable deals\nKotaku went through the US store and found many of this year's biggest releases discounted. Its picks included:\n- 007 First Light at $35, half its usual $70 price\n- Resident Evil Requiem at $40, down from $70\n- Pragmata at $40, down from $60\n- Ace Combat 8: Wings of Theve at $49, down from $70\n- Lego Batman: Legacy of the Dark Knight at $42, down from $70\n- Mina the Hollower at $17, down from $20\nIndie games are well represented too, including Big Walk, Cairn and Sulfur.\n## Check the end dates\nThe sale runs for a month, but Kotaku notes many of the featured deals are scheduled to end around January 9, so it is worth checking a game's product page before waiting.\nThe PlayStation sale overlaps with Steam's Winter Sale, which began on December 17, and Nintendo's Play the Hits eShop sale, which runs from December 21 to January 3.",
+      "sources": [
+        {
+          "name": "PlayStation Blog",
+          "url": "https://blog.playstation.com/2026/12/21/playstation-stores-holiday-sale-promotion-starts-december-21/"
+        },
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/many-of-2026s-best-and-biggest-games-are-on-sale-on-ps5-right-now-2001011749"
+        },
+        {
+          "name": "Nintendo Life (Play the Hits sale)",
+          "url": "https://www.nintendolife.com/news/2026/12/nintendo-discounts-another-switch-2-bundle-just-in-time-for-christmas-us"
+        }
+      ]
+    },
+    {
+      "slug": "legend-of-zelda-movie-first-trailer-nintendo-direct-ganondorf-uli-latukefu",
+      "section": "news",
+      "date": "2026-12-22",
+      "title": "The Legend of Zelda movie's first trailer debuts, giving a first real look at live-action Hyrule",
+      "dek": "Nintendo's movie Direct showed Link, Zelda and Uli Latukefu's Ganondorf ahead of the film's April 30, 2027 release. As promised, there was no game news.",
+      "facts": [
+        [
+          "Release",
+          "April 30, 2027, in theaters"
+        ],
+        [
+          "Director",
+          "Wes Ball"
+        ],
+        [
+          "Link",
+          "Benjamin Evan Ainsworth"
+        ],
+        [
+          "Zelda",
+          "Bo Bragason"
+        ],
+        [
+          "Ganondorf",
+          "Uli Latukefu"
+        ],
+        [
+          "Producers",
+          "Nintendo and Sony Pictures"
+        ]
+      ],
+      "body": "Nintendo has released the first full trailer for its live-action Legend of Zelda film. It premiered during a dedicated Nintendo Direct that began at 6am PT on Tuesday, December 22.\nThe footage is the first proper look at Benjamin Evan Ainsworth as Link and Bo Bragason as Princess Zelda. Collider reports that it opens up a wider view of Hyrule than earlier stills, including the two leads together in an open field, and gives a first look at Uli Latukefu as Ganondorf, the villain who wants the power of the Triforce for himself.\n## Nods to the games\nEarly reactions suggest director Wes Ball has drawn on several eras of the series rather than adapting one game. Nintendo Life says the trailer appears to reference Ocarina of Time, Tears of the Kingdom and others, and GamesRadar pointed to Ocarina of Time and Breath of the Wild influences. Shigeru Miyamoto has previously described the film as an original story based on the series rather than a direct adaptation.\n## The cast\nAlongside the leads and Latukefu, the cast includes Dichen Lachman as Impa, Yvonne Strahovski and Lydia Peckham. According to GamesRadar, Sam Neill plays King Rhoam and Simon Helberg plays Beedle, the travelling merchant.\nThe film was shot in New Zealand. Miyamoto and Avi Arad are producing, and Nintendo has said it is closely involved in the production. Sony Pictures is handling the release.\n## No games, as promised\nNintendo had warned ahead of time that the Direct would contain no game information, so there were no surprise Switch 2 announcements. The next game-focused broadcast is the Metroid Ravenous Direct on January 7, 2027.\nThe Legend of Zelda opens in theaters on April 30, 2027.",
+      "sources": [
+        {
+          "name": "Collider",
+          "url": "https://collider.com/the-legend-of-zelda-live-action-trailer/"
+        },
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/the-legend-of-zelda-movie-first-trailer-is-here"
+        },
+        {
+          "name": "GamesRadar+",
+          "url": "https://www.gamesradar.com/news/live/the-legend-of-zelda-movie-live-trailer-launch-nintendo-updates/"
+        }
+      ]
     }
   ],
   "releases": [
     {
-      "date": "2026-12-22",
-      "title": "The Legend of Zelda (Movie) Direct",
-      "platforms": "YouTube / Nintendo.com",
-      "note": "6am PT; first look at the film, no game news",
-      "link": "legend-of-zelda-movie-direct-december-22-live-action-film-april-30-2027"
+      "date": "2026-12-24",
+      "title": "Destiny: Rising – Season of Afterglow",
+      "platforms": "iOS, Android",
+      "note": "Final season before servers close February 21",
+      "link": "destiny-rising-shutting-down-february-21-2027-netease-season-of-afterglow"
     },
     {
       "date": "2027-01-07",
@@ -8985,12 +9271,12 @@
       "url": "https://www.shacknews.com/article/150148/2027-video-games"
     },
     {
-      "name": "Gematsu (Zelda movie Direct)",
-      "url": "https://www.gematsu.com/2026/12/the-legend-of-zelda-movie-direct-set-for-december-22"
-    },
-    {
       "name": "Gematsu (Fate/Extra Record)",
       "url": "https://gematsu.com/2026/09/fate-extra-record-launches-january-28-2027-for-ps5-switch-2-ps4-switch-and-pc"
+    },
+    {
+      "name": "Notebookcheck (Destiny: Rising)",
+      "url": "https://www.notebookcheck.net/Destiny-Rising-ends-service-in-February-2027-after-final-season.1485406.0.html"
     }
   ]
 }
