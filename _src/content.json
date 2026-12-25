@@ -1,6 +1,6 @@
 {
-  "edition": "2026-12-24",
-  "lead": "platinumgames-project-gg-on-hold-atsushi-inaba-kamiya-superhero-game",
+  "edition": "2026-12-25",
+  "lead": "activision-modern-warfare-4-meaningful-year-over-year-growth-no-sales-figures",
   "leadCallout": null,
   "articles": [
     {
@@ -9648,16 +9648,285 @@
           "url": "https://www.purexbox.com/news/2026/12/kotor-remake-boss-not-thrilled-about-xbox-game-pass-leak-shuts-down-day-one-rumours"
         }
       ]
+    },
+    {
+      "slug": "activision-modern-warfare-4-meaningful-year-over-year-growth-no-sales-figures",
+      "section": "industry",
+      "date": "2026-12-25",
+      "title": "Activision says Modern Warfare 4 delivered year-over-year growth, but shares no sales numbers",
+      "dek": "In a statement to IGN, Activision called Modern Warfare 4 the series' most acclaimed release in over a decade. It promised one of its largest map expansions for Season 2.",
+      "facts": [
+        [
+          "Game",
+          "Call of Duty: Modern Warfare 4"
+        ],
+        [
+          "Claim",
+          "Meaningful year-over-year franchise growth"
+        ],
+        [
+          "Sales figures",
+          "None given"
+        ],
+        [
+          "Circana US, November",
+          "No. 3, behind GTA VI and Ocarina of Time"
+        ],
+        [
+          "Next",
+          "Season 2 with a large map expansion"
+        ]
+      ],
+      "body": "Activision has answered weeks of online debate about how Call of Duty: Modern Warfare 4 is selling. It told IGN that the game has delivered meaningful year-over-year growth for the franchise and called it the series' most acclaimed release in more than a decade. It did not give any sales or revenue figures to back that up.\nThe publisher also said Season 2 will bring one of the largest map expansions the series has had. It did not give a date.\n## Why the numbers are hard to pin down\nActivision used to report Call of Duty performance in its own quarterly earnings. As part of Microsoft since 2023, it no longer has to, and Microsoft rarely breaks out results for single games. That has left fans and analysts reading tea leaves from third-party charts.\nThose charts give a mixed picture. In Circana's US dollar-sales data, Modern Warfare 4 was the best-selling game in October. In November it slipped to third, behind Grand Theft Auto VI and The Legend of Zelda: Ocarina of Time, as TweakTown notes. On Circana's projected 2026 year-to-date chart, it has climbed to fifth. Those charts cover only the US.\n## A franchise, not one game\nThe wording matters. Activision is talking about growth for the Call of Duty franchise, not for Modern Warfare 4 alone. Older Call of Duty games stay online and keep earning money from players, so some of that growth may come from elsewhere in the series. Activision's statement also pointed to the scale of the live-service machine since 2019, with more than 40 seasons, 200 multiplayer maps and 400 weapons.\nThis year's game is also not on Game Pass, so players have to buy it outright. That makes comparisons with recent entries harder still.",
+      "sources": [
+        {
+          "name": "TweakTown",
+          "url": "https://www.tweaktown.com/news/115447/modern-warfare-4-delivered-meaningful-growth-for-call-of-duty-franchise-activision-says/index.html"
+        },
+        {
+          "name": "The Eastern Herald",
+          "url": "https://easternherald.com/2026/12/24/activision-modern-warfare-4-sales-statement/"
+        }
+      ]
+    },
+    {
+      "slug": "ftc-fortnite-refunds-third-round-48-million-669977-payments",
+      "section": "industry",
+      "date": "2026-12-25",
+      "title": "FTC sends a third round of Fortnite refunds worth more than $48 million",
+      "dek": "Nearly 670,000 more payments are going to US players who filed claims over Epic's billing practices. Claims are closed, and total refunds now top $230 million.",
+      "facts": [
+        [
+          "This round",
+          "669,977 payments, over $48 million"
+        ],
+        [
+          "Earlier rounds",
+          "Over $183 million (December 2024, June 2025)"
+        ],
+        [
+          "Claims deadline",
+          "July 9, 2025 (closed)"
+        ],
+        [
+          "Settlement",
+          "$520 million total, $245 million for refunds"
+        ],
+        [
+          "Help line",
+          "1-833-915-0880"
+        ]
+      ],
+      "body": "The US Federal Trade Commission is sending another wave of refunds to Fortnite players. The new round is 669,977 payments worth more than $48 million in total, according to the FTC's refund page, which was updated on December 22.\nThe money comes from Epic Games' 2022 settlement with the FTC. The agency said Epic used design tricks to push players into purchases they did not intend to make, and made it hard to get money back. Epic agreed to pay $520 million in total, with $245 million set aside to refund affected players.\n## Who gets paid\nOnly people who filed a valid claim by the July 9, 2025 deadline are included. No new claims are being accepted. Payments arrive in the form each person picked when they claimed.\n- PayPal payments need to be accepted within 30 days.\n- Checks should be cashed within 90 days.\n- Anyone with questions can call the refund administrator at 1-833-915-0880.\nInsider Gaming puts the average payment in this round at about $72, though individual amounts vary.\n## The story so far\nThe FTC sent the first refunds in December 2024 and a second, larger round in June 2025. Together those came to more than $183 million. With this third round, the total paid out now passes $230 million, close to the $245 million fund. The FTC has not said whether there will be a further round.",
+      "sources": [
+        {
+          "name": "Federal Trade Commission",
+          "url": "https://ftc.gov/fortnite"
+        },
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/fortnite-refund-claims-ftc/"
+        }
+      ]
+    },
+    {
+      "slug": "nintendo-pux-corporation-subsidiary-70-percent-stake-morpho-april-2027",
+      "section": "industry",
+      "date": "2026-12-25",
+      "title": "Nintendo will raise its stake in software partner PUX to 70% and make it a subsidiary",
+      "dek": "Nintendo is buying Morpho's shares in PUX, a former Panasonic venture that helps develop and test its game software, for 210 million yen. The deal is due to close April 1, 2027.",
+      "facts": [
+        [
+          "Company",
+          "PUX Corporation, Osaka"
+        ],
+        [
+          "Stake",
+          "49.22% rising to 70.00%"
+        ],
+        [
+          "Price",
+          "210 million yen for 374 shares"
+        ],
+        [
+          "Seller",
+          "Morpho, Inc."
+        ],
+        [
+          "Closing",
+          "Planned for April 1, 2027"
+        ]
+      ],
+      "body": "Nintendo is taking control of PUX Corporation, an Osaka software company that has worked behind the scenes on its games for years. In a news release on December 24, Nintendo said it will buy 374 PUX shares from the imaging company Morpho for 210 million yen.\nThat raises Nintendo's holding from 49.22% to 70% and turns PUX from an affiliate into a consolidated subsidiary. Panasonic Holdings will keep the remaining 30%. The purchase is planned for April 1, 2027.\n## What PUX does\nPUX started in 2012 as an internal venture at Panasonic. It specializes in image recognition and builds software and platforms. For Nintendo, it has helped develop and test systems and software used in its games.\nNintendo first invested in PUX in 2013, taking 27%, and raised its stake to 49.22% in 2023. It says full control will give it a stronger base for software and technology development. It expects only a minor impact on its financial results.\n## Part of a pattern\nThe deal is small, but it fits how Nintendo has grown in recent years. Rather than buying big outside publishers, it has slowly pulled long-time partners in-house, as it did with Monolith Soft and with Bandai Namco's Singapore studio. As Nintendo Life notes, this one is aimed at strengthening game development, even though PUX's work is mostly out of sight to players.",
+      "sources": [
+        {
+          "name": "Nintendo (news release)",
+          "url": "https://www.nintendo.co.jp/corporate/release/en/2026/261224.html"
+        },
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2026/12/nintendo-to-acquire-new-subsidiary-to-strengthen-its-game-development"
+        }
+      ]
+    },
+    {
+      "slug": "famitsu-sales-december-14-20-rhythm-heaven-groove-switch-2-87138",
+      "section": "news",
+      "date": "2026-12-25",
+      "title": "Switch 2 sells about 87,000 units in Japan as Rhythm Heaven Groove returns to number one",
+      "dek": "Famitsu's chart for December 14 to 20 shows Switch 2 outselling the PS5 family more than two to one, with Nintendo games holding the top four software spots.",
+      "facts": [
+        [
+          "Period",
+          "December 14 to 20, 2026"
+        ],
+        [
+          "Switch 2",
+          "87,138 (about 6.94 million lifetime)"
+        ],
+        [
+          "PS5 family",
+          "35,230"
+        ],
+        [
+          "No. 1 game",
+          "Rhythm Heaven Groove, 39,858"
+        ],
+        [
+          "Data",
+          "Physical retail only"
+        ]
+      ],
+      "body": "Holiday shopping in Japan is lifting Switch 2 again. The console sold 87,138 units between December 14 and 20, according to Famitsu figures reported by Gematsu, up from about 81,500 the week before. That brings its lifetime total in Japan to about 6.94 million.\nThe PS5 family sold 35,230 units, almost all of them the Digital Edition. The original Switch family added 9,955 and Xbox Series consoles 675.\n## Top five games\n- Rhythm Heaven Groove (Switch): 39,858, now over 1.23 million\n- Nintendo Switch Sports Resort (Switch 2): 34,537\n- Tomodachi Life: Living the Dream (Switch): 25,907\n- The Legend of Zelda: Ocarina of Time (Switch 2): 25,681\n- Monster Hunter Wilds Deluxe Edition (Switch 2): 16,903\n## Layton cools off\nProfessor Layton and the New World of Steam, which opened at number one a week earlier, fell to sixth and ninth. The Switch 2 version sold 13,832 and the Switch version 11,403. Splatoon Raiders and both versions of Dragon Quest Monsters: The Withered World rounded out the top 10.\nThese charts count boxed retail copies only, so digital sales are not included. That matters most for games such as Monster Hunter Wilds on Switch 2, which many players buy as downloads.",
+      "sources": [
+        {
+          "name": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/famitsu-sales-12-14-26-12-20-26"
+        }
+      ]
+    },
+    {
+      "slug": "raiden-i-ii-dx-collection-announced-moss-nine-arcade-versions",
+      "section": "news",
+      "date": "2026-12-25",
+      "title": "Raiden I•II•DX Collection announced with nine versions of the arcade shooters",
+      "dek": "MOSS is bringing the 1990s Raiden trilogy back in one package with Japanese, US and other versions, a gallery of development materials and new music remixes. No date or platforms yet.",
+      "facts": [
+        [
+          "Games",
+          "Raiden, Raiden II, Raiden DX"
+        ],
+        [
+          "Versions",
+          "Nine in total"
+        ],
+        [
+          "Extras",
+          "Gallery mode, sound player, new remixes"
+        ],
+        [
+          "Announced by",
+          "MOSS"
+        ],
+        [
+          "Platforms and date",
+          "Not yet announced"
+        ]
+      ],
+      "body": "The Raiden series is getting a new collection of its arcade roots. MOSS announced the Raiden I•II•DX Collection on December 24. The name is still a working title, according to Gematsu.\nThe collection packs in nine versions of three vertical shoot 'em ups from the early 1990s:\n- Raiden, in its Japanese and US versions\n- Raiden II, in Japanese, US and New versions\n- Raiden DX, in Japanese, US, Korean and New versions\n## Extras for fans\nA gallery mode will show original development materials. A sound player includes the original soundtracks, arranged versions and new remixes. MOSS also promises convenience features meant to help newcomers while keeping things right for longtime players. It has not said exactly what those are.\n## What we don't know\nMOSS has not named any platforms, a price or a release date. MOSS has handled the series for years and released Raiden V and Raiden III x MIKADO MANIAX on modern consoles. Fans will be hoping for a similar spread for this collection.\nRaiden first hit arcades in 1990 and became one of the defining shooters of the era, known for its fast, punishing stages and its choice between a wide spread shot and a focused laser. Its sequels kept that formula and added deeper scoring systems that still have dedicated fans in the high-score community.",
+      "sources": [
+        {
+          "name": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/raiden-i-ii-dx-collection-announced"
+        },
+        {
+          "name": "Noisy Pixel",
+          "url": "https://noisypixel.net/raiden-i-ii-dx-collection-announced-nine-arcade-versions/"
+        }
+      ]
+    },
+    {
+      "slug": "deadlock-christmas-update-broker-67-festive-items-ranked-debuffs",
+      "section": "news",
+      "date": "2026-12-25",
+      "title": "Deadlock's Christmas update brings 67 free festive items, even in ranked",
+      "dek": "Valve's limited-time Broker is back with holiday items that cost nothing but come with a random debuff. Players are finding them in ranked matches, with chaotic results.",
+      "facts": [
+        [
+          "Game",
+          "Deadlock (Valve)"
+        ],
+        [
+          "Announced",
+          "December 22, 2026"
+        ],
+        [
+          "Items",
+          "67 Christmas-themed"
+        ],
+        [
+          "Cost",
+          "Free, with a random debuff"
+        ],
+        [
+          "Ends",
+          "Around Christmas, with a possible encore"
+        ]
+      ],
+      "body": "Valve has given Deadlock players an unusual holiday present. The game's Christmas update brings back the Broker, a limited-time shopkeeper who first showed up in the fall. This time he sells 67 Christmas-themed items.\nEvery item is free, but taking one means accepting a random debuff, according to Kotaku. One item, for example, calls a Christmas truce: for a short time, bullets turn into snowballs and nobody can deal or take damage.\n## Chaos in ranked\nThe items are not limited to casual play. Players quickly spotted them in ranked matches, where they shake up the balance of Valve's hero shooter. Most of the reaction so far has been amused rather than angry. One player described it as troll tech for competitive play but still backed Valve's call. Valve developers joined in, joking on social media about how the update came together.\n## How long it lasts\nValve's Steam post says the Broker will probably close up shop around Christmas. If players keep asking for more, he may come back for a weekend encore later in the holiday season.\nFor now, the update is clearly more about holiday fun than competitive balance, and it will only be around for a short time.",
+      "sources": [
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/valve-surprises-deadlock-players-with-67-christmas-themed-items-that-destroy-the-games-ranked-mode-2001013066"
+        },
+        {
+          "name": "esports.gg",
+          "url": "https://esports.gg/guides/deadlock/deadlock-christmas-update-67-items/"
+        }
+      ]
+    },
+    {
+      "slug": "monster-hunter-rise-leaving-netflix-games-december-29-five-weeks",
+      "section": "news",
+      "date": "2026-12-25",
+      "title": "Monster Hunter Rise is leaving Netflix Games after about five weeks",
+      "dek": "The mobile version that arrived on November 24 is listed as playable only until December 29 or 30, depending on time zone. Neither Netflix nor Capcom has explained why.",
+      "facts": [
+        [
+          "Added",
+          "November 24, 2026"
+        ],
+        [
+          "Last day",
+          "December 29 (December 30 in some time zones)"
+        ],
+        [
+          "Platforms",
+          "iOS and Android via Netflix"
+        ],
+        [
+          "Official reason",
+          "None given"
+        ],
+        [
+          "Also leaving",
+          "WWE 2K25: Netflix Edition (date to come)"
+        ]
+      ],
+      "body": "Monster Hunter Rise's run on phones is ending almost as soon as it began. The Netflix Games version, which launched on iOS and Android on November 24, is now marked as leaving. December 29 is the last day to play, or December 30 in some time zones, according to What's on Netflix and RPG Site.\nThat would give the game a stay of about five weeks. It was the only way to play Rise on mobile, so it looks set to vanish from phones entirely unless Capcom releases it on its own or Netflix brings it back.\n## No explanation yet\nNeither Netflix nor Capcom has said why the game is going. Netflix's usual line is that games are removed when licenses expire, just like shows and films. What's on Netflix points out that a license lasting only a few weeks would be very unusual.\nThe Netflix version included the base game and its free title updates. Players who want to keep hunting can still buy Rise and its Sunbreak expansion on Switch, PlayStation, Xbox and PC.\n## Netflix keeps trimming\nRise is not the only big name on its way out. WWE 2K25: Netflix Edition is also marked as leaving soon, with no date yet. Red Dead Redemption and Blood Line: A Rebel Moon Game already left the service this month. It is the latest sign that Netflix is shrinking its games library as it changes its strategy.",
+      "sources": [
+        {
+          "name": "What's on Netflix",
+          "url": "https://www.whats-on-netflix.com/news/netflix-games/monster-hunter-rise-leaving-netflix-games-after-just-five-weeks-with-wwe-2k25-also-on-the-way-out/"
+        },
+        {
+          "name": "RPG Site",
+          "url": "https://www.rpgsite.net/news/21999-monster-hunter-rise-netflix-delisting-date-mobile-iphone-android"
+        }
+      ]
     }
   ],
   "releases": [
-    {
-      "date": "2026-12-24",
-      "title": "Destiny: Rising – Season of Afterglow",
-      "platforms": "iOS, Android",
-      "note": "Final season before servers close February 21",
-      "link": "destiny-rising-shutting-down-february-21-2027-netease-season-of-afterglow"
-    },
     {
       "date": "2027-01-07",
       "title": "Metroid Ravenous Direct",
@@ -9722,6 +9991,12 @@
       "note": "Owlcat's Warhammer CRPG"
     },
     {
+      "date": "2027-01-28",
+      "title": "Earth Defense Force 6",
+      "platforms": "Switch 2",
+      "note": "Switch 2 port of D3Publisher's alien-blasting shooter"
+    },
+    {
       "date": "2027-02-04",
       "title": "Metro 2039",
       "platforms": "PS5, Xbox Series X|S, PC",
@@ -9767,12 +10042,12 @@
       "url": "https://www.shacknews.com/article/150148/2027-video-games"
     },
     {
-      "name": "Notebookcheck (Destiny: Rising)",
-      "url": "https://www.notebookcheck.net/Destiny-Rising-ends-service-in-February-2027-after-final-season.1485406.0.html"
-    },
-    {
       "name": "TwistedVoxel (Ananta)",
       "url": "https://twistedvoxel.com/ananta-ps5-timed-console-exclusive-six-months/"
+    },
+    {
+      "name": "Yomimono (Earth Defense Force 6)",
+      "url": "https://yomimono.id/earth-defense-force-6-opens-switch-2-preorders-with-10-percent-off"
     }
   ]
 }
