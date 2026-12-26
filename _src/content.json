@@ -1,6 +1,6 @@
 {
-  "edition": "2026-12-25",
-  "lead": "activision-modern-warfare-4-meaningful-year-over-year-growth-no-sales-figures",
+  "edition": "2026-12-26",
+  "lead": "vimms-lair-rom-site-hacked-malware-downloads-offline-ai-agent-attack",
   "leadCallout": null,
   "articles": [
     {
@@ -9922,6 +9922,286 @@
         {
           "name": "RPG Site",
           "url": "https://www.rpgsite.net/news/21999-monster-hunter-rise-netflix-delisting-date-mobile-iphone-android"
+        }
+      ]
+    },
+    {
+      "slug": "vimms-lair-rom-site-hacked-malware-downloads-offline-ai-agent-attack",
+      "section": "news",
+      "date": "2026-12-26",
+      "title": "Vimm's Lair takes downloads offline after hackers slipped malware into its ROM files",
+      "dek": "The 29-year-old retro archive says attackers replaced downloads with a disguised Windows executable on December 21-22. Anyone who ran one is told to reinstall Windows and change passwords.",
+      "facts": [
+        [
+          "Site",
+          "Vimm's Lair, online since 1997"
+        ],
+        [
+          "Risk window",
+          "Dec 21, 2:15pm to Dec 22, 3:30pm (US Central)"
+        ],
+        [
+          "Payload",
+          "Reportedly an infostealer with remote access tools"
+        ],
+        [
+          "Affects",
+          "Windows users who ran the file"
+        ],
+        [
+          "Status",
+          "Downloads disabled during cleanup"
+        ]
+      ],
+      "body": "Vimm's Lair, one of the oldest retro game archives on the web, has shut off downloads after attackers planted malware in its files. The site's moderators say the breach happened on December 21, and that the bad files were live until the afternoon of December 22.\nAccording to Kotaku, Destructoid and TechSpot, the attackers got into the site's servers and swapped ROM downloads for a Windows executable dressed up as a .zip file. In some cases the download was a real .zip with the executable inside. The site's team tried to remove the files, but the malicious links reportedly came back after the first fix, and the site went offline again.\n## What the malware does\nA community moderator identified the payload as a version of MopsStealer, a program that steals saved passwords and other data. TechSpot reports that a later analysis suggests the file is a loader that installs a remote access trojan, which would let an attacker control the infected PC. The site's admins say the attack was carried out with an AI agent. Kotaku reports that at least one other ROM site, Ziperto, was also hit.\n## What to do if you downloaded something\nThe moderators say the risk window runs from 2:15pm on December 21 to 3:30pm on December 22, US Central time. Their advice:\n- If you downloaded an .exe from the site, delete it without opening it.\n- If you ran it on Windows, disconnect from the internet, back up important files, reinstall Windows and change your passwords from a clean device.\n- Developers should also rotate any API keys or secrets stored on the machine.\n- Don't download anything else from the site until the admins say it is safe.\nLinux users appear to be unaffected, according to Destructoid. Vimm's Lair has been running since 1997 and has faced takedown requests from Nintendo, Sega and others over the years. Its owner had not commented publicly when Kotaku's report was published.",
+      "sources": [
+        {
+          "name": "Kotaku",
+          "url": "https://kotaku.com/29-year-old-video-game-rom-site-gets-taken-offline-by-ai-malware-attack-2001012935"
+        },
+        {
+          "name": "Destructoid",
+          "url": "https://www.destructoid.com/popular-rom-website-vimms-lair-hacked-by-vibe-coded-malware/"
+        },
+        {
+          "name": "TechSpot",
+          "url": "https://www.techspot.com/news/115092-popular-retro-gaming-rom-website-vimm-lair-hacked.html"
+        }
+      ]
+    },
+    {
+      "slug": "nintendo-playstation-sdk-bios-source-code-found-digital-pictures-backups-night-trap-sewer-shark",
+      "section": "news",
+      "date": "2026-12-26",
+      "title": "Nintendo PlayStation SDK, BIOS and game code reportedly found in old Digital Pictures backups",
+      "dek": "Hard drives from the Night Trap studio reportedly hold a full development kit for the cancelled Nintendo and Sony console, plus versions of Night Trap and Sewer Shark. Experts still have to verify it.",
+      "facts": [
+        [
+          "Found by",
+          "Tyler Hogle, Screaming Villains"
+        ],
+        [
+          "Announced by",
+          "Josh Fairhurst, December 21"
+        ],
+        [
+          "Reported contents",
+          "Full SDK, BIOS, demo project, two games' source code"
+        ],
+        [
+          "Games",
+          "Night Trap and Sewer Shark"
+        ],
+        [
+          "Verified",
+          "Not yet"
+        ]
+      ],
+      "body": "A batch of files for the Nintendo PlayStation, the CD add-on for the Super Nintendo that Nintendo and Sony never released, has reportedly turned up in old backups from Digital Pictures, the studio behind Night Trap.\nThe find was announced on December 21 by Josh Fairhurst, the Limited Run Games co-founder who now owns the rights to Digital Pictures' full-motion video games. He said the files were found by Tyler Hogle of Screaming Villains, the developer working on remasters of that library, according to Time Extension.\n## What is reportedly on the drives\nFairhurst listed the contents as:\n- A full software development kit for the platform\n- A BIOS\n- A demo project that was given to developers\n- Source code for Nintendo PlayStation versions of Night Trap and Sewer Shark\nBoth games were later released on the Sega CD in 1992. Digital Pictures was one of the few outside studios brought onto the Nintendo PlayStation before Nintendo and Sony split, and it moved its work to Sega's hardware afterwards. Sony went on to launch the PlayStation by itself in 1994.\n## Not verified yet\nNone of this has been confirmed by outside experts. Fairhurst said the files are awaiting verification, and that he and Hogle are talking with an organization that can preserve them properly. He has not named it, and there is no word on whether the material will be made public. Fairhurst said he expects the find to push emulation and research on the platform forward enormously.\nOnly a handful of Nintendo PlayStation prototypes are known to exist, and documentation for it is extremely scarce, which is why preservationists are paying close attention.",
+      "sources": [
+        {
+          "name": "Time Extension",
+          "url": "https://www.timeextension.com/news/2026/12/a-cache-of-historically-significant-nintendo-playstation-files-has-been-discovered"
+        },
+        {
+          "name": "TechSpot",
+          "url": "https://techspot.com/news/115094-developers-found-lost-trove-material-failed-nintendo-playstation.html"
+        }
+      ]
+    },
+    {
+      "slug": "limited-run-games-cancels-castlevania-rondo-of-blood-turboduo-hellblade-ii-gi-joe-physical",
+      "section": "industry",
+      "date": "2026-12-26",
+      "title": "Limited Run Games cancels physical Castlevania: Rondo of Blood, Hellblade II and G.I. Joe",
+      "dek": "The TurboDuo release of Rondo of Blood, announced in 2021, is dropped for lack of testing bandwidth. Limited Run also says it has no plans for physical Hellblade II or G.I. Joe: Wrath of Cobra.",
+      "facts": [
+        [
+          "Cancelled",
+          "Rondo of Blood (TurboDuo), Hellblade II, G.I. Joe: Wrath of Cobra"
+        ],
+        [
+          "Rondo announced",
+          "2021"
+        ],
+        [
+          "Reason given",
+          "Not enough bandwidth for testing (Rondo)"
+        ],
+        [
+          "Still due in 2027",
+          "Onimusha 1 & 2, Sam & Max: The Devil's Playhouse, Eartion Genesis"
+        ],
+        [
+          "Announced",
+          "December 21 product update"
+        ]
+      ],
+      "body": "Limited Run Games has dropped three physical releases in its end-of-year product update, including one that collectors have waited on for more than five years.\nThe biggest is Castlevania: Rondo of Blood on the TurboDuo. Limited Run announced the physical release of Konami's PC Engine CD classic for the original hardware in 2021, and it has slipped repeatedly since. The company now says it did not have enough bandwidth for the extensive testing needed to meet its standards, according to Time Extension and Siliconera. Reports in November had already suggested the release was in trouble.\n## Two modern games dropped too\nLimited Run also said there are no plans for physical editions of:\n- Senua's Saga: Hellblade II, Ninja Theory's 2024 action game, which has never had a physical release\n- G.I. Joe: Wrath of Cobra, Maple Powered Games' 2024 beat 'em up\nNo reason was given for either. Time Extension notes that Ninja Theory has been affected by restructuring at Xbox Game Studios.\n## What is still coming\nThe same update lists several releases that remain on the books for 2027, including Onimusha 1 and 2, Sam and Max: The Devil's Playhouse and Eartion Genesis. A few others, such as Little Samson and Katana Zero, still have no release window. The coverage we read did not say how preorders for the cancelled items will be handled.",
+      "sources": [
+        {
+          "name": "Time Extension",
+          "url": "https://www.timeextension.com/news/2026/12/limited-run-games-cancels-physical-editions-of-castlevania-rondo-of-blood-hellblade-ii-and-g-i-joe-wrath-of-cobra"
+        },
+        {
+          "name": "Siliconera",
+          "url": "https://www.siliconera.com/limited-run-games-cancels-castlevania-rondo-of-blood-hellblade-2/"
+        }
+      ]
+    },
+    {
+      "slug": "gran-turismo-29th-anniversary-kazunori-yamauchi-ai-image-backlash-garbled-covers",
+      "section": "news",
+      "date": "2026-12-26",
+      "title": "Gran Turismo creator reposts anniversary art after fans spot garbled, AI-looking box covers",
+      "dek": "Kazunori Yamauchi's 29th-anniversary image showed series covers with nonsense text. He later posted a fixed version, saying he couldn't find the illustrator's original file.",
+      "facts": [
+        [
+          "Who",
+          "Kazunori Yamauchi, Polyphony Digital"
+        ],
+        [
+          "Occasion",
+          "Gran Turismo's 29th anniversary"
+        ],
+        [
+          "Original GT release",
+          "December 23, 1997 (Japan)"
+        ],
+        [
+          "Problem",
+          "Garbled text on GT1 and GT2 covers"
+        ],
+        [
+          "Response",
+          "Remade image posted hours later"
+        ]
+      ],
+      "body": "Gran Turismo creator Kazunori Yamauchi drew criticism this week for a holiday image marking the series' 29th anniversary, after players noticed the box art in it looked machine-made.\nThe picture, posted to Yamauchi's X account on December 24, showed covers from across the series, from the first Gran Turismo to Gran Turismo 7. Fans quickly pointed out that the Real Driving Simulator tagline on the Gran Turismo and Gran Turismo 2 boxes had turned into nonsense lettering, a common sign of an AI-generated image, according to Push Square and 3DNews. Some replies called it disrespectful to a series with nearly three decades of history.\n## A remade version\nA few hours later, Yamauchi posted a second, similar image with the text fixed. According to 3DNews, he explained that nobody was left in the office the evening before and he could not find the illustrator's original file. Once he found it, he said, he remade the image and reposted it. He did not directly say whether the first version was made with AI, and the original post was left up.\nThe first Gran Turismo launched in Japan on December 23, 1997. The series has sold more than 100 million copies. Polyphony Digital and Sony have also promoted Gran Turismo Sophy, the AI racing opponent in Gran Turismo 7, which is a separate kind of AI from image generators.",
+      "sources": [
+        {
+          "name": "3DNews",
+          "url": "https://3dnews.ru/1153082"
+        },
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/i-recreated-it-gran-turismo-creator-under-fire-for-ai-slop-anniversary-post"
+        }
+      ]
+    },
+    {
+      "slug": "jurassic-park-survival-saber-karch-not-five-years-off-cast-announcements-soon",
+      "section": "news",
+      "date": "2026-12-26",
+      "title": "Jurassic Park: Survival is no longer years away, says Saber's CEO, with cast reveals coming",
+      "dek": "Matthew Karch told GameFile the single-player horror game has come through long prototyping and that some well-known actors will be announced soon. There is still no release date.",
+      "facts": [
+        [
+          "Developer",
+          "Saber Interactive"
+        ],
+        [
+          "Revealed",
+          "The Game Awards 2023"
+        ],
+        [
+          "Genre",
+          "Single-player survival horror"
+        ],
+        [
+          "Release date",
+          "None announced"
+        ],
+        [
+          "Next",
+          "Cast announcements, per Karch"
+        ]
+      ],
+      "body": "Saber Interactive's Jurassic Park: Survival has been quiet since its reveal at The Game Awards 2023, but the studio's CEO says it is now well along.\nSpeaking to GameFile, Matthew Karch said the team spent a long time prototyping and experimenting, and now feels very good about where the game is going, according to GamesRadar. He said the game is no longer five years away, though he did not give a release date or window.\n## Actors and Amblin\nKarch said Saber has signed some strong actors for the cast and will announce some of them soon. He also said the studio has worked closely with Steven Spielberg's Amblin Entertainment to make sure the story meets its expectations, and that the game has to impress people when it comes out.\nJurassic Park: Survival is a single-player survival horror game set in the aftermath of the 1993 film. It was announced for PS5, Xbox Series X|S and PC.\n## Saber's busy year\nSaber has been busy elsewhere: Karch also said this week that the studio's Star Wars: Knights of the Old Republic remake will not be on Game Pass at launch, and Saber released Clive Barker's Hellraiser: Revival this year, which GamesRadar notes as part of its recent horror work. As GamesRadar points out, Karch's update is encouraging but light on detail, so it is best read as a sign of life rather than a schedule.",
+      "sources": [
+        {
+          "name": "GamesRadar+",
+          "url": "https://www.gamesradar.com/games/survival-horror/jurassic-park-survival-has-to-blow-people-away-says-saber-boss-and-although-its-taken-a-long-time-the-devs-now-feel-really-really-good-about-where-were-going/"
+        },
+        {
+          "name": "Game Developer (2023 reveal)",
+          "url": "https://www.gamedeveloper.com/press-release/saber-interactive-reveals-_jurassic-park-survival_-for-pc-playstation-5-xbox-series-x-s"
+        }
+      ]
+    },
+    {
+      "slug": "lego-the-incredibles-delisted-steam-playstation-xbox-eshop-during-winter-sale",
+      "section": "news",
+      "date": "2026-12-26",
+      "title": "LEGO The Incredibles quietly disappears from every major digital store",
+      "dek": "TT Games' 2018 game can no longer be bought on Steam, PlayStation, Xbox or the eShop. It vanished mid-sale with no warning, and Warner Bros. has not explained why.",
+      "facts": [
+        [
+          "Game",
+          "LEGO The Incredibles (2018)"
+        ],
+        [
+          "Removed from",
+          "Steam, PlayStation, Xbox, Nintendo eShop"
+        ],
+        [
+          "Warning",
+          "None"
+        ],
+        [
+          "Official reason",
+          "None given"
+        ],
+        [
+          "Owners",
+          "Can still download and play"
+        ]
+      ],
+      "body": "LEGO The Incredibles has been pulled from sale on digital stores without any announcement. Push Square first noticed it was gone from the PlayStation Store, and Beebom reports it can no longer be bought on Steam, Xbox or the Nintendo eShop either.\nThe timing caught players off guard. The game had been discounted by 95 percent to $1.99 in the Steam Winter Sale shortly before it vanished, according to Beebom.\n## Why it might be gone\nNeither Warner Bros. Games nor developer TT Games has commented. The game is built on Disney and Pixar's Incredibles films, and licensed games often leave digital stores when the license behind them runs out. That would be the most likely explanation, but it has not been confirmed.\n## If you already own it\nPeople who bought the game digitally can still download it and play it from their libraries. Physical copies for PS4, Xbox One and Switch are still around at some retailers and on the used market.\nIt is not the first time a LEGO game has vanished. LEGO The Lord of the Rings and LEGO The Hobbit were also removed without warning years ago, before returning to Steam in 2020. It is also part of a busy month for delistings, with several Xbox games leaving their store before the end of the year.",
+      "sources": [
+        {
+          "name": "Push Square",
+          "url": "https://pushsquare.com/news/2026/12/lego-the-incredibles-suddenly-delisted-on-ps4-without-warning"
+        },
+        {
+          "name": "Beebom",
+          "url": "https://beebom.com/lego-the-incredibles-gets-delisted-from-all-digital-stores/"
+        }
+      ]
+    },
+    {
+      "slug": "path-of-exile-2-karui-weapon-of-mass-corruption-faction-war-conquerors-of-wraeclast",
+      "section": "news",
+      "date": "2026-12-26",
+      "title": "Path of Exile 2's losing Karui faction is set to unleash a superweapon in the faction war today",
+      "dek": "Grinding Gear Games says the Karui are building a weapon under one of their castles. Whichever faction holds that castle on Saturday can fire it, so rivals may try to take it first.",
+      "facts": [
+        [
+          "Game",
+          "Path of Exile 2, version 1.0"
+        ],
+        [
+          "League",
+          "Conquerors of Wraeclast"
+        ],
+        [
+          "Event",
+          "Karui weapon, Saturday, December 26"
+        ],
+        [
+          "Factions",
+          "Karui, Ezomytes, Marraketh"
+        ],
+        [
+          "1.0 launch",
+          "December 11, 2026"
+        ]
+      ],
+      "body": "Path of Exile 2's server-wide faction war is getting its first big twist today. Grinding Gear Games says the Karui, the faction that has been losing the fight for castles, are preparing what it calls a weapon of mass corruption, according to PC Gamer.\nThe war is the core of Conquerors of Wraeclast, the league that launched with Path of Exile 2's 1.0 release on December 11. Players join one of three factions, the Karui, the Ezomytes or the Marraketh, and fight over castles that give their side bonuses such as better hunting grounds and higher loot rarity.\n## Whoever holds the castle gets the weapon\nThe Karui are building the weapon under one of their own castles. The catch is that control of the weapon goes with the castle. Per GGG's announcement as quoted by PC Gamer, whoever controls that castle will be able to launch it. That gives the Ezomytes and Marraketh a reason to storm it before the Karui can fire.\nPC Gamer reports that the Karui have at times held as little as 11 percent of the castles. The war has a built-in safety net, though: a faction with fewer castles becomes harder to capture from, so a full wipeout is unlikely.\nGGG has not said exactly what the weapon will do once launched. Players in any faction can follow the event in game and on the official Path of Exile 2 news page.",
+      "sources": [
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/rpg/on-saturday-path-of-exile-2s-karui-faction-is-set-to-unleash-a-weapon-of-mass-corruption-on-its-foes/"
         }
       ]
     }
