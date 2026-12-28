@@ -1,6 +1,6 @@
 {
-  "edition": "2026-12-27",
-  "lead": "kingdom-hearts-iv-2027-famitsu-japanese-creators-itsuno-hashino-mega-man-40th",
+  "edition": "2026-12-28",
+  "lead": "playstation-privacy-policy-ai-training-personal-data-no-opt-out-email",
   "leadCallout": null,
   "articles": [
     {
@@ -10414,6 +10414,190 @@
         {
           "name": "IBTimes UK",
           "url": "https://www.ibtimes.co.uk/gta-6-datamine-vehicle-list-missing-game-1840916"
+        }
+      ]
+    },
+    {
+      "slug": "playstation-privacy-policy-ai-training-personal-data-no-opt-out-email",
+      "section": "industry",
+      "date": "2026-12-28",
+      "title": "PlayStation's privacy policy now lets Sony train AI on player data, and there is no opt-out",
+      "dek": "Sony emailed players about the change on December 24, almost three months after the new global policy took effect. No setting switches off AI training.",
+      "facts": [
+        [
+          "Policy",
+          "PlayStation Global Privacy Policy, Version 10 (08.2026)"
+        ],
+        [
+          "In effect since",
+          "September 29, 2026"
+        ],
+        [
+          "Email sent",
+          "From December 24, 2026"
+        ],
+        [
+          "New clause",
+          "Personal information may be used to develop and train AI and machine learning models"
+        ],
+        [
+          "Opt-out",
+          "None specific to AI; EU and UK users have a general right to object"
+        ]
+      ],
+      "body": "Sony Interactive Entertainment has started emailing PlayStation users about an updated privacy policy that allows the company to use their personal information to develop and train artificial intelligence and machine learning models. The messages, titled \"Global Privacy Policy Update,\" began going out on December 24, but the policy itself took effect on September 29, 2026.\nThe email says Sony has merged its separate regional policies into one global document and has \"expanded and clarified\" parts of it. It also tells players that no action is needed for the changes to apply. Under the policy, carrying on using PlayStation services counts as accepting the new terms.\n## What changed\nAccording to Inven Global, the previous US policy, last revised in March 2026, said Sony could use information to improve user interfaces and game performance, with no mention of AI. The new Version 10 adds new technologies, including AI and machine learning models, to that list. Notebookcheck notes that Sony's definition of personal information is broad and covers things such as voice and text messages, gameplay recordings, in-game actions, user-generated content and recorded support calls. The policy does not say which of these, if any, would actually feed AI training.\n## Can players opt out?\nNot directly. The policy's choices section lets players limit device data collection, voice data for Chat Transcription, personalized ads and purchase recommendations, marketing messages and some social sharing, but there is no switch for AI training. Players in the UK and EU, where local law applies, can use a general right to object to certain kinds of processing.\nSony has not said whether player data is already being used to train models, which features the clause is meant to support, or why the notice arrived nearly three months after the policy changed. The late email drew a wave of criticism on social media over the holiday weekend.",
+      "sources": [
+        {
+          "name": "Inven Global",
+          "url": "https://www.invenglobal.com/articles/30477/ai-powered-tools-and-capabilities-playstation-privacy-policy-says-personal-data-may-train-ai"
+        },
+        {
+          "name": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html"
+        }
+      ]
+    },
+    {
+      "slug": "intergalactic-heretic-prophet-reportedly-fall-2027-release-naughty-dog",
+      "section": "news",
+      "date": "2026-12-28",
+      "title": "Naughty Dog's Intergalactic is reportedly aiming for a fall 2027 release",
+      "dek": "A report cited by Push Square says The Heretic Prophet is set for autumn 2027. Sony has not announced a date, and Neil Druckmann has promised a fuller reveal in the new year.",
+      "facts": [
+        [
+          "Game",
+          "Intergalactic: The Heretic Prophet"
+        ],
+        [
+          "Developer",
+          "Naughty Dog (Sony Interactive Entertainment)"
+        ],
+        [
+          "Platform",
+          "PS5"
+        ],
+        [
+          "Reported window",
+          "Fall 2027, according to Bonus XP"
+        ],
+        [
+          "Official date",
+          "None announced"
+        ]
+      ],
+      "body": "Intergalactic: The Heretic Prophet, Naughty Dog's next game after The Last of Us Part II, is reportedly planned for release in fall 2027. Push Square highlighted the claim, which comes from the site Bonus XP and cites multiple unnamed sources. The report gives no specific date.\nSony has not confirmed a release window, and the PS5 game is still officially undated. Treat the timing as unconfirmed until Sony or Naughty Dog says otherwise.\n## What a fall window would mean\nPush Square reads a fall launch as anything from early September to just before the US Thanksgiving holiday in late November. That would put Intergalactic months after Sony's other big 2027 first-party release, God of War Laufey, which is due in May.\nStudio head Neil Druckmann said earlier in 2026 that there would be no more updates on the game that year, but that Naughty Dog planned a full reveal in the new year. Push Square speculates that a State of Play broadcast in the first half of 2027 would be a natural place for it, though that is the outlet's guess rather than a report.\n## Next-generation timing\nA late 2027 launch would also raise the question of whether Intergalactic lands close to Sony's next console. Sony CEO Hiroki Totoki has said the company does not need to rush a generational transition, which suggests the game is likely to arrive while PS5 is still Sony's main platform.",
+      "sources": [
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/rumour-naughty-dogs-intergalactic-ps5-release-date-narrowed-down"
+        }
+      ]
+    },
+    {
+      "slug": "pokemon-winds-and-waves-leaked-battle-footage-charizard-free-movement-area-attacks",
+      "section": "news",
+      "date": "2026-12-28",
+      "title": "Leaked Pokémon Winds and Waves footage appears to show free movement and area attacks in battle",
+      "dek": "A Christmas Day leak reportedly shows a Charizard taking on a group of wild Pikachu at once. Nintendo, Game Freak and The Pokémon Company have not commented.",
+      "facts": [
+        [
+          "Games",
+          "Pokémon Winds and Pokémon Waves"
+        ],
+        [
+          "Platform",
+          "Switch 2 exclusive"
+        ],
+        [
+          "Release",
+          "2027 (no date yet)"
+        ],
+        [
+          "Leak posted",
+          "December 25, 2026, on X"
+        ],
+        [
+          "Status",
+          "Unverified; reportedly an early build"
+        ]
+      ],
+      "body": "Footage that appears to show battles in Pokémon Winds and Pokémon Waves leaked online on Christmas Day, offering what would be the first look at how the generation 10 games play. The clips were posted on X, and leak account CentroLeaks shared more images and video the same day, according to God is a Geek.\nNone of the material has been confirmed by Nintendo, Game Freak or The Pokémon Company, and the footage is said to come from an early version of the games, so details could change before release.\n## What the clips reportedly show\n- A Charizard fights a group of wild Pikachu at the same time, hitting several of them with a single Flamethrower.\n- Moves are still picked from a menu and limited by Power Points, as in earlier games.\n- Charizard can move around during the fight, and some attacks cover an area rather than one target, which suggests positioning matters.\n- A separate clip shows Poké Balls thrown at wild Pokémon before a battle begins, and other material shows a weather-related battle mechanic reportedly called Majinization.\n## About the games\nPokémon Winds and Waves were unveiled on February 27, 2026, and are due worldwide in 2027 as Switch 2 exclusives. The Pokémon Company has not yet given a release date.\nThe series has been leak-prone in recent years, and earlier reports about the games' map and mechanics circulated throughout 2026. Until an official showcase, these clips should be treated as unconfirmed.",
+      "sources": [
+        {
+          "name": "God is a Geek",
+          "url": "https://godisageek.com/2026/12/pokemon-winds-waves-battle-gameplay-leak/"
+        }
+      ]
+    },
+    {
+      "slug": "doja-cat-apologizes-square-enix-phishing-link-account-scam-accusation",
+      "section": "news",
+      "date": "2026-12-28",
+      "title": "Doja Cat apologizes to Square Enix after blaming it for a phishing scam",
+      "dek": "The singer accused Square Enix of scamming her and demanded her account back, then said hours later she had clicked a fake Square Enix link.",
+      "facts": [
+        [
+          "Posts",
+          "December 27, 2026, on X"
+        ],
+        [
+          "Accusation",
+          "Square Enix's website and account system were scamming her"
+        ],
+        [
+          "Actual cause",
+          "A fake Square Enix phishing link, she said"
+        ],
+        [
+          "Game",
+          "Not named; fans suspect Final Fantasy XIV"
+        ],
+        [
+          "Square Enix comment",
+          "None reported"
+        ]
+      ],
+      "body": "Doja Cat has apologized to Square Enix after a string of posts on X in which she accused the publisher of scamming her and demanded it restore her account. Roughly 12 hours later, she said the real cause was a fake login page, and that she had been phished by a link posing as Square Enix.\nIn her follow-up, the singer told the company the problem was not its fault and said she would check that links are legitimate in future, according to Dexerto and Beebom.\n## What happened\nHer original posts criticized Square Enix's website in strong terms and tagged the company directly. She did not say which game or service the account was for. Fans suspected Final Fantasy XIV, the online RPG she has streamed on Twitch, but that has not been confirmed. Some FFXIV players used the moment to air their own complaints about Square Enix's account system before her clarification.\nNeither outlet reported a statement from Square Enix, and it is not clear whether she has got back into the account.\n## A reminder for players\nPhishing pages that copy game publishers' login screens are a long-running problem, especially for online games with valuable accounts. The safest habit is to type a publisher's address yourself or use its official app rather than following links in messages or emails, and to turn on two-factor authentication where it is offered.\nDoja Cat is also set to appear in 007 First Light's upcoming Crown of the Aleph DLC from IO Interactive.",
+      "sources": [
+        {
+          "name": "Dexerto",
+          "url": "https://www.dexerto.com/gaming/doja-cat-apologizes-after-wrongly-accusing-square-enix-of-scamming-her-3439593/"
+        },
+        {
+          "name": "Beebom",
+          "url": "https://beebom.com/doja-cat-issues-square-enix-apology-over-phishing-link/"
+        }
+      ]
+    },
+    {
+      "slug": "new-world-aeternum-ps5-offline-january-31-pga-tour-2k23-online-ends-conan-exiles-ps4",
+      "section": "news",
+      "date": "2026-12-28",
+      "title": "New World: Aeternum goes offline January 31 as PGA Tour 2K23 and Conan Exiles also wind down on PlayStation",
+      "dek": "Amazon's MMO will stop working entirely at the end of January. PGA Tour 2K23 loses online play in February, and Conan Exiles on PS4 drops in-game purchases.",
+      "facts": [
+        [
+          "New World: Aeternum",
+          "Permanently offline January 31, 2027"
+        ],
+        [
+          "PGA Tour 2K23",
+          "Online services end February 28, 2027"
+        ],
+        [
+          "Conan Exiles Legacy (PS4)",
+          "In-game purchases removed January 26, 2027"
+        ],
+        [
+          "Still playable",
+          "PGA Tour 2K23 offline modes; Conan Exiles on PS4"
+        ]
+      ],
+      "body": "Several games on PlayStation are losing features or shutting down early in 2027, according to a roundup from Push Square. The biggest is New World: Aeternum, Amazon Games' online RPG, which goes permanently offline on January 31, 2027. The game had already been removed from sale months ago, and because it is online-only, it will not be playable at all after the servers close.\n## The schedule\n- January 26, 2027: Conan Exiles Legacy on PS4 loses its in-game purchases. The game itself stays playable, and an enhanced PS5 version is planned, free for existing owners.\n- January 31, 2027: New World: Aeternum on PS5 shuts down for good.\n- February 28, 2027: PGA Tour 2K23 on PS5 and PS4 loses its online services. Owners can still play offline modes, including Local Match and the Training Centre.\n## What players should do\nNew World players have about a month left to log in before the servers close for good. PGA Tour 2K23 players who rely on online play or community courses have two months left.\nThe list adds to a busy period of shutdowns and delistings across the industry, with several games also leaving stores or going offline on December 31. Push Square says more PlayStation removals may be added as publishers confirm them.",
+      "sources": [
+        {
+          "name": "Push Square",
+          "url": "https://www.pushsquare.com/news/2026/12/these-3plus-ps5-games-will-be-delisted-or-disabled-in-january-and-february-2027"
         }
       ]
     }
