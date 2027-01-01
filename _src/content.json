@@ -1,10 +1,7 @@
 {
-  "edition": "2026-12-31",
-  "lead": "gta-vi-65-million-copies-5-7-billion-christmas-week-alinea-analytics-estimate",
-  "leadCallout": {
-    "big": "65.4M",
-    "small": "Estimated GTA VI copies sold through December 28, according to Alinea Analytics"
-  },
+  "edition": "2027-01-01",
+  "lead": "sony-sues-us-government-tariff-refund-court-of-international-trade-ps5",
+  "leadCallout": null,
   "articles": [
     {
       "slug": "gta-vi-first-day-sales-24-million-2-36-billion-sensor-tower",
@@ -11289,6 +11286,270 @@
         {
           "name": "Push Square",
           "url": "https://www.pushsquare.com/news/2026/12/gta-6s-relationship-now-much-more-difficult-to-maintain-in-secret-rockstar-tweak"
+        }
+      ]
+    },
+    {
+      "slug": "sony-sues-us-government-tariff-refund-court-of-international-trade-ps5",
+      "section": "industry",
+      "date": "2027-01-01",
+      "title": "Sony sues the US government to get its tariff money back",
+      "dek": "Sony Interactive Entertainment has gone to the Court of International Trade to force a full refund of 2025 import duties, weeks after a judge said it owes PS5 buyers nothing.",
+      "facts": [
+        [
+          "Filed",
+          "December 28, 2026"
+        ],
+        [
+          "Court",
+          "US Court of International Trade"
+        ],
+        [
+          "Plaintiffs include",
+          "Sony Interactive Entertainment"
+        ],
+        [
+          "Seeking",
+          "Full refund of duties paid under the 2025 IEEPA tariffs"
+        ],
+        [
+          "Sony's refund estimate",
+          "About ¥80 billion (roughly $500 million) for fiscal 2026, per its July earnings"
+        ],
+        [
+          "PS5 price rises",
+          "$50 in August 2025, $100 more in April 2026"
+        ]
+      ],
+      "body": "Sony has taken the US government to court over tariff money it says it is still owed. Sony Interactive Entertainment, the PlayStation business, is among the plaintiffs in a suit filed on December 28 in the US Court of International Trade, as first reported by Kotaku and covered by outlets including Screen Rant and LevelUp.\nThe company wants a full refund of the extra import duties it paid under the tariffs imposed in 2025 using the International Emergency Economic Powers Act. The Supreme Court struck those tariffs down in February 2026, and companies have been seeking their money back ever since.\n## Why now\nAccording to LevelUp, Sony's lawyers argue that it has not been repaid despite existing agreements, and warn that the government may not intend to refund the duties at all. Nintendo brought a similar case within weeks of the Supreme Court ruling; Sony waited about ten months. The White House had not commented at the time of the reports.\n## What it means for players\nSony raised the US price of the PS5 by $50 in August 2025 and by another $100 in April 2026. In its July earnings report it said it expected around ¥80 billion, roughly $500 million, in tariff refunds over the fiscal year, most of which would go toward operating income, Fortune reported.\nShoppers hoping to see some of that money are unlikely to get it. Earlier in December, US District Judge Charles Breyer dismissed a class action that sought to make Sony share the refunds with PS5 buyers, finding no legal basis to require restitution. The plaintiffs can still file an amended complaint.\nSony has not said whether any refund it wins would lead to lower prices.",
+      "sources": [
+        {
+          "name": "Screen Rant",
+          "url": "https://screenrant.com/sony-playstation-lawsuit-tariffs-us-government/"
+        },
+        {
+          "name": "LevelUp",
+          "url": "https://www.levelup.com/en/news/sony-sues-the-us-government-to-force-donald-trumps-administration-to-pay-its-full-tariff-refundbut-ps5-players-wont-see-a-dime/"
+        },
+        {
+          "name": "Fortune",
+          "url": "https://fortune.com/2026/12/21/sony-500-million-tariff-refunds-lawsuit-none-to-playstation-ps5-customers"
+        }
+      ]
+    },
+    {
+      "slug": "daniel-vavra-solo-ai-open-world-rpg-prototype-claude-unreal-engine-i-am-the-studio-now",
+      "section": "industry",
+      "date": "2027-01-01",
+      "title": "Kingdom Come director Daniel Vávra says he built an open-world RPG prototype alone with AI",
+      "dek": "The former Warhorse director says a 64 square kilometre prototype took him about three weeks using Claude and Unreal Engine, and he has clashed with critics over it online.",
+      "facts": [
+        [
+          "Who",
+          "Daniel Vávra, director of Kingdom Come: Deliverance and the original Mafia"
+        ],
+        [
+          "Project",
+          "Unnamed open-world RPG prototype set in England's Lake District"
+        ],
+        [
+          "Tools",
+          "Unreal Engine, Anthropic's Claude and bought Fab assets"
+        ],
+        [
+          "Claimed time",
+          "About three weeks, working alone"
+        ],
+        [
+          "Map size",
+          "64 square kilometres, per his December 28 posts"
+        ],
+        [
+          "Status",
+          "Personal prototype; no studio, publisher or release plans announced"
+        ]
+      ],
+      "body": "Daniel Vávra, the director behind Kingdom Come: Deliverance and the first two Mafia games, has been posting work-in-progress shots of an open-world RPG prototype that he says he is building on his own with generative AI.\nIn posts on X from December 27, Vávra said the project, set in England's Lake District, took him around three weeks to reach its current state, working alone, according to InvenGlobal and Dexerto. He said he is using Unreal Engine with Anthropic's Claude, along with store-bought assets from Epic's Fab marketplace, which were made by human artists.\n## The claims\n- An early 3 square kilometre area took one night and about $1,000 in Fab assets and credits, he said.\n- By December 28 the map had grown to 64 square kilometres, and he said it runs on a four-year-old graphics card.\n- He said AI fixed flat forest lighting in about ten minutes, work that took months on Kingdom Come: Deliverance II.\n- Next, he plans to add monumental buildings and then NPCs.\nHe also described problems, including the AI making its own rocks and grass despite being told to use existing assets. He jokingly nicknamed the prototype The Elder Slop VII.\n## The backlash\nMany replies were critical, and Vávra responded combatively, calling some critics trolls and luddites. Asked whether he would bring the approach to Warhorse's Lord of the Rings game, he replied that he is now the studio, according to Dexerto, which reports he left Warhorse in February.\nNone of this has been independently checked. It is a personal prototype shown through screenshots, with no announced game, platform or release plan. It lands in an industry arguing loudly about generative AI, from studio workflows to fears over jobs.",
+      "sources": [
+        {
+          "name": "InvenGlobal",
+          "url": "https://www.invenglobal.com/articles/30532/i-am-the-studio-now-kingdom-come-deliverance-2-director-builds-his-next-game-alone-with-ai"
+        },
+        {
+          "name": "Dexerto",
+          "url": "https://www.dexerto.com/gaming/kingdom-come-director-is-making-an-ai-slop-rpg-all-by-himself-in-three-weeks-3439945"
+        }
+      ]
+    },
+    {
+      "slug": "intel-reportedly-no-xe4-druid-desktop-gaming-gpus-arc-leaker-jaykihn",
+      "section": "news",
+      "date": "2027-01-01",
+      "title": "Intel reportedly has no plans for Xe4 \"Druid\" desktop gaming graphics cards",
+      "dek": "A leaker who earlier reported the end of Intel's Celestial gaming cards now says Druid won't come to desktop gaming either. Intel insists it remains committed to Arc.",
+      "facts": [
+        [
+          "Claim",
+          "No desktop gaming cards based on Xe4 \"Druid\""
+        ],
+        [
+          "Source",
+          "Leaker Jaykihn, via Wccftech and TweakTown"
+        ],
+        [
+          "Roadmap",
+          "Xe4 had been planned for 2027"
+        ],
+        [
+          "Earlier report",
+          "Xe3P \"Celestial\" gaming cards cancelled, per the same leaker in April"
+        ],
+        [
+          "Intel's position",
+          "Has denied plans to leave discrete GPUs; no Arc B-series successor announced"
+        ],
+        [
+          "Status",
+          "Unconfirmed rumor"
+        ]
+      ],
+      "body": "Intel may be further away from a new Arc gaming card than fans hoped. Leaker Jaykihn says that, to his knowledge, Intel has no desktop gaming graphics cards planned on its Xe4 architecture, known as Druid, according to reports from Wccftech and TweakTown.\nAsked why, the leaker reportedly said the gaming graphics card market is in poor shape, and suggested Intel could use Druid for other products instead. He later clarified that he was talking specifically about desktop cards. Intel's roadmap had placed Xe4 in 2027.\n## A pattern\nThe same leaker said in April that Intel had scrapped its Xe3P Celestial discrete gaming lineup. If both reports are right, the current Battlemage cards, such as the Arc B580 and B570, could be Intel's last desktop gaming GPUs for several years. The larger Battlemage chip only appeared in professional Arc Pro cards, with no Arc B770 for gamers.\nTweakTown notes that Intel held only around 2% of desktop GPU shipments in the third quarter of 2026, according to Jon Peddie Research, and that soaring memory and component costs have pushed up card prices. An Arc B580 was listed at over €480 in Germany in late December, well above its launch price.\n## Intel's side\nIntel has not commented on the latest claim. The company has repeatedly denied that it plans to leave the discrete GPU market and says it remains committed to Arc, but it has not announced a successor to Battlemage. Treat this as a rumor until Intel says otherwise.",
+      "sources": [
+        {
+          "name": "Wccftech",
+          "url": "https://wccftech.com/intel-xe4-druid-consumer-gaming-cards-wont-likely-see-a-launch/"
+        },
+        {
+          "name": "TweakTown",
+          "url": "https://www.tweaktown.com/news/115503/intel-reportedly-has-no-plans-for-xe4-druid-gaming-gpus-which-would-mean-skipping-two-arc-generations/index.html"
+        }
+      ]
+    },
+    {
+      "slug": "thick-as-thieves-open-source-github-otherside-entertainment-mit-license",
+      "section": "news",
+      "date": "2027-01-01",
+      "title": "OtherSide releases Thick As Thieves source code and assets on GitHub",
+      "dek": "The stealth heist game from Warren Spector's studio is now open source under the MIT license, with assets under CC BY 4.0. The Steam version stays on sale.",
+      "facts": [
+        [
+          "Game",
+          "Thick As Thieves (PC)"
+        ],
+        [
+          "Developer",
+          "OtherSide Entertainment"
+        ],
+        [
+          "Original launch",
+          "May 20, 2026"
+        ],
+        [
+          "Code license",
+          "MIT"
+        ],
+        [
+          "Asset license",
+          "CC BY 4.0"
+        ],
+        [
+          "Steam version",
+          "Still on sale; open-source build has some third-party material replaced or removed"
+        ]
+      ],
+      "body": "OtherSide Entertainment has made its stealth heist game Thick As Thieves open source. The studio has published the game's source code and asset archives on GitHub, according to Game World Observer and GamingOnLinux.\nThe code is released under the permissive MIT license, and the assets under Creative Commons CC BY 4.0, which allows reuse as long as creators are credited and changes are noted. The game is built in Unreal Engine, which remains Epic's proprietary engine, so anyone building it still has to work under Epic's terms.\n## Not quite the same game\nTo meet legal requirements, the studio replaced or removed some third-party material, so the open-source version differs from the one on Steam. OtherSide says it has no plans to pull the game from sale, and existing owners can keep playing. The studio says it hopes the community will carry the game forward.\n## A short life\nThick As Thieves launched on May 20, 2026 at a low price, with two playable thieves, two maps and 16 contracts. OtherSide is home to veteran immersive-sim designer Warren Spector, but the game got a lukewarm reception. According to Game World Observer, OtherSide went through two rounds of layoffs after launch and had fewer than ten staff by early July, and a final content update followed in August.\nReleasing the code is a rare move for a commercial game this recent. It means the game can be studied, modded and kept running long after official support has ended.",
+      "sources": [
+        {
+          "name": "Game World Observer",
+          "url": "https://gameworldobserver.com/2026/12/25/the-creators-of-the-failed-thick-as-thieves-have-released-the-games-source-code"
+        },
+        {
+          "name": "GamingOnLinux",
+          "url": "https://www.gamingonlinux.com/2026/12/thick-as-thieves-from-otherside-entertainment-goes-open-source/"
+        }
+      ]
+    },
+    {
+      "slug": "team-ninja-yasuda-new-directed-game-2027-mages-new-science-adventure-famitsu",
+      "section": "news",
+      "date": "2027-01-01",
+      "title": "Team Ninja's Yasuda and MAGES tease new game reveals for 2027",
+      "dek": "In Famitsu's new-year feature, Team Ninja's president hopes to announce a game he has directed for years, and MAGES promises a new Science Adventure entry.",
+      "facts": [
+        [
+          "Team Ninja",
+          "Fumihiko Yasuda hopes to reveal a long-running directorial project in 2027"
+        ],
+        [
+          "Yasuda's past work",
+          "Directed Nioh, Nioh 2 and Rise of the Ronin"
+        ],
+        [
+          "MAGES",
+          "Chiyomaru Shikura says a new Science Adventure game will be announced in 2027"
+        ],
+        [
+          "Also at MAGES",
+          "Makoto Asada plans a spring reveal and a release before summer"
+        ],
+        [
+          "Source",
+          "Famitsu's annual developer messages, via Gematsu and Final Weapon"
+        ]
+      ],
+      "body": "More details are emerging from Famitsu's yearly round of new-year messages from Japanese developers, and two of them point to new games being revealed in 2027.\n## Team Ninja\nTeam Ninja president Fumihiko Yasuda marked 20 years as a developer and said he hopes to announce, in 2027, a new title he has been working on as director for many years, according to Gematsu's translation. He gave no name, genre or platform.\nYasuda directed Nioh, Nioh 2 and 2024's Rise of the Ronin. Nioh 3 was directed by others at the studio, and its Complete Edition, including its DLC, comes to Xbox on January 28.\n## Science Adventure\nAt MAGES, series producer Chiyomaru Shikura said a new Science Adventure game will be announced in 2027, according to Final Weapon's translation. The series includes Steins;Gate, Chaos;Child and Anonymous;Code, and its latest release is Steins;Gate Re:Boot.\nMAGES president Makoto Asada also said he expects to reveal his own project in spring, in a genre he has not worked in for a while, and to release it before summer.\n## Plans can change\nThese are statements of intent in short holiday messages, not formal announcements. We covered other highlights from the same feature, including Kingdom Hearts IV's 2027 target, earlier this week.",
+      "sources": [
+        {
+          "name": "Gematsu",
+          "url": "https://www.gematsu.com/2026/12/japanese-game-creators-discuss-2027-ambitions"
+        },
+        {
+          "name": "Final Weapon",
+          "url": "https://finalweapon.net/2026/12/28/next-science-adventure-game-2027/"
+        },
+        {
+          "name": "KitGuru",
+          "url": "https://www.kitguru.net/tech-news/mustafa-mahmoud/team-ninja-plans-to-announce-its-next-big-game-in-2027/"
+        }
+      ]
+    },
+    {
+      "slug": "payday-3-free-epic-games-store-until-january-7-2027",
+      "section": "news",
+      "date": "2027-01-01",
+      "title": "Payday 3 is free to keep on the Epic Games Store until January 7",
+      "dek": "Starbreeze's co-op heist shooter closes out Epic's holiday mystery game run, with a full week to claim it instead of the usual 24 hours.",
+      "facts": [
+        [
+          "Game",
+          "Payday 3 (PC)"
+        ],
+        [
+          "Free until",
+          "January 7, 2027, 11am ET"
+        ],
+        [
+          "Normal price",
+          "$29.99"
+        ],
+        [
+          "Developer",
+          "Starbreeze Studios"
+        ],
+        [
+          "Original launch",
+          "September 21, 2023"
+        ],
+        [
+          "Also on",
+          "PS5, Xbox Series X|S (not part of the offer)"
+        ]
+      ],
+      "body": "Epic's holiday run of daily mystery games has ended with a week-long giveaway: Payday 3 is free to claim on the Epic Games Store until 11am ET on January 7, according to KeenGamer. Once claimed, it stays in your library.\nUnlike the earlier daily freebies, which had to be grabbed within a day, this one gives players a full week. The offer covers the base game on PC, which normally costs $29.99.\n## Is it worth it now?\nPayday 3 launched in September 2023 to a rough reception, with server problems and an always-online requirement. Starbreeze has spent the time since overhauling it. According to KeenGamer, post-launch changes include:\n- A reworked campaign with a rewritten story\n- The return of the Crime.net server browser\n- Overhauled skills and roles, and a new armor system\n- An upgrade to Unreal Engine 5\n- No more mandatory Starbreeze Nebula accounts\nThe game lets crews of up to four pull off heists in New York, with stealth or loud approaches. A Double Infamy event, giving extra progression to new and returning players, runs until January 4.\nTo claim it, sign in to the Epic Games Store, open the Payday 3 page and click Get before the deadline. There's no need to download it right away.",
+      "sources": [
+        {
+          "name": "KeenGamer",
+          "url": "https://www.keengamer.com/articles/news/payday-3-is-free-on-the-epic-games-store-until-january-7/"
         }
       ]
     }
