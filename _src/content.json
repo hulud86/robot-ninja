@@ -1,6 +1,6 @@
 {
-  "edition": "2027-01-01",
-  "lead": "sony-sues-us-government-tariff-refund-court-of-international-trade-ps5",
+  "edition": "2027-01-02",
+  "lead": "xbox-ceo-asha-sharma-game-discovery-breaking-ai-games-new-year-2027-message",
   "leadCallout": null,
   "articles": [
     {
@@ -11552,6 +11552,246 @@
           "url": "https://www.keengamer.com/articles/news/payday-3-is-free-on-the-epic-games-store-until-january-7/"
         }
       ]
+    },
+    {
+      "slug": "xbox-ceo-asha-sharma-game-discovery-breaking-ai-games-new-year-2027-message",
+      "section": "industry",
+      "date": "2027-01-02",
+      "title": "Xbox CEO Asha Sharma says game discovery is breaking under a flood of AI-made games",
+      "dek": "In a New Year message, the Microsoft Gaming chief said more games may have been made in December than in the industry's whole history before 2026, and warned the change will be hard.",
+      "facts": [
+        [
+          "Who",
+          "Asha Sharma, CEO of Microsoft Gaming"
+        ],
+        [
+          "Where",
+          "New Year post on X, January 1, 2027"
+        ],
+        [
+          "Core claim",
+          "Game discovery is \"already breaking\""
+        ],
+        [
+          "New Steam games, Nov 2026",
+          "5,565 (vs. 2,150 a year earlier)"
+        ],
+        [
+          "AI disclosures",
+          "Nearly 60% of December's new Steam games, per outside analysis"
+        ]
+      ],
+      "body": "Xbox boss Asha Sharma used her New Year message to warn that the way players find games is straining under a surge of titles built with AI tools. In a post on X on January 1, reported by VGC, she said it is possible that more games were created in December 2026 than in the entire history of the industry before 2026.\nSharma argued that barriers to making games will keep falling through 2027, and that finding an audience is already getting more expensive as a result. She described discovery as already breaking and acknowledged that the transition will be hard.\n## Still optimistic about AI\nThe message was not a warning against AI itself. Sharma said AI tools will ultimately improve the industry and that gaming will get much bigger, with games made for new audiences and even games made just for a few friends. She also suggested gaming could help drive AI progress, which she tied to more great games, cheaper hardware and cheaper computing.\n## The numbers behind it\nThe warning lines up with what is happening on Steam. According to figures cited by VGC:\n- Steam saw 5,565 new games in November 2026, about 2.6 times the 2,150 released in November 2025, and more than Steam released in all of 2016\n- Nearly 60% of new Steam games in December carried an AI disclosure, according to an outside analysis\nValve has already felt the strain. It reported a significant rise in submissions that slowed its review process and led it to cancel the February 2027 Steam Next Fest, and it has rewritten its AI disclosure rules. VGC notes Valve may also add stricter playtesting requirements and higher publishing costs.\nMicrosoft itself formed an internal group, Xbox Labs, in October 2026 to respond to AI-powered mods and ports. Sharma has previously promised that Xbox would not flood its own store with what she called soulless AI slop.",
+      "sources": [
+        {
+          "name": "VGC",
+          "url": "https://www.videogameschronicle.com/news/xbox-ceo-warns-game-discovery-is-breaking-due-to-explosion-in-ai-games/"
+        }
+      ]
+    },
+    {
+      "slug": "russia-designates-metro-2039-studio-4a-games-undesirable-organization",
+      "section": "industry",
+      "date": "2027-01-02",
+      "title": "Russia labels Metro 2039 developer 4A Games an \"undesirable\" organization",
+      "dek": "The designation, made in December and surfacing weeks before Metro 2039's February 4 launch, could expose Russians who buy or stream Metro games to fines or criminal liability.",
+      "facts": [
+        [
+          "Studio",
+          "4A Games (Ukraine)"
+        ],
+        [
+          "Designated by",
+          "Russia's Prosecutor General's Office"
+        ],
+        [
+          "Date",
+          "December 17, 2026"
+        ],
+        [
+          "Metro 2039 launch",
+          "February 4, 2027"
+        ],
+        [
+          "Stated reason",
+          "Not made public"
+        ]
+      ],
+      "body": "Russia has added 4A Games, the Ukrainian studio behind the Metro series, to its list of \"undesirable\" organizations, according to VGC and Insider Gaming. The designation by the Prosecutor General's Office dates to December 17, 2026, and came to wider attention at the turn of the year, about a month before Metro 2039 launches on February 4.\nNo official reason has been published. The register already includes hundreds of groups, among them Amnesty International, Greenpeace and GSC Game World, the Ukrainian developer of STALKER.\n## What it could mean for players in Russia\nAccording to lawyers cited by VGC, Russian storefronts are likely to pull Metro games, and people who buy or stream them could be treated as financing the studio, with possible fines or criminal liability. Metro author Dmitry Glukhovsky summed it up on X as Russia banning Metro 2039, and called it ironic given what the series is about.\nGlukhovsky, whose novels the games are based on, is himself wanted in Russia. He was sentenced in absentia in 2023 to eight years in prison for allegedly spreading false information about the Russian army.\n## The game\nMetro 2039 is set in and around Moscow, and according to Insider Gaming it was reworked to treat Russia's invasion of Ukraine as a dark mirror of its story. The game has already drawn debate for launching without a Russian localization. It recently went gold and is coming to PS5, Xbox Series X|S and PC. 4A Games has not publicly commented on the designation.",
+      "sources": [
+        {
+          "name": "VGC",
+          "url": "https://videogameschronicle.com/news/russia-brands-metro-2039-studio-4a-games-as-undesirable-organization"
+        },
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/metro-2039-devs-undesirable-russian-government/"
+        }
+      ]
+    },
+    {
+      "slug": "skyblivion-release-date-march-20-2027-oblivion-fan-remake-skyrim",
+      "section": "news",
+      "date": "2027-01-02",
+      "title": "Skyblivion, the fan remake of Oblivion in Skyrim's engine, launches March 20, 2027",
+      "dek": "After more than a decade in development and several delays, TESRenewal has locked a date, 21 years to the day after Oblivion's release, and shown over 30 minutes of footage.",
+      "facts": [
+        [
+          "Release date",
+          "March 20, 2027"
+        ],
+        [
+          "Team",
+          "TESRenewal (volunteer modders)"
+        ],
+        [
+          "What it is",
+          "Total conversion rebuilding Oblivion in Skyrim"
+        ],
+        [
+          "In development since",
+          "2012"
+        ],
+        [
+          "Reveal",
+          "30+ minute Skyblivion Summit video, December 31"
+        ]
+      ],
+      "body": "Skyblivion finally has a release date. The volunteer team TESRenewal announced on December 31 that its fan remake of The Elder Scrolls IV: Oblivion, rebuilt inside Skyrim, will launch on March 20, 2027. The date is a deliberate nod: Oblivion first came out on March 20, 2006.\nThe announcement came in the Skyblivion Summit, a final developer diary running more than 30 minutes. According to PC Gamer and Insider Gaming, it walks through the rebuilt province of Cyrodiil and shows quests, magic, items, dynamic encounters and NPC interactions.\n## What has changed\nBased on the team's presentation as reported by both outlets:\n- Cities, forts and dungeons have been expanded and rebuilt, and every item has been recreated\n- The original quests are in, with enhancements\n- Spellcrafting and birthsigns, features Skyrim dropped, are restored\n- The team plans to recreate all of Oblivion's DLC, including Shivering Isles\n## A long road\nWork on the project in some form dates back to 2012. Skyblivion has slipped several times, most recently when the team said in December it had locked in a first-quarter 2027 date without naming it. Bethesda's own Oblivion Remastered arrived in 2025, but Skyblivion's fans have stuck with it as a separate, much more heavily rebuilt take.\nSkyblivion is a mod for the PC version of Skyrim. The team has not detailed requirements in the reports we read, so players should watch TESRenewal's official channels for install instructions closer to launch.",
+      "sources": [
+        {
+          "name": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/the-elder-scrolls/its-happening-skyblivion-finally-has-a-release-date/"
+        },
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/skyblivion-release-date-revealed-new-video/"
+        }
+      ]
+    },
+    {
+      "slug": "single-player-tarkov-spt-sites-closing-january-14-battlestate-cease-and-desist",
+      "section": "news",
+      "date": "2027-01-02",
+      "title": "Single Player Tarkov fan project closes its sites January 14 after a Battlestate cease-and-desist",
+      "dek": "The team behind SPT, already renamed after a trademark notice in August, says it can't afford to fight the new legal demand. Existing installs keep working, but updates end.",
+      "facts": [
+        [
+          "Project",
+          "SPT (Single Player Tarkov / Tushonka)"
+        ],
+        [
+          "Sites close",
+          "January 14, 2027"
+        ],
+        [
+          "Trigger",
+          "Cease-and-desist from Battlestate Games, per the SPT team"
+        ],
+        [
+          "Existing installs",
+          "Still playable, no further updates"
+        ],
+        [
+          "Earlier action",
+          "Trademark notice in August 2026"
+        ]
+      ],
+      "body": "SPT, the long-running fan project that lets players run Escape from Tarkov as an offline single-player game, is shutting down its websites on January 14, 2027. The team says it received a cease-and-desist from Tarkov developer Battlestate Games, according to Insider Gaming.\nIn its announcement, the SPT team called the claims false but said the cost of fighting them was prohibitive. It asked fans to send Battlestate respectful messages about what the project means to them rather than abuse.\n## What happens now\n- The sp-mod and sp-tushonka websites go offline on January 14\n- The current team will release no further updates\n- Players who already have SPT installed can keep playing it\n- Rate limits on the project's Forge site and API have been tightened to stop scraping, and its support email now only sends an automatic reply\n## Second round\nThis is not the project's first run-in with Battlestate. In August 2026 the team announced it was ending SPT in its current form after a trademark notice over the use of the Tarkov name. It closed its old domain and hosting, and the work continued under the new name Single Player Tushonka.\nReaction has been split. Some players see it as Battlestate protecting its game, especially as Escape from Tarkov now offers an official PvE mode, while others argue the fan project filled a gap the official game still doesn't. Battlestate has not publicly commented on the new notice, and Insider Gaming describes the cease-and-desist as reported by the SPT team.",
+      "sources": [
+        {
+          "name": "Insider Gaming",
+          "url": "https://insider-gaming.com/spt-shut-down-battlestate-cease-and-desist/"
+        },
+        {
+          "name": "FinalBoss (August shutdown)",
+          "url": "https://finalboss.io/spt-is-ending-but-your-offline-tarkov-build-may-survive"
+        }
+      ]
+    },
+    {
+      "slug": "toshihiro-nagoshi-gang-of-dragon-alpha-apology-freelance-famitsu-stream",
+      "section": "industry",
+      "date": "2027-01-02",
+      "title": "Toshihiro Nagoshi apologizes for Gang of Dragon, says the game reached alpha before his studio closed",
+      "dek": "In his first public comments since Nagoshi Studio was dissolved, the Yakuza creator said he's doing fine, is working freelance and may explain what happened in the future.",
+      "facts": [
+        [
+          "Who",
+          "Toshihiro Nagoshi, Yakuza series creator"
+        ],
+        [
+          "Where",
+          "Famitsu year-end livestream, December 27, 2026"
+        ],
+        [
+          "Game",
+          "Gang of Dragon (revealed December 2025)"
+        ],
+        [
+          "Status at closure",
+          "Alpha, about 4.5 years into development"
+        ],
+        [
+          "Studio dissolved",
+          "October 2026"
+        ],
+        [
+          "Next",
+          "Freelance-style work; nothing announced"
+        ]
+      ],
+      "body": "Yakuza creator Toshihiro Nagoshi has spoken publicly for the first time since his studio shut down. Appearing on Famitsu's year-end livestream on December 27, he apologized for not delivering Gang of Dragon as promised and said he was doing fine despite a year in which, in his words, too many things happened. The comments were reported by Automaton and, on January 1, by VGC.\n## The game that never came out\nNagoshi revealed that Gang of Dragon had reached an alpha build, roughly four and a half years into development, before Nagoshi Studio closed. The public only ever saw a single trailer, shown at The Game Awards in December 2025. Nagoshi said he had really wanted to see the project through to the end.\nHe did not explain why the studio closed or what became of the game, but said he may talk about it in the future. Nagoshi Studio, backed by NetEase, was officially dissolved in October 2026 after months of reports that staff were leaving and the project had been quietly cancelled.\n## What's next for Nagoshi\nAccording to Automaton, Nagoshi said he is now doing something close to freelance work. In a separate Famitsu feature, he named returning to his roots as his motto for 2027, saying he wants to build on his past work rather than start from scratch. He also wants to explore areas beyond making games, including nurturing young talent.\nHe cautioned that it could be some time before he announces or releases anything new.",
+      "sources": [
+        {
+          "name": "Automaton",
+          "url": "https://automaton-media.com/en/news/nagoshi-studio-had-gang-of-dragon-alpha-version-ready-right-before-its-closure-toshihiro-nagoshi-reveals-i-wanted-to-see-it-through-to-the-end/"
+        },
+        {
+          "name": "Game Informer (studio closure)",
+          "url": "https://gameinformer.com/2026/11/02/yakuza-creator-toshiro-nagoshis-studio-has-officially-shut-down-ending-gang-of-dragons"
+        }
+      ]
+    },
+    {
+      "slug": "the-new-denpa-men-offline-version-switch-after-end-of-service",
+      "section": "news",
+      "date": "2027-01-02",
+      "title": "The New Denpa Men is getting an offline version after its online service ended",
+      "dek": "Genius Sonority confirmed a standalone offline edition of the free-to-play Switch and mobile game is in development, though old save data won't carry over.",
+      "facts": [
+        [
+          "Game",
+          "The New Denpa Men"
+        ],
+        [
+          "Online service ended",
+          "December 6, 2026 (PT)"
+        ],
+        [
+          "Offline version",
+          "In development, date and price TBA"
+        ],
+        [
+          "Developer",
+          "Genius Sonority, with Heartbeat handling the new version"
+        ],
+        [
+          "Save data",
+          "Not compatible with the offline version"
+        ]
+      ],
+      "body": "The New Denpa Men will live on after all. Developer and publisher Genius Sonority has confirmed that an offline version of the free-to-play game is in development, according to Nintendo Life. The online game's servers shut down in December.\nThe new version is being handled by Heartbeat, with Genius Sonority overseeing it. A release date and price have not been announced, and Genius Sonority says those details will come once they are finalized.\n## The catch\nSave data from the original online game will not be compatible with the offline version, so players will be starting over. Nintendo Life did not report which platforms the offline release will come to.\n## Background\nThe New Denpa Men launched on Switch in July 2024, followed by iOS and Android in March 2025 and a Switch 2 version in April 2026, according to Gematsu. Genius Sonority announced its end of service in October, stopped selling paid items such as Jewels at that time, and switched the servers off on December 6 Pacific time. It said details on refunds for unused paid currency would come after the shutdown.\nThe series began on the 3DS, where players catch small creatures that live in radio waves and take them on RPG adventures. The offline edition follows a growing trend of shut-down live games getting standalone releases so they stay playable.",
+      "sources": [
+        {
+          "name": "Nintendo Life",
+          "url": "https://www.nintendolife.com/news/2027/01/switch-1-and-2-f2p-the-new-denpa-men-is-getting-an-offline-version"
+        },
+        {
+          "name": "Gematsu",
+          "url": "https://www.gematsu.com/2026/10/the-new-denpa-men-to-end-service-on-december-6"
+        }
+      ]
     }
   ],
   "releases": [
@@ -11620,18 +11860,17 @@
       "link": "nioh-3-bloody-insurrection-dlc-december-17-xbox-january-28"
     },
     {
+      "date": "2027-01-28",
+      "title": "Tropico 7",
+      "platforms": "PS5, Xbox Series X|S, Switch 2, PC",
+      "note": "Day one on Game Pass"
+    },
+    {
       "date": "2027-02-04",
       "title": "Metro 2039",
       "platforms": "PS5, Xbox Series X|S, PC",
       "note": "Gone gold",
       "link": "metro-2039-goes-gold-february-4-2027-ps5-xbox-series-pc"
-    },
-    {
-      "date": "2027-02-25",
-      "title": "Warhammer 40,000: Dark Heresy",
-      "platforms": "PS5, Xbox Series X|S, PC",
-      "note": "Delayed from January 28",
-      "link": "warhammer-40000-dark-heresy-delayed-february-25-2027-owlcat-founders-beta-february-11"
     }
   ],
   "releaseSources": [
@@ -11676,12 +11915,16 @@
       "url": "https://twistedvoxel.com/ananta-ps5-timed-console-exclusive-six-months/"
     },
     {
-      "name": "RPG Site (Dark Heresy delay)",
-      "url": "https://www.rpgsite.net/news/22010-warhammer-40k-dark-heresy-release-date-delayed-ps5-xbox-series-pc-steam-gog-switch-2"
-    },
-    {
       "name": "Instant Gaming News (Street Fighter 6 Tifa)",
       "url": "https://news.instant-gaming.com/en/articles/23487-tifa-is-coming-to-street-fighter-6-on-january-26-2027"
+    },
+    {
+      "name": "Gematsu (Tropico 7)",
+      "url": "https://www.gematsu.com/2026/08/tropico-7-launches-january-28-2027"
+    },
+    {
+      "name": "Worthplaying (Tropico 7 Switch 2)",
+      "url": "https://worthplaying.com/article/2026/9/17/news/151014-tropico-7-also-comes-to-nintendo-switch-2-coincides-with-ps5-xbox-series-xs-and-pc-launch-in-january-2027/"
     }
   ]
 }
